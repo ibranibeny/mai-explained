@@ -1,0 +1,2232 @@
+{
+ "format": "audio-24khz-48kbitrate-mono-mp3",
+ "voice": "id-ID-Grant:MAI-Voice-2.1",
+ "style": "educational",
+ "clips": [
+  {
+   "file": "id/cover-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Selamat datang. Presentasi ini menjelaskan M-A-I, yaitu Microsoft AI, dari nol. Fokus kita dua model: M-A-I Voice untuk suara, dan M-A-I Thinking untuk reasoning. Kita naik bertahap dari L seratus, L dua ratus, sampai L tiga ratus: dari apa itu model, cara mencobanya, arsitekturnya, sampai biayanya. Semua fakta berasal dari sumber resmi Microsoft per 29 November 2026. Sebagai catatan, suara yang Anda dengar ini adalah suara sintetis, dibuat dengan M-A-I Voice dua titik satu, memakai suara Grant dalam bahasa Indonesia.",
+   "sha": "c4da70c15fe964ce"
+  },
+  {
+   "file": "id/path-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ini peta belajar kita: tiga level dan tujuh bab, dari pertanyaan apa itu, sampai bagaimana membangun dan membayarnya.",
+   "sha": "71ad72882bdc0ffe"
+  },
+  {
+   "file": "id/path-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Level L seratus, Understand: apa itu AI model, siapa Microsoft AI, keluarga model M-A-I, dan di mana Anda sudah bertemu M-A-I.",
+   "sha": "5ad5774f046c6e80"
+  },
+  {
+   "file": "id/path-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Level L dua ratus, Use: bagaimana M-A-I Voice dan M-A-I Thinking bekerja, cara mencobanya di portal, dan cara membuat A-P-I call pertama.",
+   "sha": "e70f85c89008916b"
+  },
+  {
+   "file": "id/path-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Level L tiga ratus, Build: reference architecture, keamanan, batasan masa preview, dan model biaya yang bisa Anda pakai ulang.",
+   "sha": "80c963be418ad8cc"
+  },
+  {
+   "file": "id/path-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di sebelah kanan ada tujuh bab, termasuk demo konfigurasi, yang bisa langsung Anda klik. Badge di pojok kanan atas setiap slide menunjukkan level pembahasannya.",
+   "sha": "6bd3372a30a45e6a"
+  },
+  {
+   "file": "id/ch1-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bab satu: apa itu M-A-I? Bab ini murni L seratus, dengan bahasa sederhana, tanpa perlu latar belakang AI.",
+   "sha": "4991a84816eb893f"
+  },
+  {
+   "file": "id/ch1-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kita akan membahas apa itu AI model, siapa Microsoft AI, keluarga model M-A-I, di mana Anda sudah bertemu M-A-I, dan sepuluh istilah yang membuka sisa materi.",
+   "sha": "ee2bba841421fc8c"
+  },
+  {
+   "file": "id/model-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pertama, apa itu AI model? Model adalah program yang sudah belajar pola dari sangat banyak contoh, sehingga bisa mengubah satu jenis input menjadi output yang berguna.",
+   "sha": "7fa86034252ecd56"
+  },
+  {
+   "file": "id/model-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Contoh pertama, M-A-I Voice. Ini text-to-speech: Anda berikan kata-kata, ia menghasilkan suara yang terdengar seperti manusia.",
+   "sha": "5cf53334ea6e414c"
+  },
+  {
+   "file": "id/model-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Contoh kedua, M-A-I Transcribe. Ini kebalikannya, speech-to-text: Anda berikan audio, ia mengembalikan teksnya.",
+   "sha": "a711b897735a3882"
+  },
+  {
+   "file": "id/model-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Contoh ketiga, M-A-I Thinking. Ini model reasoning: ia memikirkan langkah-langkahnya dulu, baru menjawab. Misalnya, paket mana yang paling murah untuk 1.200 pengguna.",
+   "sha": "e3c732034b92437a"
+  },
+  {
+   "file": "id/model-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Poin penting untuk pemula: Anda tidak meng-install model ini. Microsoft menjalankannya di Azure. Aplikasi Anda cukup mengirim request lewat internet, yaitu A-P-I call, dan hasilnya kembali dalam hitungan detik.",
+   "sha": "235c263f6ef1635a"
+  },
+  {
+   "file": "id/who-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I adalah singkatan dari Microsoft AI: tim di Microsoft yang dipimpin Mustafa Suleyman, yang membangun model AI milik Microsoft sendiri, atau first-party.",
+   "sha": "53e6d434fd08e9a5"
+  },
+  {
+   "file": "id/who-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Misinya disebut Humanist Superintelligence: kemampuan AI yang canggih, yang dirancang untuk melayani manusia dan organisasi, bukan untuk menggantikannya.",
+   "sha": "c972e50897acf24d"
+  },
+  {
+   "file": "id/who-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Dipelajari, bukan disalin. M-A-I Thinking satu dilatih dari nol, tanpa distillation dari model milik lab lain.",
+   "sha": "3292cc82803fc216"
+  },
+  {
+   "file": "id/who-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Datanya bersih dan dapat ditelusuri: data berlisensi dan data publik buatan manusia, yang diproses sendiri. Jadi perusahaan bisa percaya dari mana model ini berasal.",
+   "sha": "61e69e74bcdacf5c"
+  },
+  {
+   "file": "id/who-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Model-model M-A-I dibangun sebagai satu keluarga: reasoning, suara, transkripsi, gambar, dan kode, dengan infrastruktur dan asal-usul data yang sama. Semuanya tersedia lewat Microsoft Foundry, dan juga lewat partner seperti OpenRouter, Fireworks, dan Baseten.",
+   "sha": "5d721f40a2362218"
+  },
+  {
+   "file": "id/who-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Dan ini bukan pilihan salah satu. Microsoft tetap memakai model terbaik dari timnya sendiri, dari partner, dan dari komunitas open-source.",
+   "sha": "3e8f6d98b337b46b"
+  },
+  {
+   "file": "id/family-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kenalan dengan keluarga M-A-I. Bayangkan sebuah asisten dengan panca indra: M-A-I memberinya telinga, otak, dan suara, ditambah imajinasi dan tangan.",
+   "sha": "ac7338f100f0ac98"
+  },
+  {
+   "file": "id/family-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Telinga: M-A-I Transcribe, yang mengubah ucapan menjadi teks dalam 60 bahasa, dengan label pembicara dan timestamp per kata. Versi terbarunya M-A-I Transcribe dua, termasuk versi Streaming.",
+   "sha": "04f3e9bf69891fcd"
+  },
+  {
+   "file": "id/family-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Otak: M-A-I Thinking, model reasoning yang berpikir langkah demi langkah sebelum menjawab, dan sangat kuat di matematika dan coding. Versi terbarunya M-A-I Thinking satu.",
+   "sha": "7d64c426f9c61a77"
+  },
+  {
+   "file": "id/family-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Suara: M-A-I Voice, yang mengubah teks menjadi ucapan yang natural dan ekspresif dalam 23 bahasa, dengan satu identitas suara yang konsisten. Versi terbarunya M-A-I Voice dua titik satu dan dua titik satu Flash.",
+   "sha": "ed610c815628ac18"
+  },
+  {
+   "file": "id/family-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Imajinasi: M-A-I Image, untuk membuat dan mengedit gambar dari deskripsi teks. Versi terbarunya M-A-I Image dua titik tujuh, masih preview.",
+   "sha": "d4de1db6f7b7beef"
+  },
+  {
+   "file": "id/family-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tangan: M-A-I Code, model coding yang dibangun untuk GitHub Copilot dan V-S Code. Versi terbarunya M-A-I Code satu titik satu Flash.",
+   "sha": "84b18b23c8adc09d"
+  },
+  {
+   "file": "id/family-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Hari ini kita mendalami suara dan otak, yaitu M-A-I Voice dan M-A-I Thinking. M-A-I Transcribe ikut tampil sebagai pembantu, karena voice agent yang nyata butuh telinga, bukan hanya mulut.",
+   "sha": "2078c840a003f531"
+  },
+  {
+   "file": "id/timeline-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Seberapa cepat M-A-I hadir? Hanya sekitar lima belas bulan, dari dua model eksperimental menjadi satu keluarga lengkap.",
+   "sha": "9f176cbf0c30c3e1"
+  },
+  {
+   "file": "id/timeline-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Agustus 2025: dua model in-house pertama, yaitu M-A-I Voice satu, yang menjadi suara Copilot Daily dan Podcasts, serta M-A-I satu preview.",
+   "sha": "290d88672ba695e5"
+  },
+  {
+   "file": "id/timeline-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "April 2026: model card M-A-I Voice satu dan M-A-I Transcribe satu hadir untuk developer di Azure Speech.",
+   "sha": "a9b84cdbb0896d82"
+  },
+  {
+   "file": "id/timeline-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "2 Juni 2026, di acara Build: tujuh model M-A-I diumumkan, termasuk M-A-I Thinking satu, M-A-I Voice dua, M-A-I Transcribe satu titik lima, dan M-A-I Code satu Flash.",
+   "sha": "39c2bc5f085ef4bb"
+  },
+  {
+   "file": "id/timeline-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "12 Agustus 2026: M-A-I Thinking satu masuk public preview di Microsoft Foundry.",
+   "sha": "7779977a65895eea"
+  },
+  {
+   "file": "id/timeline-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "September 2026: M-A-I Transcribe dua, dengan 60 bahasa, speaker diarization, dan timestamp per kata.",
+   "sha": "eae81e4dc5d60deb"
+  },
+  {
+   "file": "id/timeline-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "1 Oktober 2026: M-A-I Voice dua titik satu, dua titik satu Flash, dan M-A-I Transcribe dua Streaming diluncurkan.",
+   "sha": "2c38440db33c24a5"
+  },
+  {
+   "file": "id/timeline-8.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Per November 2026, A-P-I developer untuk M-A-I Thinking, M-A-I Voice dua titik satu, dan M-A-I Transcribe dua masih public preview dan belum ada S-L-A. Sangat cocok untuk proof of concept, tetapi rencanakan production dengan hati-hati.",
+   "sha": "3c70f65bbfe7c612"
+  },
+  {
+   "file": "id/where-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di mana Anda bertemu M-A-I? Ada tiga pintu; pilih yang sesuai dengan kebutuhan Anda.",
+   "sha": "38ffe5e02632db97"
+  },
+  {
+   "file": "id/where-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pintu pertama, memakainya di dalam produk Microsoft. Copilot Daily dan Podcasts berbicara dengan M-A-I Voice satu, sementara GitHub Copilot dan V-S Code memakai M-A-I Code satu Flash. Tidak ada yang perlu disiapkan.",
+   "sha": "3004456aae232f54"
+  },
+  {
+   "file": "id/where-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pintu kedua, mencobanya di browser tanpa coding. Ada M-A-I Playground dengan demo seperti Chatter dan Duo A-I, serta playground di Foundry untuk chat dengan M-A-I Thinking satu dan mendengarkan suara M-A-I Voice.",
+   "sha": "40db076937aede16"
+  },
+  {
+   "file": "id/where-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pintu ketiga, membangunnya di aplikasi Anda sendiri: Microsoft Foundry untuk M-A-I Thinking satu, dan Azure Speech di Foundry Tools untuk M-A-I Voice dan M-A-I Transcribe, dengan tagihan ke Azure subscription Anda. Jalur inilah yang kita ikuti di sisa presentasi.",
+   "sha": "918a8864d95609a5"
+  },
+  {
+   "file": "id/where-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Microsoft AI juga mendistribusikan model M-A-I lewat partner seperti OpenRouter, Fireworks, dan Baseten.",
+   "sha": "7ab59464f9d5b18c"
+  },
+  {
+   "file": "id/words-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sebelum lanjut, ini sepuluh istilah yang akan terus muncul. Coba tebak artinya sebelum kartunya dibalik.",
+   "sha": "392f1d1520094636"
+  },
+  {
+   "file": "id/words-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Model adalah program terlatih yang mengubah input menjadi output. Prompt adalah instruksi atau pertanyaan yang Anda kirim. Token adalah potongan kecil teks; model teks menghitung dan menagih dalam token. Character adalah setiap huruf, spasi, dan tanda baca; text-to-speech ditagih per karakter. Context window adalah seberapa banyak yang bisa dibaca dan ditulis model dalam satu request; untuk M-A-I Thinking satu, 256 ribu token, kira-kira 600 halaman.",
+   "sha": "55aab850eecf8a97"
+  },
+  {
+   "file": "id/words-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Reasoning adalah langkah berpikir tersembunyi sebelum menjawab, dan dihitung sebagai output token. A-P-I dan endpoint adalah alamat web yang dipanggil aplikasi Anda. Deployment adalah instance model Anda yang siap dipanggil di Microsoft Foundry. S-S-M-L adalah markup X-M-L yang memberi tahu suara apa yang diucapkan dan bagaimana caranya. Dan preview adalah rilis awal tanpa S-L-A: bagus untuk uji coba, belum disarankan untuk production.",
+   "sha": "6f40afa6f84d4887"
+  },
+  {
+   "file": "id/words-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Klik kartu mana pun untuk membaliknya. Dua satuan tagihan yang paling penting nanti: token untuk M-A-I Thinking, dan karakter untuk M-A-I Voice. Sedangkan M-A-I Transcribe ditagih per jam audio.",
+   "sha": "b744ec65c3905c67"
+  },
+  {
+   "file": "id/ch2-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bab dua: M-A-I Voice. Teks masuk, suara yang natural dan ekspresif keluar, dalam 23 bahasa.",
+   "sha": "4c8d59d8d94dcc70"
+  },
+  {
+   "file": "id/ch2-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kita bahas apa yang dilakukan text-to-speech, deretan model M-A-I Voice, nama suara dan gaya emosi, suara brand dengan persetujuan, dan tiga cara mencobanya.",
+   "sha": "39d641f0136fc762"
+  },
+  {
+   "file": "id/voice-what-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Apa yang dilakukan M-A-I Voice? Berikan teks, dan ia mengembalikan ucapan yang natural dan ekspresif, dengan emosi yang Anda minta.",
+   "sha": "af5a72c81b9d2e01"
+  },
+  {
+   "file": "id/voice-what-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Contohnya, aplikasi mengirim kalimat bahasa Indonesia ini: Selamat pagi! Pesanan Anda sudah kami terima dan akan tiba besok.",
+   "sha": "921b6bf2f8502455"
+  },
+  {
+   "file": "id/voice-what-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice membacanya dengan suara Grant bahasa Indonesia, gaya customer call center, memakai M-A-I Voice dua titik satu Flash. Mari kita dengarkan.",
+   "sha": "8f76ec540f7a0e51"
+  },
+  {
+   "file": "id/voice-what-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lima keunggulannya. Ekspresif, dengan intonasi, ritme, dan emosi seperti manusia. Bisa dikendalikan, dengan memilih gaya bicara lewat S-S-M-L. Multibahasa, 23 bahasa dengan satu identitas suara. Stabil untuk konten panjang, seperti audiobook dan kuliah. Dan ada opsi cepat, M-A-I Voice dua titik satu Flash, untuk voice agent dan I-V-R.",
+   "sha": "1b8592457d22ae5b"
+  },
+  {
+   "file": "id/voice-lineup-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Deretan M-A-I Voice: empat generasi dalam empat belas bulan. Hari ini Anda memilih antara kualitas, yaitu dua titik satu, dan kecepatan, yaitu dua titik satu Flash.",
+   "sha": "bf077cf86dc32163"
+  },
+  {
+   "file": "id/voice-lineup-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Agustus 2025, M-A-I Voice satu: model suara M-A-I pertama, dalam bahasa Inggris. Menurut Microsoft, ia menghasilkan satu menit audio dalam waktu kurang dari satu detik di satu G-P-U, dan menjadi suara Copilot Daily dan Podcasts.",
+   "sha": "09be4b61090ae0cc"
+  },
+  {
+   "file": "id/voice-lineup-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Juni 2026, M-A-I Voice dua: 15 bahasa, voice prompting dari sampel singkat yang sudah disetujui, dan lebih disukai daripada M-A-I Voice satu dalam 72 persen uji perbandingan, menurut Microsoft.",
+   "sha": "15f1ea166badb46c"
+  },
+  {
+   "file": "id/voice-lineup-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Oktober 2026, M-A-I Voice dua titik satu: kualitas tertinggi, 23 bahasa, satu identitas suara di semua bahasa, dan konsisten untuk narasi panjang. Harganya 22 dolar per satu juta karakter.",
+   "sha": "15a7b3b3a3d9e327"
+  },
+  {
+   "file": "id/voice-lineup-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lalu M-A-I Voice dua titik satu Flash: bahasa dan suara yang sama, tetapi dibuat untuk volume tinggi dan latensi rendah. Microsoft melaporkan 45 detik audio dengan latensi end-to-end sekitar 150 milidetik. Harganya 15 dolar per satu juta karakter.",
+   "sha": "0c13d4d5ae84dcb0"
+  },
+  {
+   "file": "id/voice-lineup-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Aturan praktisnya: untuk percakapan live, seperti voice agent, I-V-R, dan call center, pilih dua titik satu Flash. Untuk narasi, seperti e-learning, audiobook, dan konten brand, pilih dua titik satu. Narasi yang sedang Anda dengar ini memakai M-A-I Voice dua titik satu.",
+   "sha": "c6ba798cb2791393"
+  },
+  {
+   "file": "id/voice-name-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di dalam kode, Anda memilih suara dengan satu string. Mari kita baca dari kiri ke kanan.",
+   "sha": "e5157b412820084d"
+  },
+  {
+   "file": "id/voice-name-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bagian pertama adalah locale: i-de, I-De, artinya bahasa Indonesia untuk Indonesia.",
+   "sha": "980ac1f964dac186"
+  },
+  {
+   "file": "id/voice-name-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bagian kedua adalah persona suara: Grant, salah satu suara prebuilt.",
+   "sha": "fc22d28060a4ec4c"
+  },
+  {
+   "file": "id/voice-name-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Setelah titik dua, bagian ketiga adalah modelnya: M-A-I Voice dua titik satu Flash. Ganti akhirannya menjadi M-A-I Voice dua titik satu untuk kualitas tertinggi; suaranya tetap sama.",
+   "sha": "61e22a04098885f1"
+  },
+  {
+   "file": "id/voice-name-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Untuk bahasa Indonesia ada dua suara. Grant, suara pria, dengan enam gaya: agent, audiobook, customer call center, educational, narrator, dan neutral. Lalu Harper, suara wanita, dengan gaya neutral. Gaya bicara berbeda untuk setiap suara, jadi selalu cek tabel suara di Microsoft Learn.",
+   "sha": "817606c3c93267fe"
+  },
+  {
+   "file": "id/voice-name-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Nama persona juga berulang di berbagai bahasa; misalnya Harper ada untuk bahasa Inggris Amerika, Spanyol Meksiko, dan Indonesia. Dengan M-A-I Voice dua titik satu, satu identitas suara bisa berbicara dalam 23 bahasa dengan aksen native.",
+   "sha": "c070295ee1c781a8"
+  },
+  {
+   "file": "id/ssml-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sekarang kita kendalikan emosinya dengan S-S-M-L. Pilih suara, model, dan gaya; request-nya berubah secara live, begitu juga tagihannya.",
+   "sha": "60b2495a2648e53e"
+  },
+  {
+   "file": "id/ssml-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "S-S-M-L punya tiga lapisan: elemen speak sebagai dokumennya, elemen voice untuk siapa yang berbicara beserta akhiran modelnya, dan express-as untuk cara mengucapkannya. Dengarkan Grant dengan gaya customer call center, lalu dengan gaya narrator.",
+   "sha": "3a0e46b9a866f558"
+  },
+  {
+   "file": "id/ssml-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pelajaran soal tagihan: Azure menghitung setiap karakter di dalam request, termasuk markup dan spasi, kecuali tag speak dan voice. Jadi tag express-as dan indentasi juga ditagih. Di contoh ini ada 61 karakter teks dan 86 karakter markup, total 147 karakter yang ditagih, atau sekitar 2,2 dolar per seribu request.",
+   "sha": "c9a39411124b9619"
+  },
+  {
+   "file": "id/clone-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ingin suara brand Anda sendiri? M-A-I Voice bisa meng-clone suara yang sudah memberi persetujuan dari beberapa detik audio, tetapi hanya setelah Microsoft menyetujui use case Anda.",
+   "sha": "5f3118521b511e15"
+  },
+  {
+   "file": "id/clone-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah satu, ajukan akses lewat Limited Access review untuk Azure AI Custom Neural Voice dan Custom Avatar.",
+   "sha": "f9b93899a193f1f5"
+  },
+  {
+   "file": "id/clone-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah dua, rekam persetujuan. Pemilik suara merekam pernyataan consent, dan ini wajib sebelum suara apa pun dibuat.",
+   "sha": "b55715de8dcae083"
+  },
+  {
+   "file": "id/clone-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah tiga, buat speaker profile. Upload consent beserta klip referensi lima sampai enam puluh detik. Tidak perlu training atau fine-tuning.",
+   "sha": "9c8737fbc36348a8"
+  },
+  {
+   "file": "id/clone-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah empat, sintesis. Gunakan profile I-D tersebut bersama M-A-I Voice dua titik satu atau dua titik satu Flash di dalam S-S-M-L.",
+   "sha": "7ad610cc9ae2a7f5"
+  },
+  {
+   "file": "id/clone-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Consent ditegakkan oleh sistem: hanya suara yang berizin dan berlisensi yang bisa disintesis di production. Personal voice ditagih untuk penyimpanan profil dan per karakter. Dan selalu beri tahu pendengar bahwa mereka mendengar suara sintetis.",
+   "sha": "e44345abaa0e0dab"
+  },
+  {
+   "file": "id/voice-try-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ada tiga cara mencoba M-A-I Voice. Mulailah di portal; setelah puas, nama suara yang sama bekerja di rest dan di setiap S-D-K.",
+   "sha": "da4f78ba5c4c4cae"
+  },
+  {
+   "file": "id/voice-try-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Cara A, tanpa coding: buka Microsoft Foundry, pilih Text to speech, lalu Open in playground, dan pilih suara M-A-I Voice, misalnya Grant. Cara B, rest: kirim S-S-M-L dengan curl ke endpoint cognitiveservices v1. Cara C, Python S-D-K: kodenya sama seperti suara Azure lainnya, hanya nama suaranya yang berbeda. Hasil dari contoh kode ini terdengar seperti ini.",
+   "sha": "cf5c12db812414e2"
+  },
+  {
+   "file": "id/voice-try-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Yang perlu diketahui: statusnya public preview, belum ada S-L-A. Anda butuh Azure subscription dan resource Microsoft Foundry untuk Speech. Aksesnya global, dilayani dari 14 region Azure, termasuk Southeast Asia.",
+   "sha": "ab4544be9d0ed825"
+  },
+  {
+   "file": "id/ch3-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bab tiga: M-A-I Thinking, model reasoning dari Microsoft AI yang berpikir sebelum menjawab.",
+   "sha": "c0bf6a433daefcfd"
+  },
+  {
+   "file": "id/ch3-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kita naik dari L seratus, apa itu reasoning, ke L dua ratus, cara deploy dan memanggil A-P-I-nya, sampai L tiga ratus: tools, memory, dan jebakan yang perlu dihindari.",
+   "sha": "84d112ccfcf034c3"
+  },
+  {
+   "file": "id/reasoning-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Apa itu model reasoning? Ia berpikir dulu sebelum menjawab, dan memakai lebih banyak pemikiran untuk pertanyaan yang lebih sulit.",
+   "sha": "8ab46f739c8ab82a"
+  },
+  {
+   "file": "id/reasoning-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Chat model biasa langsung menjawab. Ditanya paket Contoso mana yang paling murah untuk 1.200 pengguna, jawabannya: Paket B, mungkin.",
+   "sha": "38dd9f567587d496"
+  },
+  {
+   "file": "id/reasoning-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Model reasoning berpikir dulu, lalu menjawab: Paket B, 5.880 dolar per tahun dibanding 6.600 dolar, karena diskon volume mulai di 1.000 pengguna. Harga paket di contoh ini hanya ilustrasi.",
+   "sha": "755bff358e012fcb"
+  },
+  {
+   "file": "id/reasoning-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Usahanya adaptif: pertanyaan mudah mendapat pemikiran singkat, pertanyaan sulit mendapat pemikiran panjang.",
+   "sha": "17b585e8a5b635b2"
+  },
+  {
+   "file": "id/reasoning-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Berpikir itu ada biayanya. Langkah tersembunyi itu adalah token yang dihasilkan, jadi dihitung dalam max completion tokens dan masuk tagihan output.",
+   "sha": "b01e5825f68d9903"
+  },
+  {
+   "file": "id/reasoning-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Dan isi pikirannya tetap privat. M-A-I Thinking satu hanya mengembalikannya sebagai blob terenkripsi, yang Anda kirim kembali pada agent multi-turn.",
+   "sha": "eb5069db2727d8c0"
+  },
+  {
+   "file": "id/think-glance-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking satu secara ringkas: model berukuran menengah yang, menurut Microsoft, termasuk yang terkuat di kelasnya.",
+   "sha": "34fa2405805dc94e"
+  },
+  {
+   "file": "id/think-glance-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Arsitekturnya sparse Mixture-of-Experts, dengan 35 miliar parameter aktif dari sekitar 1 triliun parameter total. Context window-nya 256 ribu token, kira-kira dokumen 600 halaman. Output maksimum 64 ribu token, termasuk token reasoning. Dan modalitasnya teks ke teks saja; untuk suara, pasangkan dengan M-A-I Voice.",
+   "sha": "5dc28992b6fd8ef1"
+  },
+  {
+   "file": "id/think-glance-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ia memakai Chat Completions A-P-I yang kompatibel dengan OpenAI S-D-K, di path mai v1, dan mendukung function calling dengan function tools saja. Bahasanya terutama Inggris plus dua belas bahasa lain; bahasa Indonesia cakupannya masih terbatas, jadi uji prompt bahasa Indonesia dengan cermat. Harganya 2 dolar per satu juta input token, 8 dolar untuk output, dan 20 sen untuk cached input.",
+   "sha": "edfd3d06f812e7cc"
+  },
+  {
+   "file": "id/think-glance-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Statusnya public preview sejak 12 Agustus 2026, dengan deployment type Global Standard, belum ada provisioned throughput atau P-T-U, dan dilatih tanpa distillation.",
+   "sha": "ac1da6866e83288d"
+  },
+  {
+   "file": "id/moe-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Mixture of Experts dalam satu gambar: pengetahuan sangat besar, biaya menjalankan kecil, karena hanya beberapa expert yang aktif untuk setiap kata.",
+   "sha": "2e1b5243110a3e8a"
+  },
+  {
+   "file": "id/moe-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di dalam model ada banyak sub-network yang disebut expert. Sebuah router mengirim setiap kata, atau token, hanya ke beberapa expert. Gambar ini hanya ilustrasi; jumlah expert sebenarnya berbeda.",
+   "sha": "99c6c803a8282f1c"
+  },
+  {
+   "file": "id/moe-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kenapa ini penting? Anda mendapat pengetahuan dari sekitar 1 triliun parameter, tetapi hanya sekitar 35 miliar yang bekerja per token. Jadi jawabannya lebih murah dan lebih cepat dibanding model dense dengan ukuran yang sama.",
+   "sha": "007e2e37b61c9a59"
+  },
+  {
+   "file": "id/moe-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Itulah M-A-I Thinking satu: 35 miliar parameter aktif dari sekitar 1 triliun, sparse Mixture-of-Experts, dengan inference footprint yang lebih kecil dibanding model yang jauh lebih besar.",
+   "sha": "3b449bf52f0da081"
+  },
+  {
+   "file": "id/built-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bagaimana Microsoft AI membangunnya? Dilatih dari nol dengan data bersih, lalu diajari bernalar lewat reinforcement learning yang panjang, yang mereka sebut climb.",
+   "sha": "ecd526db783571ef"
+  },
+  {
+   "file": "id/built-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tahap satu, pre-training: 30 triliun token data buatan manusia yang berlisensi dan tersedia publik, seperti web, kode GitHub publik, buku, paper, berita, dan teks multibahasa. Tidak ada data sintetis buatan L-L-M pada tahap ini.",
+   "sha": "f5684712eeb36b8d"
+  },
+  {
+   "file": "id/built-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tahap dua, mid-training: fokus tambahan pada STEM, matematika, dan kode untuk membangun fondasi reasoning, dan context diperluas sampai 256 ribu token.",
+   "sha": "2d49f267ae31dc86"
+  },
+  {
+   "file": "id/built-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tahap tiga, reinforcement learning: climb yang panjang melatih tiga spesialis, yaitu STEM reasoning, agentic coding dan tool use, serta helpfulness dan safety. Reward untuk safety berada di loop yang sama.",
+   "sha": "d960baf587093a85"
+  },
+  {
+   "file": "id/built-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Hasilnya, M-A-I Thinking satu: satu model reasoning untuk matematika, kode, dan tugas enterprise, dengan chain of thought yang dikompres untuk menekan biaya token.",
+   "sha": "b389d85fc1bbba8a"
+  },
+  {
+   "file": "id/built-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Microsoft AI menyebut prosesnya hill-climbing machine: setiap tahap terus membaik dengan data, reward, environment, dan compute yang lebih baik.",
+   "sha": "04a72133da360665"
+  },
+  {
+   "file": "id/built-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tiga prinsipnya. Dipelajari, bukan diwarisi, karena tanpa distillation dari model pihak ketiga. Data yang bersih dan dapat ditelusuri. Dan stack yang mandiri, dirancang bersama akselerator dan framework reinforcement learning milik Microsoft.",
+   "sha": "f81b51ee4f504f3f"
+  },
+  {
+   "file": "id/bench-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Seberapa bagus? Ini angka yang dilaporkan Microsoft: matematika dan coding yang kuat untuk model berukuran menengah.",
+   "sha": "2523e9c614e18832"
+  },
+  {
+   "file": "id/bench-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A-I-M-E 2025, kompetisi matematika: 97 persen. A-I-M-E 2026: 94,5 persen. LiveCodeBench versi 6 untuk soal coding: 87,7 persen. Dan S-W-E Bench Pro untuk tugas software engineering nyata: 52,8 persen.",
+   "sha": "d312c0fd5928564b"
+  },
+  {
+   "file": "id/bench-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Dalam evaluasi buta berdampingan atas 1.276 tugas, yang dinilai rater profesional dari Surge, orang lebih memilih M-A-I Thinking satu dibanding Claude Sonnet empat titik enam.",
+   "sha": "352e8acc4f3dc5a0"
+  },
+  {
+   "file": "id/bench-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ingat, ini angka dari vendor, dan skor pesaing diambil dari model card mereka. Selalu evaluasi dengan tugas Anda sendiri; Foundry punya fitur evaluation dan observability bawaan.",
+   "sha": "49e0f3af47d8cb5c"
+  },
+  {
+   "file": "id/think-deploy-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Deploy dan panggil M-A-I Thinking satu: empat langkah, dari subscription kosong sampai jawaban reasoning pertama Anda.",
+   "sha": "f86605795dd6bd9c"
+  },
+  {
+   "file": "id/think-deploy-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah satu, buat Foundry project di region yang didukung, dengan metode pembayaran yang valid. Untuk deploy, Anda butuh role Cognitive Services Contributor.",
+   "sha": "c2bb08c89dfb3197"
+  },
+  {
+   "file": "id/think-deploy-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah dua, deploy M-A-I Thinking satu. Di portal, buka Model catalog, pilih M-A-I Thinking satu, lalu Deploy dengan tipe Global Standard. Atau gunakan Azure C-L-I.",
+   "sha": "dc60ef3372c5442e"
+  },
+  {
+   "file": "id/think-deploy-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah tiga, cek quota. Ini kejutan klasik di hari pertama: tier default, Low, bernilai nol token per menit dan nol request per menit. Tier Medium seratus ribu token per menit, dan High dua ratus lima puluh ribu. Cek sebelum demo.",
+   "sha": "1e2781b016717478"
+  },
+  {
+   "file": "id/think-deploy-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Langkah empat, panggil endpoint di services titik a-i titik azure titik com, path mai v1 chat completions, dengan Microsoft Entra I-D yang direkomendasikan, atau A-P-I key. Isi parameter model dengan nama deployment Anda, dan gunakan max completion tokens, bukan max tokens.",
+   "sha": "9cac884cb8a0723a"
+  },
+  {
+   "file": "id/think-agent-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sekarang L tiga ratus: agent. Model yang memutuskan, kode Anda yang bertindak, dan reasoning state terenkripsi menjaga agent multi-turn tetap koheren.",
+   "sha": "fbeb18b6f6be13e2"
+  },
+  {
+   "file": "id/think-agent-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Satu, Ask: aplikasi mengirim pesan beserta definisi function, yaitu tools.",
+   "sha": "b30fddef4318b3e4"
+  },
+  {
+   "file": "id/think-agent-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Dua, Decide: model membalas dengan tool calls, dan content-nya null. Model tidak menjalankan apa pun sendiri.",
+   "sha": "d10af90f704d2b59"
+  },
+  {
+   "file": "id/think-agent-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tiga, Act: kode Anda memanggil Contoso A-P-I. Aplikasi Anda adalah security boundary-nya.",
+   "sha": "7335d7404f93e2f1"
+  },
+  {
+   "file": "id/think-agent-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Empat, Observe: hasil dari A-P-I kembali ke aplikasi Anda.",
+   "sha": "c141347ad6734de3"
+  },
+  {
+   "file": "id/think-agent-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lima, Continue: aplikasi mengirim hasil tool, ditambah assistant message yang tidak diubah, lengkap dengan encrypted reasoning-nya. Perubahan sekecil apa pun membuatnya tidak valid.",
+   "sha": "bdaa147c76c62047"
+  },
+  {
+   "file": "id/think-agent-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Enam, Answer: model melakukan streaming jawaban akhir, dan chunk terakhir membawa data usage, termasuk cached tokens.",
+   "sha": "1ed05152e4b945db"
+  },
+  {
+   "file": "id/think-gotchas-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sembilan jebakan yang bisa menghemat satu hari kerja, langsung dari tabel troubleshooting. Baca sebelum demo pertama Anda.",
+   "sha": "94481aefd444eeca"
+  },
+  {
+   "file": "id/think-gotchas-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pertama, gunakan max completion tokens, bukan max tokens; nama lama itu menghasilkan error 400. Kedua, input ditambah output harus muat dalam 256 ribu token, dan output dibatasi 64 ribu, termasuk reasoning. Ketiga, hanya function tools: tidak ada web search atau code interpreter bawaan, jadi aplikasi Anda yang mengimplementasikan setiap tool beserta keamanannya.",
+   "sha": "4a4a04b4c9b0c51a"
+  },
+  {
+   "file": "id/think-gotchas-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Keempat, teks saja: pasangkan dengan M-A-I Transcribe dan M-A-I Voice. Kelima, deteksi tool call dengan memeriksa message tool calls, karena finish reason biasanya tetap stop. Keenam, untuk error 429 dan lima ratusan, lakukan retry dengan exponential backoff, atau minta tier quota yang lebih tinggi.",
+   "sha": "4d5f6c3f87bb9881"
+  },
+  {
+   "file": "id/think-gotchas-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ketujuh, safety block: prompt yang diblokir menghasilkan H-T-T-P 400, dan jawaban yang diblokir saat streaming diakhiri event error, lalu DONE. Kedelapan, realita preview: belum ada S-L-A, belum ada P-T-U, dan versi model bisa pensiun. Kesembilan, libatkan manusia: jangan gunakan untuk keputusan otomatis yang berdampak hukum, keuangan, medis, ketenagakerjaan, atau keselamatan.",
+   "sha": "af240651ba1e5b6d"
+  },
+  {
+   "file": "id/ch4-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bab empat: Architecture. Bagaimana semua komponen terhubung di Azure, untuk proyek nyata.",
+   "sha": "666527ec91f33709"
+  },
+  {
+   "file": "id/ch4-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kita bahas building block Azure, voice agent live, pilihan desain dan latensi, pipeline narasi batch, serta keamanan, data, dan batasan preview. Diagramnya memakai ikon resmi Azure, dan semua nama perusahaan fiktif, yaitu Contoso.",
+   "sha": "faa1e7cea64c30d6"
+  },
+  {
+   "file": "id/blocks-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Building block di Azure: dua layanan M-A-I mengerjakan bagian AI, dan layanan Azure standar membuatnya aman, teramati, dan andal.",
+   "sha": "4c074a1d45ee57fc"
+  },
+  {
+   "file": "id/blocks-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Microsoft Foundry adalah otaknya, tempat deployment M-A-I Thinking satu. Azure Speech, bagian dari Foundry Tools, adalah telinga dan suara, untuk M-A-I Voice dan M-A-I Transcribe. Azure Container Apps menjalankan orchestrator Anda, yaitu kode yang menghubungkan listen, think, dan speak. A-P-I Management menjadi AI gateway. Dan managed identity memberi akses tanpa key lewat role Microsoft Entra I-D.",
+   "sha": "3dbc7ea4f76c5ae3"
+  },
+  {
+   "file": "id/blocks-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lalu Key Vault untuk secret yang tidak bisa dihindari, Communication Services untuk nomor telepon dan panggilan, Storage account untuk dokumen, audio, dan transkrip, Application Insights untuk melacak setiap hop, dan Content Safety, karena Foundry menyaring prompt dan jawaban M-A-I Thinking satu.",
+   "sha": "e6aab3340e40efb8"
+  },
+  {
+   "file": "id/arch-live-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Reference A: voice agent live untuk Contoso. Telinga, otak, dan suara, dihubungkan oleh orchestrator milik Anda. Mari kita ikuti satu giliran percakapan.",
+   "sha": "85358de7a46bc1a5"
+  },
+  {
+   "file": "id/arch-live-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Satu, Listen: penelepon berbicara, dan audionya di-stream ke orchestrator, lewat web atau aplikasi, atau lewat telepon melalui Communication Services.",
+   "sha": "ed55dcdeb51da78d"
+  },
+  {
+   "file": "id/arch-live-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Dua, Transcribe: M-A-I Transcribe dua Streaming mengembalikan teks parsial dalam sedikit di atas 100 milidetik, lalu teks finalnya.",
+   "sha": "55e7b0576a247308"
+  },
+  {
+   "file": "id/arch-live-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tiga, Think: percakapan dan daftar tools dikirim lewat A-P-I Management ke M-A-I Thinking satu, secara streaming.",
+   "sha": "e7f2a87b4b48c27d"
+  },
+  {
+   "file": "id/arch-live-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Empat, Decide: M-A-I Thinking satu menjawab dengan tool call, misalnya check availability.",
+   "sha": "17a22b89033d99aa"
+  },
+  {
+   "file": "id/arch-live-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lima, Act: orchestrator Anda memanggil Contoso Booking A-P-I dan mendapatkan hasilnya.",
+   "sha": "ef256d8564dcc609"
+  },
+  {
+   "file": "id/arch-live-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Enam, Answer: hasilnya dikirim kembali ke M-A-I Thinking satu, yang lalu melakukan streaming jawaban akhir.",
+   "sha": "b4c7eaabc68b7503"
+  },
+  {
+   "file": "id/arch-live-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tujuh, Speak: setiap kalimat dikirim ke M-A-I Voice dua titik satu Flash sebagai S-S-M-L, dan audionya di-stream kembali.",
+   "sha": "d06a6f3922048679"
+  },
+  {
+   "file": "id/arch-live-8.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Delapan, Reply: penelepon mendengar jawabannya, dan loop dimulai lagi. Managed identity, Key Vault, dan App Insights mendukung setiap hop.",
+   "sha": "f9f2ae2c32358c7c"
+  },
+  {
+   "file": "id/arch-choices-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilihan desain untuk voice agent live: bangun pipeline sendiri, atau biarkan Voice Live mengelola loop audionya. Masing-masing punya trade-off.",
+   "sha": "0f060f8959db6f2f"
+  },
+  {
+   "file": "id/arch-choices-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Opsi satu, custom pipeline, seperti diagram tadi. M-A-I Thinking satu menjadi otak, dengan tools dan state milik Anda, serta kendali penuh atas prompt, retry, logging, dan hand-off ke manusia. Konsekuensinya, Anda membangun sendiri turn detection, barge-in, dan audio streaming, dengan lebih banyak komponen untuk dioperasikan.",
+   "sha": "2300ef546874948b"
+  },
+  {
+   "file": "id/arch-choices-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Opsi dua, Voice Live yang managed: satu WebSocket untuk speech-to-speech, dengan noise suppression, echo cancellation, interruption, dan end-of-turn detection bawaan. Transkripsinya dengan M-A-I Transcribe dua, dan suaranya termasuk M-A-I Voice dua titik satu Flash. Namun M-A-I Thinking satu di dalam Voice Live belum terdokumentasi, jadi verifikasi di P-O-C.",
+   "sha": "5cda521f205e40f8"
+  },
+  {
+   "file": "id/arch-choices-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Anggaran latensi satu giliran, sebagai ilustrasi: teks parsial sekitar 100 milidetik, waktu berpikir bervariasi sesuai pertanyaan, dan Flash sekitar 150 milidetik end-to-end. Tipsnya: mulai dari transkrip parsial, stream token, ucapkan kalimat pertama lebih awal, buat jawaban lisan tetap singkat, dan ukur time-to-first-audio di P-O-C Anda.",
+   "sha": "915a8dfc381c50eb"
+  },
+  {
+   "file": "id/arch-batch-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Reference B: Contoso Learning Studio. Dokumen pelajaran diubah menjadi audio bernarasi dengan caption, dengan gerbang persetujuan manusia.",
+   "sha": "b60bf8dedf3037b2"
+  },
+  {
+   "file": "id/arch-batch-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Satu, Upload: penulis kursus menaruh dokumen pelajaran di Blob storage.",
+   "sha": "7eb59a86eb23afb6"
+  },
+  {
+   "file": "id/arch-batch-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Dua, Trigger: event blob created dari Event Grid memulai narration job.",
+   "sha": "c888eeb5a536dfdb"
+  },
+  {
+   "file": "id/arch-batch-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tiga, Write: M-A-I Thinking satu mengubah dokumen menjadi naskah bergaya lisan, dan terjemahan bila perlu.",
+   "sha": "66151535eb6f5071"
+  },
+  {
+   "file": "id/arch-batch-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Empat, Review: seseorang menyetujui naskahnya. Inilah gerbang kualitas dan kepatuhan.",
+   "sha": "60f64fe694c57b6f"
+  },
+  {
+   "file": "id/arch-batch-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lima, Narrate: M-A-I Voice dua titik satu membacakan naskah yang sudah disetujui. Teks panjang dibagi per bagian, dengan satu suara di 23 bahasa.",
+   "sha": "b6cfcdc1559cf6ac"
+  },
+  {
+   "file": "id/arch-batch-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Enam, Store: file audio disimpan di Blob storage.",
+   "sha": "436b66b360b8c780"
+  },
+  {
+   "file": "id/arch-batch-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tujuh, Caption: M-A-I Transcribe dua membuat caption dengan timestamp per kata, untuk aksesibilitas.",
+   "sha": "5ddb671497546765"
+  },
+  {
+   "file": "id/arch-batch-8.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Delapan, Deliver: Front Door mengirim audio dan caption ke platform pembelajaran. Narasi presentasi ini dibuat dengan cara serupa dalam versi sederhana: naskah yang sudah direview, dibacakan M-A-I Voice dua titik satu, lalu disajikan sebagai file audio.",
+   "sha": "5f97252c0bc3f5b8"
+  },
+  {
+   "file": "id/secure-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Checklist keamanan, data, dan tata kelola: enam area yang perlu dicakup sebelum pilot. Sebagian besar adalah praktik standar Azure.",
+   "sha": "17e929dd63f85c5c"
+  },
+  {
+   "file": "id/secure-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Identity: Microsoft Entra I-D dan managed identity, tanpa key di dalam kode. Network: A-P-I Management sebagai AI gateway, dan private endpoint bila kebijakan Anda mengharuskan; validasi setiap fitur M-A-I di P-O-C. Data: dengan Global Standard, data at rest tetap di geografi Anda, tetapi inference bisa berjalan di region mana pun tempat model di-deploy. Ini penting untuk pelanggan teregulasi di Indonesia, jadi cek aturan sektornya sebelum production.",
+   "sha": "5634b097f176a238"
+  },
+  {
+   "file": "id/secure-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Responsible AI: Foundry menyaring input dan output M-A-I Thinking satu, voice cloning hanya untuk suara yang disetujui, beri tahu orang saat mereka mendengar suara sintetis, dan review manusia untuk keputusan berdampak tinggi. Operations: lacak setiap hop, retry dengan backoff, dan pasang alert. Cost control: budget dan alert, token limit di A-P-I Management, dan perhatikan harga perkenalan yang berakhir 31 Desember 2026.",
+   "sha": "9f1472b16011cc68"
+  },
+  {
+   "file": "id/status-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Cek realita production per November 2026: ketiga A-P-I M-A-I masih public preview. Rencanakan jalurnya, bukan peluncuran besar sekaligus.",
+   "sha": "f1edc9af875d1bd7"
+  },
+  {
+   "file": "id/status-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking satu: public preview sejak 12 Agustus 2026, di Microsoft Foundry dengan Global Standard. Perhatikan: belum ada S-L-A, belum ada P-T-U, ada tier quota, dan teks saja.",
+   "sha": "c6ccbc9a65584071"
+  },
+  {
+   "file": "id/status-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice dua titik satu dan dua titik satu Flash: public preview, di Azure Speech, dan di Voice Live untuk Flash. Voice cloning bersifat gated, dan gaya bicara berbeda per suara.",
+   "sha": "93f74603d8067247"
+  },
+  {
+   "file": "id/status-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Transcribe dua dan dua Streaming: public preview, di Azure Speech dan Voice Live. Harga perkenalannya berakhir 31 Desember 2026.",
+   "sha": "6175a4a58d892d97"
+  },
+  {
+   "file": "id/status-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Transcribe satu sudah deprecated sejak 20 Agustus 2026; pindahlah ke M-A-I Transcribe dua.",
+   "sha": "ba5469d087f74d41"
+  },
+  {
+   "file": "id/status-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice satu dan M-A-I Voice dua adalah versi sebelumnya. Untuk build baru, mulailah di dua titik satu atau dua titik satu Flash.",
+   "sha": "3ca79622db10e935"
+  },
+  {
+   "file": "id/status-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Jalurnya: P-O-C sekarang, untuk membuktikan nilai, latensi, dan biaya dengan data nyata. Lalu pilot, dengan review manusia, monitoring, budget, dan pengguna terbatas. Production, ketika ketersediaan, S-L-A, dan lifecycle sudah memenuhi standar Anda.",
+   "sha": "22ffd08389e5d5bb"
+  },
+  {
+   "file": "id/ch5-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bab lima: Cost. Tiga meter, matematika sederhana, dan kalkulator untuk angka Anda sendiri.",
+   "sha": "c2f2c4954da1977d"
+  },
+  {
+   "file": "id/ch5-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kita bahas tiga meter tagihan, harga list resmi, tiga contoh Contoso, kalkulator biaya live, dan delapan tuas penghematan. Semua angka dihitung dari harga list resmi.",
+   "sha": "af08b9c91011cf5a"
+  },
+  {
+   "file": "id/meters-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Tiga meter, satu tagihan: Thinking ditagih per token, Voice per karakter, dan Transcribe per jam audio.",
+   "sha": "2281be870cd171bd"
+  },
+  {
+   "file": "id/meters-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking satu di Microsoft Foundry: input 2 dolar, cached input 20 sen, dan output 8 dolar, per satu juta token, Global Standard. Ingat, output sudah termasuk token reasoning yang tersembunyi.",
+   "sha": "8419ea51775b68f2"
+  },
+  {
+   "file": "id/meters-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice di Azure Speech: 22 dolar untuk M-A-I Voice dua titik satu dan 15 dolar untuk dua titik satu Flash, per satu juta karakter yang ditagih. Huruf, spasi, tanda baca, dan markup S-S-M-L ikut dihitung, kecuali tag speak dan voice.",
+   "sha": "3f073aa296db32f0"
+  },
+  {
+   "file": "id/meters-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Transcribe di Azure Speech: 10 sen per jam audio untuk M-A-I Transcribe dua, dan 54 sen untuk dua Streaming. Ini harga perkenalan sampai 31 Desember 2026, ditagih per detik dari audio yang Anda kirim.",
+   "sha": "a6b6cd2b801fcfe5"
+  },
+  {
+   "file": "id/meters-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Semua ini harga list dalam dolar Amerika, pay-as-you-go, dicek 29 November 2026. Perjanjian, mata uang, dan region Anda bisa mengubah harganya.",
+   "sha": "3f2390102520a4d9"
+  },
+  {
+   "file": "id/examples-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Berapa biayanya? Ini tiga contoh Contoso, dihitung dari harga list.",
+   "sha": "f453fa8ae0a7a4a4"
+  },
+  {
+   "file": "id/examples-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Contoh A, help desk berbasis teks: 20 ribu percakapan, masing-masing 4 giliran, dengan 3.000 input token per giliran, separuhnya cached, dan 900 output token termasuk reasoning. Totalnya 840 dolar per bulan, dan output menjadi bagian terbesar karena reasoning dihitung sebagai output.",
+   "sha": "0b01e51f53c173f3"
+  },
+  {
+   "file": "id/examples-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Contoh B, Learning Studio: 120 pelajaran, masing-masing 10 menit narasi. M-A-I Thinking satu 6,72 dolar, M-A-I Voice dua titik satu 23,76 dolar, dan M-A-I Transcribe dua 2 dolar. Totalnya 32,48 dolar per bulan, atau sekitar 27 sen per pelajaran.",
+   "sha": "f8060fec4b6a2c56"
+  },
+  {
+   "file": "id/examples-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Contoh C, voice agent live: 15 ribu panggilan, masing-masing 4 menit dengan 6 giliran. M-A-I Thinking satu 459 dolar, M-A-I Voice dua titik satu Flash 364,50 dolar, dan transkripsi streaming 540 dolar. Totalnya 1.363,50 dolar per bulan, atau sekitar 9 sen per panggilan.",
+   "sha": "8896ceb1de8cbdd7"
+  },
+  {
+   "file": "id/examples-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ini hanya biaya pemakaian model; hosting seperti Container Apps, A-P-I Management, telepon, dan monitoring ditagih terpisah. Asumsinya ilustratif, sekitar 900 karakter per menit bicara, jadi ukur pemakaian nyata di P-O-C Anda.",
+   "sha": "4aa47a828906ac69"
+  },
+  {
+   "file": "id/calc-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sekarang giliran Anda: kalkulator biaya. Pilih preset untuk mengulang tiga contoh tadi, lalu ubah angka apa pun. Estimasinya langsung diperbarui, dalam dolar atau rupiah, dengan kurs JISDOR Bank Indonesia 27 November 2026.",
+   "sha": "26277cbd720e5b23"
+  },
+  {
+   "file": "id/calc-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Semua perhitungan berjalan di browser dengan harga list yang sama, dan tidak ada data yang dikirim ke mana pun. Input terbaik berasal dari P-O-C: baca usage dari respons M-A-I Thinking satu, metrik Synthesized Characters untuk M-A-I Voice, dan jam audio untuk M-A-I Transcribe.",
+   "sha": "706647417764f546"
+  },
+  {
+   "file": "id/levers-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Delapan tuas penghematan. Sebagian besar penghematan datang dari tiga pilihan: model suara, prompt caching, dan seberapa banyak model berpikir.",
+   "sha": "2fc36dcf4cdae30d"
+  },
+  {
+   "file": "id/levers-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih Flash untuk suara live, 32 persen lebih murah per karakter. Cache prefix prompt Anda, karena cached input 90 persen lebih murah. Batasi pemikiran dengan max completion tokens, karena reasoning ditagih sebagai output. Dan pangkas history, karena semua yang Anda kirim ulang dihitung sebagai input.",
+   "sha": "33e6d576c6f905e8"
+  },
+  {
+   "file": "id/levers-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Jaga S-S-M-L tetap ramping, karena tag style dan indentasi ikut ditagih. Gunakan batch bila bisa: M-A-I Transcribe dua batch 5,4 kali lebih murah per jam dibanding streaming. Pasang guardrail berupa budget, alert, dan token limit. Dan ukur dulu, baru susun budget dari angka nyata.",
+   "sha": "3fd570f44f155c29"
+  },
+  {
+   "file": "id/ch6-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Bab enam: demo. Sekarang kita praktikkan cara mengonfigurasi setiap model M-A-I, langkah demi langkah. Layarnya simulasi, tetapi langkah dan parameternya mengikuti Microsoft Learn.",
+   "sha": "56bcf81f2ac0d59e"
+  },
+  {
+   "file": "id/ch6-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ada enam demo: menyiapkan project Foundry dan akses tanpa key, lalu M-A-I Voice, M-A-I Transcribe, M-A-I Thinking, M-A-I Image, dan terakhir M-A-I Code.",
+   "sha": "0e822bba0cb67d25"
+  },
+  {
+   "file": "id/demo-setup-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo satu: menyiapkan Microsoft Foundry. Kita buat satu project di region yang tepat, lalu memberi aplikasi akses tanpa key. Kita mulai di a-i titik azure titik com.",
+   "sha": "d051637c8850b966"
+  },
+  {
+   "file": "id/demo-setup-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih Create project, lalu beri nama, misalnya contoso M-A-I demo.",
+   "sha": "eecf5ab7319e79f3"
+  },
+  {
+   "file": "id/demo-setup-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Buka Advanced options dan perhatikan region. Ini penting: menurut tabel region di Microsoft Learn, East US mendukung keempat keluarga M-A-I di Foundry, yaitu Thinking, Voice, Transcribe, dan Image. East US 2 belum punya M-A-I Image dan fast transcription untuk M-A-I Transcribe. Jadi kita pilih East US.",
+   "sha": "712c57c66366f430"
+  },
+  {
+   "file": "id/demo-setup-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih Create. Foundry membuat resource dan project sekaligus.",
+   "sha": "ab873ca440a1fafc"
+  },
+  {
+   "file": "id/demo-setup-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Perhatikan dua endpoint. Model seperti M-A-I Thinking satu dan M-A-I Image memakai endpoint services titik a-i titik azure titik com. Sedangkan Speech, yaitu M-A-I Voice dan M-A-I Transcribe, memakai endpoint cognitive services titik azure titik com.",
+   "sha": "efeb96dea3b0008b"
+  },
+  {
+   "file": "id/demo-setup-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Untuk production, gunakan akses tanpa key. Di Azure portal, buka resource Foundry, pilih Access control, lalu Add role assignment.",
+   "sha": "c5f82ac9a7fc878e"
+  },
+  {
+   "file": "id/demo-setup-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Cari dan pilih role Cognitive Services User. Role ini mengizinkan aplikasi memanggil A-P-I model dan Speech tanpa key. Kalau hanya untuk Speech, ada role yang lebih sempit, yaitu Cognitive Services Speech User.",
+   "sha": "8906aa83b1460d31"
+  },
+  {
+   "file": "id/demo-setup-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di tab Members, pilih managed identity milik aplikasi Anda, lalu Review and assign. Role assignment pun sudah ditambahkan.",
+   "sha": "9064910365f43f3a"
+  },
+  {
+   "file": "id/demo-setup-8.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Fondasinya siap: satu project di East US, dua endpoint, dan aplikasi yang bisa memanggil M-A-I tanpa key di dalam kode.",
+   "sha": "a139f8b5cc3269cb"
+  },
+  {
+   "file": "id/demo-voice-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo dua: M-A-I Voice. Kita pilih suara, mengatur gaya bicara, lalu mendengarkannya.",
+   "sha": "d2a4156b29aee60f"
+  },
+  {
+   "file": "id/demo-voice-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di project, buka Speech, pilih Text to speech, lalu Open in playground. Ini persis langkah dari Microsoft Learn.",
+   "sha": "a68e58a0e1aa184d"
+  },
+  {
+   "file": "id/demo-voice-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Buka daftar suara. Suara M-A-I tampil dengan akhiran nama model. Pilih Grant bahasa Indonesia dengan M-A-I Voice dua titik satu Flash.",
+   "sha": "a1c2b0d818b46249"
+  },
+  {
+   "file": "id/demo-voice-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ketik teksnya. Di sini kita pakai bahasa Indonesia: Selamat pagi! Pesanan Anda sudah kami terima dan akan tiba besok.",
+   "sha": "03fe117da818350c"
+  },
+  {
+   "file": "id/demo-voice-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pindah ke tab S-S-M-L untuk menambahkan gaya bicara. Elemen express-as dengan style customer call center membuat nadanya hangat dan jelas, cocok untuk layanan pelanggan.",
+   "sha": "47a654aa4fdfc8ef"
+  },
+  {
+   "file": "id/demo-voice-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih Play. Yang Anda dengar ini adalah output M-A-I Voice yang asli.",
+   "sha": "5dbb4a3ca942f367"
+  },
+  {
+   "file": "id/demo-voice-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih View code. Nama suara dan S-S-M-L yang sama bekerja di rest dan di setiap S-D-K. Untuk production, gunakan Microsoft Entra I-D, bukan key.",
+   "sha": "6769e8125309a882"
+  },
+  {
+   "file": "id/demo-voice-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice sudah terkonfigurasi: suara adalah satu string, gaya diatur lewat S-S-M-L, dan ganti ke M-A-I Voice dua titik satu untuk narasi berkualitas tertinggi.",
+   "sha": "367e0bb71e2e81d4"
+  },
+  {
+   "file": "id/demo-transcribe-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo tiga: M-A-I Transcribe dua. Cukup satu A-P-I call untuk mendapatkan transkrip lengkap dengan pembicara dan timestamp. Kita pakai file audio dari demo sebelumnya.",
+   "sha": "b7b155cfcd5729ef"
+  },
+  {
+   "file": "id/demo-transcribe-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Kirim request POST ke Fast Transcription A-P-I di endpoint Speech Anda, dengan file audio sebagai lampiran.",
+   "sha": "e2841d8ae7695a22"
+  },
+  {
+   "file": "id/demo-transcribe-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Inilah kuncinya: di bagian definition, aktifkan enhanced mode dan isi model dengan M-A-I Transcribe dua. Tambahkan diarization, timestamp per kata, gaya transkrip clean, dan phrase list untuk istilah seperti Contoso.",
+   "sha": "7d7b7dc06c5e7e91"
+  },
+  {
+   "file": "id/demo-transcribe-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Jalankan. Respons berisi teks lengkap, ditambah daftar frasa.",
+   "sha": "3dedaef53acc18c3"
+  },
+  {
+   "file": "id/demo-transcribe-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Setiap frasa punya label pembicara, dan setiap kata punya offset dan durasi. Ini berguna untuk caption, pencarian, dan navigasi. Contoh JSON di layar hanya ilustrasi.",
+   "sha": "d19ae43b0c8d288f"
+  },
+  {
+   "file": "id/demo-transcribe-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Untuk agent yang live, gunakan M-A-I transcribe dua streaming sebagai model input transcription di Voice Live. Perhatikan juga region: fast transcription dengan M-A-I Transcribe butuh region yang terdaftar, misalnya East US atau Southeast Asia.",
+   "sha": "98616a708be61762"
+  },
+  {
+   "file": "id/demo-transcribe-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih batch untuk file, dan streaming untuk percakapan. Harga perkenalannya 10 sen per jam audio untuk batch, dan 54 sen untuk streaming.",
+   "sha": "b55418f91852cd67"
+  },
+  {
+   "file": "id/demo-thinking-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo empat: M-A-I Thinking satu. Kita deploy model, cek quota, mencoba di playground, lalu melihat kodenya.",
+   "sha": "697156a2575127ef"
+  },
+  {
+   "file": "id/demo-thinking-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Buka Model catalog dan cari M-A-I Thinking satu.",
+   "sha": "e4658cd4efd055b3"
+  },
+  {
+   "file": "id/demo-thinking-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Buka model card-nya. Faktanya: context 256 ribu token, output maksimum 64 ribu, teks ke teks, dan harga 2 dolar untuk input serta 8 dolar untuk output per satu juta token. Lalu pilih Deploy.",
+   "sha": "cf69cc46f8cfc25d"
+  },
+  {
+   "file": "id/demo-thinking-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Beri nama deployment, misalnya M-A-I thinking satu. Deployment type-nya Global Standard, satu-satunya pilihan untuk model ini. Pilih Deploy, dan deployment berhasil.",
+   "sha": "e8d94961b0e7a64c"
+  },
+  {
+   "file": "id/demo-thinking-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sekarang yang sering terlewat: quota. Tier default, Low, bernilai nol token per menit, sehingga setiap panggilan akan dibatasi. Cek tier Anda dan minta yang lebih tinggi sebelum demo.",
+   "sha": "dbd2c4a1a4cbdb1a"
+  },
+  {
+   "file": "id/demo-thinking-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Coba di chat playground. Kita tanya paket Contoso mana yang paling murah untuk 1.200 pengguna. Model berpikir dulu, lalu menjawab. Jawaban di layar hanya ilustrasi.",
+   "sha": "6489f0b42a987ffc"
+  },
+  {
+   "file": "id/demo-thinking-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih View code. Gunakan OpenAI S-D-K dengan base URL yang berakhiran mai v1, token Microsoft Entra I-D, nama deployment sebagai model, dan max completion tokens.",
+   "sha": "6723b4a3aca88b5c"
+  },
+  {
+   "file": "id/demo-thinking-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking satu siap: sudah di-deploy, quota sudah dicek, dan jawaban pertama sudah didapat.",
+   "sha": "95d04a4d88e5bdec"
+  },
+  {
+   "file": "id/demo-image-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo lima: M-A-I Image. Kita deploy model gambar, lalu membuat gambar dari teks.",
+   "sha": "f6d45db1db45d4ac"
+  },
+  {
+   "file": "id/demo-image-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di Model catalog, cari M-A-I Image. Yang terbaru adalah M-A-I Image dua titik tujuh dan dua titik tujuh Flash, masih preview. Di demo ini kita pakai M-A-I Image dua titik enam.",
+   "sha": "408e5255f51d5c05"
+  },
+  {
+   "file": "id/demo-image-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Buka model card dan cek region. M-A-I Image tersedia di East US, West US, Sweden Central, dan West Europe, tetapi tidak di East US 2. Inilah alasan project kita di East US.",
+   "sha": "95ad8514e8ddf557"
+  },
+  {
+   "file": "id/demo-image-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih Deploy, beri nama deployment, dan gunakan Global Standard. Untuk deploy, Anda butuh role Cognitive Services Contributor.",
+   "sha": "a255e30a87158362"
+  },
+  {
+   "file": "id/demo-image-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Buka images playground, lalu tulis prompt: robot pengantar yang ramah di depan toko Contoso di Jakarta, saat matahari terbenam.",
+   "sha": "31b63fc3ec551ba5"
+  },
+  {
+   "file": "id/demo-image-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih Generate. Gambar dikembalikan sebagai data PNG dalam format base64. Gambar di layar hanya ilustrasi, bukan output model.",
+   "sha": "b6280d3186ccaa1b"
+  },
+  {
+   "file": "id/demo-image-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih View code: kirim POST ke mai v1 images generations dengan model, prompt, lebar, dan tinggi, memakai token Entra I-D.",
+   "sha": "4d238f3849208d09"
+  },
+  {
+   "file": "id/demo-image-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Image siap. Selain membuat gambar dari teks, model M-A-I Image juga bisa mengedit gambar lewat edits A-P-I.",
+   "sha": "cdc12457f4c17f90"
+  },
+  {
+   "file": "id/demo-code-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo enam: M-A-I Code. Yang ini tidak butuh resource Azure, karena M-A-I Code ada di dalam GitHub Copilot.",
+   "sha": "4826b5b745801f0a"
+  },
+  {
+   "file": "id/demo-code-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Untuk Copilot Business dan Enterprise, admin harus mengaktifkan policy M-A-I Code satu Flash di pengaturan Copilot. Pengguna individu bisa langsung memilihnya.",
+   "sha": "f6d7d1bb164ce893"
+  },
+  {
+   "file": "id/demo-code-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Di V-S Code, buka Copilot Chat, lalu buka model picker.",
+   "sha": "e3f256f5fbf5d00a"
+  },
+  {
+   "file": "id/demo-code-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pilih M-A-I Code satu Flash. Ada juga versi yang lebih baru, M-A-I Code satu titik satu Flash.",
+   "sha": "4d9eede27d7afdab"
+  },
+  {
+   "file": "id/demo-code-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Minta perubahan, misalnya: tambahkan validasi input di form pesanan beserta unit test. Copilot mengusulkan perubahan dan test-nya. Percakapan di layar hanya ilustrasi.",
+   "sha": "520e636aa1e58fb4"
+  },
+  {
+   "file": "id/demo-code-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Review diff-nya, lalu pilih Keep. Dua file berubah.",
+   "sha": "e1561ad64b5d4c21"
+  },
+  {
+   "file": "id/demo-code-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Selesai. Menurut repo resmi M-A-I Code, M-A-I Code satu titik satu Flash biayanya seperempat dari satu Flash dan bisa menerima input gambar.",
+   "sha": "e0085f8f88090b82"
+  },
+  {
+   "file": "id/start-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Mulai hari ini: jalur pemula 60 menit, dari nol sampai A-P-I call pertama yang berhasil.",
+   "sha": "e5822171c96da84d"
+  },
+  {
+   "file": "id/start-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lima menit, Explore: coba demo M-A-I di M-A-I Playground, di playground titik microsoft titik a-i.",
+   "sha": "778c831a8e5d15f1"
+  },
+  {
+   "file": "id/start-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sepuluh menit, Set up: buat resource dan project Microsoft Foundry di subscription Anda.",
+   "sha": "77a6fbcc2bb10a42"
+  },
+  {
+   "file": "id/start-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sepuluh menit, Listen: di text-to-speech playground, coba suara Grant bahasa Indonesia dengan M-A-I Voice dua titik satu Flash.",
+   "sha": "fae6334b3491dd77"
+  },
+  {
+   "file": "id/start-5.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Lima belas menit, Reason: deploy M-A-I Thinking satu dengan Global Standard, cek quota, lalu chat di playground.",
+   "sha": "222cc602d79d6465"
+  },
+  {
+   "file": "id/start-6.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sepuluh menit, Code: jalankan sampel Python dengan Microsoft Entra I-D.",
+   "sha": "3f2aa863698207d5"
+  },
+  {
+   "file": "id/start-7.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Sepuluh menit, Estimate: masukkan angka Anda ke kalkulator, lalu tulis kriteria sukses P-O-C.",
+   "sha": "78765e453d9b86af"
+  },
+  {
+   "file": "id/start-8.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "P-O-C pertama yang baik: satu perjalanan suara, misalnya cek status pesanan dalam bahasa Indonesia, dengan kriteria sukses untuk akurasi, time-to-first-audio, dan biaya per panggilan.",
+   "sha": "4a22c6816b4a6653"
+  },
+  {
+   "file": "id/recap-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Rangkuman: empat poin untuk setiap level.",
+   "sha": "cea8bad005c948f9"
+  },
+  {
+   "file": "id/recap-1.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "L seratus, Understand. M-A-I adalah Microsoft AI, tim yang membangun model milik Microsoft sendiri. Keluarganya: telinga, otak, dan suara, ditambah Image dan Code. Dibangun dari nol dengan data bersih dan berlisensi, tanpa distillation. Temui di Copilot, coba di playground, dan bangun dengan Foundry.",
+   "sha": "0fa6c86c127b3620"
+  },
+  {
+   "file": "id/recap-2.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "L dua ratus, Use. M-A-I Voice dua titik satu untuk kualitas, dua titik satu Flash untuk agent live, dalam 23 bahasa termasuk bahasa Indonesia. Suara adalah satu string, dan gayanya diatur lewat S-S-M-L. M-A-I Thinking satu punya context 256 ribu token, dengan Chat Completions di path mai v1. Deploy Global Standard, cek quota, dan panggil dengan Entra I-D.",
+   "sha": "8990fa1d0ea57f1e"
+  },
+  {
+   "file": "id/recap-3.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "L tiga ratus, Build. Agent live adalah listen, think, act, dan speak, yang diatur oleh kode Anda. Voice Live mengelola audio, tetapi M-A-I Thinking satu di dalamnya belum terdokumentasi. Preview berarti belum ada S-L-A, belum ada P-T-U, cloning yang gated, dan data bisa diproses secara global. Biaya adalah token, karakter, dan jam audio: modelkan dulu, lalu ukur.",
+   "sha": "44c029165d877e7f"
+  },
+  {
+   "file": "id/recap-4.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Terima kasih, mari kita mulai membangun. Pilih satu perjalanan suara, jalankan jalur pemula 60 menit, lalu ukur akurasi, latensi, dan biayanya.",
+   "sha": "197d043d514882e6"
+  },
+  {
+   "file": "id/sources-0.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Semua angka di presentasi ini bisa ditelusuri ke halaman resmi Microsoft yang tercantum di sini. Hal yang belum didokumentasikan diberi label: verifikasi di P-O-C Anda. Narasi ini dibuat dengan M-A-I Voice dua titik satu, suara Grant bahasa Indonesia. Terima kasih sudah menyimak.",
+   "sha": "55bd1e3b5884526d"
+  },
+  {
+   "file": "samples/voice-what.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": "customer_call_center",
+   "text": "Selamat pagi! Pesanan Anda sudah kami terima dan akan tiba besok.",
+   "sha": "d2d0520248f79659"
+  },
+  {
+   "file": "samples/voice-try.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": null,
+   "text": "Halo! Ini contoh suara MAI.",
+   "sha": "e2e93cde17991b45"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_flash_none.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": null,
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "a268b65e70274ae3"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_flash_customer_call_center.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": "customer_call_center",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "29fea03d5fd644fd"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_flash_agent.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": "agent",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "344f1df48471057a"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_flash_narrator.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": "narrator",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "9092f5693f999e40"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_flash_educational.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": "educational",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "0ea3d91b5f82c464"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_flash_audiobook.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": "audiobook",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "f8f6643f3265a794"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_flash_neutral.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1-Flash",
+   "style": "neutral",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "b468eac6da69b11f"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_21_none.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": null,
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "46cb182f32ae8702"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_21_customer_call_center.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "customer_call_center",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "c255cfec8ff70600"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_21_agent.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "agent",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "7e3004563d1eb41a"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_21_narrator.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "narrator",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "40b98326e5d99c70"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_21_educational.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "57c2d8ff8ed20fa3"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_21_audiobook.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "audiobook",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "3837ad6368b70056"
+  },
+  {
+   "file": "samples/pg_id-ID-Grant_21_neutral.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Grant:MAI-Voice-2.1",
+   "style": "neutral",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "9ec72c31f045e5cc"
+  },
+  {
+   "file": "samples/pg_id-ID-Harper_flash_none.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Harper:MAI-Voice-2.1-Flash",
+   "style": null,
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "d0c6b50b8c5d59eb"
+  },
+  {
+   "file": "samples/pg_id-ID-Harper_flash_neutral.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Harper:MAI-Voice-2.1-Flash",
+   "style": "neutral",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "a28122948647fc44"
+  },
+  {
+   "file": "samples/pg_id-ID-Harper_21_none.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Harper:MAI-Voice-2.1",
+   "style": null,
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "c168d1e6a16e568c"
+  },
+  {
+   "file": "samples/pg_id-ID-Harper_21_neutral.mp3",
+   "lang": "id-ID",
+   "voice": "id-ID-Harper:MAI-Voice-2.1",
+   "style": "neutral",
+   "text": "Selamat datang di Contoso. Ada yang bisa saya bantu hari ini?",
+   "sha": "147b9cfdc10421d5"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_none.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": null,
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "1d5f12a3f330cbfe"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_customer_call_center.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "customer_call_center",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "d3dcbfb4dd8a4740"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_agent.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "agent",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "ad2fb95e18a07585"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_narrator.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "narrator",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "3d85d8864dd8d6bd"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_excited.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "excited",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "a2fdbbb31ceac14a"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_happy.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "happy",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "9bb8c96f7df9b03d"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_hopeful.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "hopeful",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "ede567664fb07525"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_sad.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "sad",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "2e24ca864b33821b"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_whispering.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "whispering",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "05d4077ea475d9e6"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_softvoice.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "softvoice",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "a845ebd4b6eeb7df"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_shouting.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "shouting",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "46af0e41c8fe7336"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_flash_neutral.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1-Flash",
+   "style": "neutral",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "d23fdfcd7332fc83"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_none.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": null,
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "8154763a3921e04a"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_customer_call_center.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "customer_call_center",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "018ef7f1b6e0c6d3"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_agent.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "agent",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "0098769b25422123"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_narrator.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "narrator",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "51608b7a62d0f591"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_excited.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "excited",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "b6f4afdfd250bdd7"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_happy.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "happy",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "16d1906678c8dea8"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_hopeful.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "hopeful",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "a96ad41f84cce5df"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_sad.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "sad",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "9e77dc0b8e548e91"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_whispering.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "whispering",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "f81b45ddee2bdb80"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_softvoice.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "softvoice",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "f66c9aa09626782f"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_shouting.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "shouting",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "8db90e8f591fcc5f"
+  },
+  {
+   "file": "samples/pg_en-US-Harper_21_neutral.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Harper:MAI-Voice-2.1",
+   "style": "neutral",
+   "text": "Welcome to Contoso. How can I help you today?",
+   "sha": "ad69237a82370c3d"
+  }
+ ],
+ "stats": {
+  "clips": 277,
+  "narration_clips": 233,
+  "sample_clips": 44,
+  "billable_chars": 57464,
+  "narration_billable_chars": 53160,
+  "narration_text_chars": 39879,
+  "est_usd": 1.2486
+ }
+}
