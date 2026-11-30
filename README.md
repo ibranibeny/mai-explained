@@ -1,35 +1,36 @@
 # MAI, explained from zero
 
-An animated, click-through learning deck about **Microsoft AI (MAI)** models — **MAI-Voice**, **MAI-Thinking**, **MAI-Transcribe**, **MAI-Image** and **MAI-Code** — that climbs from **L100** (zero knowledge) to **L300** (architecture, production limits and cost).
+An animated, click-through learning deck about **Microsoft AI (MAI)** models — **MAI-Voice**, **MAI-Thinking**, **MAI-Transcribe**, **MAI-Image** and **MAI-Code** — from zero knowledge to architecture, configuration, production limits and cost.
 
 **Live deck:** https://ibranibeny.github.io/mai-explained/
 
 ## What's inside (47 slides, 7 chapters)
 
-| Chapter | Level | Topics |
+| Chapter | Stage | Topics |
 |---|---|---|
-| 1 · What is MAI? | L100 | What a model is, who Microsoft AI is, the MAI family, where you meet it, 10 key words |
-| 2 · MAI-Voice | L100–L200 | Text-to-speech, MAI-Voice-2.1 vs 2.1-Flash, voice names (incl. Indonesian), SSML styles with real audio, consent-based voice cloning, three ways to try it |
-| 3 · MAI-Thinking | L100–L300 | Reasoning models, MAI-Thinking-1 at a glance, Mixture of Experts, how it was built, benchmarks, deploy and call, agents, nine gotchas |
-| 4 · Architecture | L300 | Azure building blocks, a live voice agent, design choices, a batch narration pipeline, security and preview limits |
-| 5 · Cost | L200–L300 | Three meters, list prices, three Contoso examples, live calculator (USD / IDR), eight cost levers |
-| 6 · Demo: configure MAI | L200 | Click-through simulations: Foundry project and keyless access, MAI-Voice, MAI-Transcribe-2, MAI-Thinking-1, MAI-Image, MAI-Code |
-| 7 · Next steps | L100–L300 | A 60-minute starter path, recap, sources and honesty notes |
+| 1 · What is MAI? | Understand | What a model is, who Microsoft AI is, the MAI family, where you meet it, 10 key words |
+| 2 · MAI-Voice | Understand → Use | Text-to-speech, MAI-Voice-2.1 vs 2.1-Flash, voice names (incl. Indonesian), SSML styles with real audio, consent-based voice cloning, three ways to try it |
+| 3 · MAI-Thinking | Understand → Build | Reasoning models, MAI-Thinking-1 at a glance, Mixture of Experts, how it was built, benchmarks, deploy and call, agents, nine gotchas |
+| 4 · Architecture | Build | Azure building blocks, a live voice agent, design choices, a batch narration pipeline, security and preview limits |
+| 5 · Cost | Use → Build | Three meters, list prices, three Contoso examples, live calculator (USD / IDR), eight cost levers |
+| 6 · Demo: configure MAI | Use | Click-through simulations: Foundry project and keyless access, MAI-Voice, MAI-Transcribe-2, MAI-Thinking-1, MAI-Image, MAI-Code |
+| 7 · Next steps | All | A 60-minute starter path, recap, sources and honesty notes |
 
 ## Present it
 
 | Key | Action |
 |---|---|
 | → / Space / click | Next animation or slide |
-| **P** | Play / stop the **Bahasa Indonesia narration** (MAI-Voice) |
+| **P** | Play / stop the narration (MAI-Voice) |
+| **L** | Switch the narration between **Bahasa Indonesia** and **English** |
 | C | Narration captions on / off |
 | N / O / F / ? | Speaker notes / overview / full screen / help |
 
-The narration is a **synthetic voice** generated with **MAI-Voice-2.1** (voice `id-ID-Grant`, style `educational`) through Azure Speech in Microsoft Foundry. Each click step has its own clip, so the deck presents itself and advances when a clip ends; captions show the script. The SSML slide and the demos also play real MAI-Voice samples.
+The narration is a **synthetic voice** generated with **MAI-Voice-2.1** through Azure Speech in Microsoft Foundry, in two languages with the same persona: `id-ID-Grant` and `en-US-Grant` (style `educational`). Each click step has its own clip, so the deck presents itself and advances when a clip ends; captions show the script. The SSML slide and the demos also play real MAI-Voice samples.
 
 ## How the audio is made (keyless)
 
-`.github/workflows/narrate.yml` runs `tools/narrate.py`, which reads `narration/id.json`, calls MAI-Voice and commits the MP3 files to `audio/`. Sign-in uses **GitHub OIDC → Microsoft Entra ID workload identity federation**: no keys or secrets are stored anywhere.
+`.github/workflows/narrate.yml` runs `tools/narrate.py`, which reads `narration/clips.json`, calls MAI-Voice and commits the MP3 files to `audio/`. Sign-in uses **GitHub OIDC → Microsoft Entra ID workload identity federation**: no keys or secrets are stored anywhere.
 
 One-time set-up:
 
@@ -39,7 +40,7 @@ One-time set-up:
 2. Save that value as the repository variable **`MAI_SPEECH`** (Settings → Secrets and variables → Actions → Variables).
 3. Run the **Narrate with MAI-Voice** workflow. Later edits to `narration/` re-run it automatically; unchanged clips are skipped.
 
-At list prices the full narration and samples are about 57,000 billable characters — roughly **US$1.25** per full regeneration.
+At list prices both narration tracks plus the samples are about 109,000 billable characters — roughly **US$2.40** for a full regeneration; unchanged clips are never re-generated.
 
 ## Sources
 

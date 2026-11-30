@@ -6,8 +6,8 @@ Sign-in is keyless: the GitHub workflow's OIDC token is exchanged for a Microsof
 "Cognitive Services Speech User" role on the Microsoft Foundry resource.
 No keys are used, stored or printed.
 
-Input : narration/id.json   (built from the deck source; one clip per click step + samples)
-Output: audio/id/*.mp3, audio/samples/*.mp3, audio/manifest.json
+Input : narration/clips.json (built from the deck source; one clip per click step and language + samples)
+Output: audio/id/*.mp3, audio/en/*.mp3, audio/samples/*.mp3, audio/manifest.json
 Config: MAI_SPEECH (GitHub Actions variable, JSON): client_id, tenant, endpoint, region[, resource_id]
 """
 import concurrent.futures as cf
@@ -23,7 +23,7 @@ from xml.sax.saxutils import escape
 import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JOB = json.load(open(os.path.join(ROOT, "narration", "id.json"), encoding="utf-8"))
+JOB = json.load(open(os.path.join(ROOT, "narration", "clips.json"), encoding="utf-8"))
 OUT = os.path.join(ROOT, "audio")
 MAN = os.path.join(OUT, "manifest.json")
 CFG = json.loads(os.environ.get("MAI_SPEECH") or "{}")
@@ -207,14 +207,14 @@ def main():
         for k in list(clips_out):
             if k not in keep:
                 clips_out.pop(k)
-        for sub in ("id", "samples"):
+        for sub in ("id", "en", "samples"):
             d = os.path.join(OUT, sub)
             for f in (os.listdir(d) if os.path.isdir(d) else []):
                 if f"{sub}/{f}" not in keep:
                     os.remove(os.path.join(d, f))
     chars = sum(v["chars"] for v in clips_out.values())
     usd = sum(v["chars"] / 1e6 * PRICE.get(v.get("model", "MAI-Voice-2.1"), 22.0) for v in clips_out.values())
-    man = {"voice": JOB["voice"], "style": JOB["style"], "format": FMT,
+    man = {"voices": sorted({c["voice"] for c in JOB["clips"]}), "format": FMT,
            "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "auth": method[0] if method else man.get("auth", ""),
            "totals": {"clips": len(clips_out), "billable_chars": chars, "list_price_usd": round(usd, 4),
@@ -225,7 +225,7 @@ def main():
         json.dump(man, fh, indent=1, ensure_ascii=False)
     log(f"Done: {len(done)} new, {len(failed)} failed; {len(clips_out)} clips, {chars:,} billable characters "
         f"≈ ${usd:.2f} at list price")
-    if any(f.startswith("id/") for f in failed):
+    if any(f.startswith(("id/", "en/")) for f in failed):
         sys.exit("Some narration clips failed — see the log above.")
 
 

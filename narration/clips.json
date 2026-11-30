@@ -1,63 +1,61 @@
 {
  "format": "audio-24khz-48kbitrate-mono-mp3",
- "voice": "id-ID-Grant:MAI-Voice-2.1",
- "style": "educational",
  "clips": [
   {
    "file": "id/cover-0.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Selamat datang. Presentasi ini menjelaskan M-A-I, yaitu Microsoft AI, dari nol. Fokus kita dua model: M-A-I Voice untuk suara, dan M-A-I Thinking untuk reasoning. Kita naik bertahap dari L seratus, L dua ratus, sampai L tiga ratus: dari apa itu model, cara mencobanya, arsitekturnya, sampai biayanya. Semua fakta berasal dari sumber resmi Microsoft per 29 November 2026. Sebagai catatan, suara yang Anda dengar ini adalah suara sintetis, dibuat dengan M-A-I Voice dua titik satu, memakai suara Grant dalam bahasa Indonesia.",
-   "sha": "c4da70c15fe964ce"
+   "text": "Selamat datang. Presentasi ini menjelaskan M-A-I, yaitu Microsoft AI, dari nol. Fokus kita dua model: M-A-I Voice untuk suara, dan M-A-I Thinking untuk reasoning. Kita bahas bertahap: dari apa itu model, cara mencoba dan mengonfigurasinya, arsitekturnya, sampai biayanya. Semua fakta berasal dari sumber resmi Microsoft per 29 November 2026. Sebagai catatan, suara yang Anda dengar ini adalah suara sintetis, dibuat dengan M-A-I Voice dua titik satu, memakai suara Grant dalam bahasa Indonesia.",
+   "sha": "0f3c883e3bc50d4b"
   },
   {
    "file": "id/path-0.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Ini peta belajar kita: tiga level dan tujuh bab, dari pertanyaan apa itu, sampai bagaimana membangun dan membayarnya.",
-   "sha": "71ad72882bdc0ffe"
+   "text": "Ini peta belajar kita: tiga tahap dan tujuh bab, dari pertanyaan apa itu, sampai bagaimana membangun dan membayarnya.",
+   "sha": "da0c2a503fc826a5"
   },
   {
    "file": "id/path-1.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Level L seratus, Understand: apa itu AI model, siapa Microsoft AI, keluarga model M-A-I, dan di mana Anda sudah bertemu M-A-I.",
-   "sha": "5ad5774f046c6e80"
+   "text": "Tahap pertama, Understand: apa itu AI model, siapa Microsoft AI, keluarga model M-A-I, dan di mana Anda sudah bertemu M-A-I.",
+   "sha": "bbb13c3678565398"
   },
   {
    "file": "id/path-2.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Level L dua ratus, Use: bagaimana M-A-I Voice dan M-A-I Thinking bekerja, cara mencobanya di portal, dan cara membuat A-P-I call pertama.",
-   "sha": "e70f85c89008916b"
+   "text": "Tahap kedua, Use: bagaimana M-A-I Voice dan M-A-I Thinking bekerja, cara mencobanya di portal, dan cara membuat A-P-I call pertama.",
+   "sha": "ce0e3ade8407e2bd"
   },
   {
    "file": "id/path-3.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Level L tiga ratus, Build: reference architecture, keamanan, batasan masa preview, dan model biaya yang bisa Anda pakai ulang.",
-   "sha": "80c963be418ad8cc"
+   "text": "Tahap ketiga, Build: reference architecture, keamanan, batasan masa preview, dan model biaya yang bisa Anda pakai ulang.",
+   "sha": "9811567ed220d4cd"
   },
   {
    "file": "id/path-4.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Di sebelah kanan ada tujuh bab, termasuk demo konfigurasi, yang bisa langsung Anda klik. Badge di pojok kanan atas setiap slide menunjukkan level pembahasannya.",
-   "sha": "6bd3372a30a45e6a"
+   "text": "Di sebelah kanan ada tujuh bab, termasuk demo konfigurasi, yang bisa langsung Anda klik.",
+   "sha": "ebc8d83ab5f2a4de"
   },
   {
    "file": "id/ch1-0.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Bab satu: apa itu M-A-I? Bab ini murni L seratus, dengan bahasa sederhana, tanpa perlu latar belakang AI.",
-   "sha": "4991a84816eb893f"
+   "text": "Bab satu: apa itu M-A-I? Bab ini membahas dasar-dasarnya dengan bahasa sederhana, tanpa perlu latar belakang AI.",
+   "sha": "6244f0f22b4e73a9"
   },
   {
    "file": "id/ch1-5.mp3",
@@ -600,8 +598,8 @@
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Kita naik dari L seratus, apa itu reasoning, ke L dua ratus, cara deploy dan memanggil A-P-I-nya, sampai L tiga ratus: tools, memory, dan jebakan yang perlu dihindari.",
-   "sha": "84d112ccfcf034c3"
+   "text": "Kita mulai dari apa itu reasoning, lalu cara deploy dan memanggil A-P-I-nya, sampai tools, memory, dan jebakan yang perlu dihindari.",
+   "sha": "885e9ce628c97431"
   },
   {
    "file": "id/reasoning-0.mp3",
@@ -848,8 +846,8 @@
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Sekarang L tiga ratus: agent. Model yang memutuskan, kode Anda yang bertindak, dan reasoning state terenkripsi menjaga agent multi-turn tetap koheren.",
-   "sha": "fbeb18b6f6be13e2"
+   "text": "Sekarang tentang agent. Model yang memutuskan, kode Anda yang bertindak, dan reasoning state terenkripsi menjaga agent multi-turn tetap koheren.",
+   "sha": "f63a702419fbc8a7"
   },
   {
    "file": "id/think-agent-1.mp3",
@@ -1824,32 +1822,32 @@
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "Rangkuman: empat poin untuk setiap level.",
-   "sha": "cea8bad005c948f9"
+   "text": "Rangkuman: empat poin untuk setiap tahap.",
+   "sha": "200a8f466fb324b5"
   },
   {
    "file": "id/recap-1.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "L seratus, Understand. M-A-I adalah Microsoft AI, tim yang membangun model milik Microsoft sendiri. Keluarganya: telinga, otak, dan suara, ditambah Image dan Code. Dibangun dari nol dengan data bersih dan berlisensi, tanpa distillation. Temui di Copilot, coba di playground, dan bangun dengan Foundry.",
-   "sha": "0fa6c86c127b3620"
+   "text": "Understand. M-A-I adalah Microsoft AI, tim yang membangun model milik Microsoft sendiri. Keluarganya: telinga, otak, dan suara, ditambah Image dan Code. Dibangun dari nol dengan data bersih dan berlisensi, tanpa distillation. Temui di Copilot, coba di playground, dan bangun dengan Foundry.",
+   "sha": "916ec330236cd1f4"
   },
   {
    "file": "id/recap-2.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "L dua ratus, Use. M-A-I Voice dua titik satu untuk kualitas, dua titik satu Flash untuk agent live, dalam 23 bahasa termasuk bahasa Indonesia. Suara adalah satu string, dan gayanya diatur lewat S-S-M-L. M-A-I Thinking satu punya context 256 ribu token, dengan Chat Completions di path mai v1. Deploy Global Standard, cek quota, dan panggil dengan Entra I-D.",
-   "sha": "8990fa1d0ea57f1e"
+   "text": "Use. M-A-I Voice dua titik satu untuk kualitas, dua titik satu Flash untuk agent live, dalam 23 bahasa termasuk bahasa Indonesia. Suara adalah satu string, dan gayanya diatur lewat S-S-M-L. M-A-I Thinking satu punya context 256 ribu token, dengan Chat Completions di path mai v1. Deploy Global Standard, cek quota, dan panggil dengan Entra I-D.",
+   "sha": "cf9e8522891c4ddf"
   },
   {
    "file": "id/recap-3.mp3",
    "lang": "id-ID",
    "voice": "id-ID-Grant:MAI-Voice-2.1",
    "style": "educational",
-   "text": "L tiga ratus, Build. Agent live adalah listen, think, act, dan speak, yang diatur oleh kode Anda. Voice Live mengelola audio, tetapi M-A-I Thinking satu di dalamnya belum terdokumentasi. Preview berarti belum ada S-L-A, belum ada P-T-U, cloning yang gated, dan data bisa diproses secara global. Biaya adalah token, karakter, dan jam audio: modelkan dulu, lalu ukur.",
-   "sha": "44c029165d877e7f"
+   "text": "Build. Agent live adalah listen, think, act, dan speak, yang diatur oleh kode Anda. Voice Live mengelola audio, tetapi M-A-I Thinking satu di dalamnya belum terdokumentasi. Preview berarti belum ada S-L-A, belum ada P-T-U, cloning yang gated, dan data bisa diproses secara global. Biaya adalah token, karakter, dan jam audio: modelkan dulu, lalu ukur.",
+   "sha": "762de04acea5819d"
   },
   {
    "file": "id/recap-4.mp3",
@@ -1866,6 +1864,1870 @@
    "style": "educational",
    "text": "Semua angka di presentasi ini bisa ditelusuri ke halaman resmi Microsoft yang tercantum di sini. Hal yang belum didokumentasikan diberi label: verifikasi di P-O-C Anda. Narasi ini dibuat dengan M-A-I Voice dua titik satu, suara Grant bahasa Indonesia. Terima kasih sudah menyimak.",
    "sha": "55bd1e3b5884526d"
+  },
+  {
+   "file": "en/cover-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Welcome. This deck explains M-A-I, Microsoft AI, from zero. We focus on two models: M-A-I Voice for speech, and M-A-I Thinking for reasoning. We go step by step: what a model is, how to try and configure it, the architecture, and the cost. Every fact comes from official Microsoft sources as of 29 November 2026. Please note that the voice you are hearing is synthetic. It was created with M-A-I Voice two point one, using the voice Grant.",
+   "sha": "af5f4312e9692f20"
+  },
+  {
+   "file": "en/path-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Here is our learning path: three stages and seven chapters, from what is it, to how do I build it and pay for it.",
+   "sha": "af8bca9fab9ef318"
+  },
+  {
+   "file": "en/path-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Stage one, Understand: what an AI model is, who Microsoft AI is, the M-A-I model family, and where you already meet M-A-I.",
+   "sha": "1810a070c000def0"
+  },
+  {
+   "file": "en/path-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Stage two, Use: how M-A-I Voice and M-A-I Thinking work, how to try them in the portal, and how to make your first A-P-I call.",
+   "sha": "0139606a4b33d0cb"
+  },
+  {
+   "file": "en/path-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Stage three, Build: reference architectures, security, preview limits, and a cost model you can reuse.",
+   "sha": "53f5f787b1057d80"
+  },
+  {
+   "file": "en/path-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "On the right are the seven chapters, including the configuration demos. Click any chapter to jump straight to it.",
+   "sha": "a0e63dfbbd998f97"
+  },
+  {
+   "file": "en/ch1-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Chapter one: what is M-A-I? This chapter covers the basics in plain language, with no AI background needed.",
+   "sha": "983ff014f4354963"
+  },
+  {
+   "file": "en/ch1-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "We'll cover what an AI model is, who Microsoft AI is, the M-A-I model family, where you already meet M-A-I, and ten words that unlock the rest.",
+   "sha": "06508755ea72ca42"
+  },
+  {
+   "file": "en/model-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "First, what is an AI model? A model is a program that has learned patterns from a huge number of examples, so it can turn one kind of input into a useful output.",
+   "sha": "de8ac681e3e9a423"
+  },
+  {
+   "file": "en/model-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Example one, M-A-I Voice. This is text-to-speech: you give it words, and it produces a voice that sounds human.",
+   "sha": "aad1ec6d1c5841e1"
+  },
+  {
+   "file": "en/model-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Example two, M-A-I Transcribe. It's the opposite, speech-to-text: you give it audio, and it gives you back the words.",
+   "sha": "631b4be3e2b24e11"
+  },
+  {
+   "file": "en/model-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Example three, M-A-I Thinking. This is a reasoning model: it works through the steps first, and then answers. For example: which plan is cheapest for 1,200 users?",
+   "sha": "a1fc538ba8469727"
+  },
+  {
+   "file": "en/model-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A key point for beginners: you don't install these models. Microsoft runs them in Azure. Your app simply sends a request over the internet, an A-P-I call, and the result comes back in seconds.",
+   "sha": "5b445f88ea332f0e"
+  },
+  {
+   "file": "en/who-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I stands for Microsoft AI: the team at Microsoft, led by Mustafa Suleyman, that builds Microsoft's own, first-party AI models.",
+   "sha": "1c6353cd522a21f8"
+  },
+  {
+   "file": "en/who-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Its mission is called Humanist Superintelligence: advanced AI designed to serve people and organizations, not to replace them.",
+   "sha": "82ac2a120e636c9a"
+  },
+  {
+   "file": "en/who-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Learned, not copied. M-A-I Thinking one was trained from scratch, without distillation from other labs' models.",
+   "sha": "21405dcbca2146e8"
+  },
+  {
+   "file": "en/who-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The data is clean and traceable: licensed and public human-generated data, processed in-house. So enterprises can trust where the model came from.",
+   "sha": "6a6daa49727209d0"
+  },
+  {
+   "file": "en/who-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The M-A-I models are built as one family, for reasoning, voice, transcription, images and code, sharing the same infrastructure and data lineage. They ship through Microsoft Foundry, and through partners such as OpenRouter, Fireworks and Baseten.",
+   "sha": "4ecccd07600987b4"
+  },
+  {
+   "file": "en/who-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "And it's not either-or. Microsoft keeps using the best models from its own team, from its partners, and from the open-source community.",
+   "sha": "aa2fb51a21f1bddc"
+  },
+  {
+   "file": "en/family-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Meet the M-A-I family. Picture an assistant with senses: M-A-I gives it ears, a brain and a voice, plus imagination and hands.",
+   "sha": "f73c9e4e87cbfcba"
+  },
+  {
+   "file": "en/family-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The ears: M-A-I Transcribe, which turns speech into text in 60 languages, with speaker labels and word timestamps. The latest version is M-A-I Transcribe two, including a Streaming version.",
+   "sha": "8e079378b42fb3bf"
+  },
+  {
+   "file": "en/family-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The brain: M-A-I Thinking, a reasoning model that thinks step by step before it answers, and is especially strong at maths and coding. The latest version is M-A-I Thinking one.",
+   "sha": "8ac66ba4b5e9a477"
+  },
+  {
+   "file": "en/family-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The voice: M-A-I Voice, which turns text into natural, expressive speech in 23 languages, with one consistent voice identity. The latest versions are M-A-I Voice two point one and two point one Flash.",
+   "sha": "9e861d84b9e12d34"
+  },
+  {
+   "file": "en/family-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The imagination: M-A-I Image, which creates and edits images from a text description. The latest version is M-A-I Image two point seven, still in preview.",
+   "sha": "a3c4c34fafb5e744"
+  },
+  {
+   "file": "en/family-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The hands: M-A-I Code, a coding model built for GitHub Copilot and V-S Code. The latest version is M-A-I Code one point one Flash.",
+   "sha": "6b65e41b9c168c7d"
+  },
+  {
+   "file": "en/family-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Today we go deep on the voice and the brain: M-A-I Voice and M-A-I Thinking. M-A-I Transcribe appears as a helper, because a real voice agent needs ears, not just a mouth.",
+   "sha": "27095c5737d26520"
+  },
+  {
+   "file": "en/timeline-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "How fast did M-A-I arrive? In about fifteen months, it went from two experimental models to a full family.",
+   "sha": "03e992359de3fff1"
+  },
+  {
+   "file": "en/timeline-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "August 2025: the first two in-house models. M-A-I Voice one, which became the voice of Copilot Daily and Podcasts, and M-A-I one preview.",
+   "sha": "8b9bf74bc8fe695b"
+  },
+  {
+   "file": "en/timeline-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "April 2026: model cards for M-A-I Voice one and M-A-I Transcribe one arrive for developers in Azure Speech.",
+   "sha": "e8a6aa413ee865e2"
+  },
+  {
+   "file": "en/timeline-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "2 June 2026, at Build: seven M-A-I models are announced, including M-A-I Thinking one, M-A-I Voice two, M-A-I Transcribe one point five and M-A-I Code one Flash.",
+   "sha": "b3b9e18664b42d42"
+  },
+  {
+   "file": "en/timeline-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "12 August 2026: M-A-I Thinking one enters public preview in Microsoft Foundry.",
+   "sha": "1b3d66e790ef2948"
+  },
+  {
+   "file": "en/timeline-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "September 2026: M-A-I Transcribe two, with 60 languages, speaker diarization and word timestamps.",
+   "sha": "b477796e96c8beaf"
+  },
+  {
+   "file": "en/timeline-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "1 October 2026: M-A-I Voice two point one, two point one Flash and M-A-I Transcribe two Streaming launch.",
+   "sha": "e0ae993c3dd6d335"
+  },
+  {
+   "file": "en/timeline-8.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "As of November 2026, the developer APIs for M-A-I Thinking, M-A-I Voice two point one and M-A-I Transcribe two are still in public preview, with no S-L-A yet. They're perfect for a proof of concept, but plan production with care.",
+   "sha": "fc135ba68c3d4554"
+  },
+  {
+   "file": "en/where-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Where do you meet M-A-I? There are three doors; pick the one that matches what you want to do.",
+   "sha": "319e80c43aea5f5d"
+  },
+  {
+   "file": "en/where-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Door one: use it inside Microsoft products. Copilot Daily and Podcasts speak with M-A-I Voice one, and GitHub Copilot and V-S Code use M-A-I Code one Flash. There's nothing to set up.",
+   "sha": "5b069c351badd2ce"
+  },
+  {
+   "file": "en/where-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Door two: try it in a browser, with no code. There's the M-A-I Playground, with demos such as Chatter and Duo A-I, and the playgrounds in Foundry, where you can chat with M-A-I Thinking one and listen to M-A-I Voice voices.",
+   "sha": "7cf7e9d3fcf99b51"
+  },
+  {
+   "file": "en/where-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Door three: build with it in your own apps. Microsoft Foundry for M-A-I Thinking one, and Azure Speech in Foundry Tools for M-A-I Voice and M-A-I Transcribe, billed to your Azure subscription. That's the path the rest of this deck follows.",
+   "sha": "032354e95cb0acc3"
+  },
+  {
+   "file": "en/where-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Microsoft AI also distributes M-A-I models through partners such as OpenRouter, Fireworks and Baseten.",
+   "sha": "61b64f88ec4d6bf5"
+  },
+  {
+   "file": "en/words-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Before we go on, here are ten words you'll keep meeting. Try to guess each meaning before the card flips.",
+   "sha": "90a3584af342ab74"
+  },
+  {
+   "file": "en/words-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A model is a trained program that turns input into output. A prompt is the instruction or question you send. A token is a small chunk of text; text models count, and bill, in tokens. A character is every letter, space and punctuation mark; text-to-speech is billed per character. The context window is how much a model can read and write in one request; for M-A-I Thinking one, that's 256 thousand tokens, roughly 600 pages.",
+   "sha": "2a527ffb09a564b3"
+  },
+  {
+   "file": "en/words-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Reasoning is the hidden thinking a model does before it answers, and it counts as output tokens. An A-P-I and its endpoint are the web address your app calls. A deployment is your ready-to-call instance of a model in Microsoft Foundry. S-S-M-L is X-M-L markup that tells a voice what to say, and how to say it. And preview means an early release with no S-L-A: great for trials, but not yet recommended for production.",
+   "sha": "085e99eac18d9a97"
+  },
+  {
+   "file": "en/words-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Click any card to flip it. The two billing units that matter most later: tokens for M-A-I Thinking, and characters for M-A-I Voice. M-A-I Transcribe is billed per audio hour.",
+   "sha": "0d84281dd2198946"
+  },
+  {
+   "file": "en/ch2-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Chapter two: M-A-I Voice. Text goes in, and natural, expressive speech comes out, in 23 languages.",
+   "sha": "89d29753c75c147e"
+  },
+  {
+   "file": "en/ch2-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "We'll cover what text-to-speech does, the M-A-I Voice line-up, voice names and emotion styles, brand voices with consent, and three ways to try it.",
+   "sha": "d8a633be2653af75"
+  },
+  {
+   "file": "en/voice-what-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "What does M-A-I Voice do? Give it text, and it gives back natural, expressive speech, with the emotion you ask for.",
+   "sha": "63529440482964c8"
+  },
+  {
+   "file": "en/voice-what-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "For example, the app sends a sentence in Indonesian that means: Good morning! We've received your order, and it will arrive tomorrow.",
+   "sha": "373832ebcd559884"
+  },
+  {
+   "file": "en/voice-what-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice reads it with Grant, the Indonesian voice, in the customer call center style, using M-A-I Voice two point one Flash. Let's listen.",
+   "sha": "9d7b883e789b50b4"
+  },
+  {
+   "file": "en/voice-what-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Five strengths. Expressive, with human-like intonation, rhythm and emotion. Controllable: you pick a speaking style with S-S-M-L. Multilingual: 23 languages, with one voice identity. Stable over long-form content, such as audiobooks and lectures. And a fast option, M-A-I Voice two point one Flash, for voice agents and I-V-R.",
+   "sha": "3824374f05c8aa59"
+  },
+  {
+   "file": "en/voice-lineup-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The M-A-I Voice line-up: four generations in fourteen months. Today you choose between quality, that's two point one, and speed, that's two point one Flash.",
+   "sha": "c9a4e444f60b1591"
+  },
+  {
+   "file": "en/voice-lineup-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "August 2025, M-A-I Voice one: the first M-A-I voice model, in English. According to Microsoft, it generates a minute of audio in under a second on a single G-P-U, and it powers Copilot Daily and Podcasts.",
+   "sha": "8ea95e6382cde1a2"
+  },
+  {
+   "file": "en/voice-lineup-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "June 2026, M-A-I Voice two: 15 languages, voice prompting from a short consented sample, and preferred over M-A-I Voice one in 72 percent of side-by-side tests, according to Microsoft.",
+   "sha": "211ce171e54dba46"
+  },
+  {
+   "file": "en/voice-lineup-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "October 2026, M-A-I Voice two point one: the highest fidelity, 23 languages, one voice identity across every language, and consistent over long narration. It costs 22 dollars per million characters.",
+   "sha": "c98000ca3a114de5"
+  },
+  {
+   "file": "en/voice-lineup-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Then M-A-I Voice two point one Flash: the same languages and voices, but built for high volume and low latency. Microsoft reports 45 seconds of audio with about 150 milliseconds of end-to-end latency. It costs 15 dollars per million characters.",
+   "sha": "c38194e86cb1a25f"
+  },
+  {
+   "file": "en/voice-lineup-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The rule of thumb: for live conversations, such as voice agents, I-V-R and call centres, choose two point one Flash. For narration, such as e-learning, audiobooks and brand content, choose two point one. The narration you're hearing now uses M-A-I Voice two point one.",
+   "sha": "222633b7da835f1a"
+  },
+  {
+   "file": "en/voice-name-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "In code, you pick a voice with one string. Let's read it from left to right.",
+   "sha": "ed896ac94bf152b6"
+  },
+  {
+   "file": "en/voice-name-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The first part is the locale, I-D, I-D, which means Indonesian, for Indonesia.",
+   "sha": "d524f8f928359e6b"
+  },
+  {
+   "file": "en/voice-name-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The second part is the voice persona: Grant, one of the prebuilt voices.",
+   "sha": "4b7f04580f11778d"
+  },
+  {
+   "file": "en/voice-name-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "After the colon, the third part is the model: M-A-I Voice two point one Flash. Change the suffix to M-A-I Voice two point one for the highest fidelity; the voice stays the same.",
+   "sha": "35cee49ed0608d51"
+  },
+  {
+   "file": "en/voice-name-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "For Indonesian, there are two voices. Grant, a male voice, with six styles: agent, audiobook, customer call center, educational, narrator and neutral. And Harper, a female voice, with the neutral style. Styles differ for every voice, so always check the voice table on Microsoft Learn.",
+   "sha": "1b94e5b61e17d826"
+  },
+  {
+   "file": "en/voice-name-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Persona names also repeat across languages. Harper, for example, exists for US English, Mexican Spanish and Indonesian. With M-A-I Voice two point one, one voice identity can speak 23 languages with a native accent. In fact, this English narration uses the same Grant persona as the Indonesian one.",
+   "sha": "7feb92da00e9cb78"
+  },
+  {
+   "file": "en/ssml-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Now, let's steer the emotion with S-S-M-L. Pick a voice, a model and a style; the request updates live, and so does the bill.",
+   "sha": "aee8654b50884e20"
+  },
+  {
+   "file": "en/ssml-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "S-S-M-L has three layers. The speak element is the document. The voice element says who speaks, including the model suffix. And express-as says how it's spoken. Listen to Grant in the customer call center style, and then in the narrator style.",
+   "sha": "b31e3f930e323ed8"
+  },
+  {
+   "file": "en/ssml-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A billing lesson: Azure counts every character in the request, including markup and spaces, except the speak and voice tags. So express-as tags and indentation are billed too. In this example, there are 61 text characters and 86 markup characters: 147 billable characters in total, or about 2 dollars 20 per thousand requests.",
+   "sha": "36542110aa1ccce5"
+  },
+  {
+   "file": "en/clone-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Want your own brand voice? M-A-I Voice can clone a consenting speaker's voice from a few seconds of audio, but only after Microsoft approves your use case.",
+   "sha": "6c4f3733ebfdb631"
+  },
+  {
+   "file": "en/clone-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step one: apply for access, through the Limited Access review for Azure AI Custom Neural Voice and Custom Avatar.",
+   "sha": "b513375714a433ea"
+  },
+  {
+   "file": "en/clone-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step two: record consent. The voice talent records a consent statement, which is required before any voice is created.",
+   "sha": "478156ba99c953d4"
+  },
+  {
+   "file": "en/clone-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step three: create a speaker profile. Upload the consent, plus a reference clip of five to sixty seconds. No training or fine-tuning is needed.",
+   "sha": "4f547c58e1c7db59"
+  },
+  {
+   "file": "en/clone-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step four: synthesize. Use the profile I-D with M-A-I Voice two point one or two point one Flash, in S-S-M-L.",
+   "sha": "18eaee6c8f44d1b0"
+  },
+  {
+   "file": "en/clone-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Consent is enforced by the system: only authorized, licensed voices can be synthesized in production. Personal voice is billed for profile storage, and per character. And always tell listeners when they're hearing a synthetic voice.",
+   "sha": "b1a9ff2f7b0aedb1"
+  },
+  {
+   "file": "en/voice-try-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "There are three ways to try M-A-I Voice. Start in the portal; once you're happy, the same voice name works in REST, and in every S-D-K.",
+   "sha": "32a49a980f0579dd"
+  },
+  {
+   "file": "en/voice-try-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Way A, no code: open Microsoft Foundry, choose Text to speech, then Open in playground, and pick a M-A-I Voice voice, such as Grant. Way B, REST: send S-S-M-L with curl to the cognitive services v1 endpoint. Way C, the Python S-D-K: the code is the same as for other Azure voices; only the voice name changes. Here's what this code sample's output sounds like.",
+   "sha": "b38aaf38c8f3c968"
+  },
+  {
+   "file": "en/voice-try-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Good to know: the status is public preview, with no S-L-A yet. You need an Azure subscription, and a Microsoft Foundry resource for Speech. Access is global, served from 14 Azure regions, including Southeast Asia.",
+   "sha": "b70e40450dc2bbba"
+  },
+  {
+   "file": "en/ch3-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Chapter three: M-A-I Thinking, Microsoft AI's reasoning model, which thinks before it answers.",
+   "sha": "a57415df28f52cfe"
+  },
+  {
+   "file": "en/ch3-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "We'll start with what reasoning means, then how to deploy and call the A-P-I, and then tools, memory, and the traps to avoid.",
+   "sha": "8cbc53f431ea8853"
+  },
+  {
+   "file": "en/reasoning-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "What is a reasoning model? It thinks before it answers, and it spends more thinking on harder questions.",
+   "sha": "700998239caa0367"
+  },
+  {
+   "file": "en/reasoning-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A regular chat model answers right away. Asked which Contoso plan is cheapest for 1,200 users, it says: Plan B, probably.",
+   "sha": "d14e1115b6a02721"
+  },
+  {
+   "file": "en/reasoning-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A reasoning model thinks first, and then answers: Plan B, 5,880 dollars a year versus 6,600, because the volume discount starts at 1,000 users. The plan prices in this example are made up for illustration.",
+   "sha": "3f430b2838ae10da"
+  },
+  {
+   "file": "en/reasoning-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The effort is adaptive: easy questions get short thinking, and hard questions get long thinking.",
+   "sha": "e640f454b247fada"
+  },
+  {
+   "file": "en/reasoning-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Thinking has a cost. Those hidden steps are generated tokens, so they count toward max completion tokens, and they go on the output bill.",
+   "sha": "444e01aa7f098f61"
+  },
+  {
+   "file": "en/reasoning-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "And the thinking stays private. M-A-I Thinking one only returns it as an encrypted blob, which you pass back in multi-turn agents.",
+   "sha": "ddba6b5dc498351f"
+  },
+  {
+   "file": "en/think-glance-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking one at a glance: a medium-sized model that Microsoft says is among the strongest in its weight class.",
+   "sha": "97be7e1a6efecdde"
+  },
+  {
+   "file": "en/think-glance-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "It's a sparse Mixture-of-Experts, with 35 billion active parameters, out of about one trillion in total. Its context window is 256 thousand tokens, roughly a 600-page document. Maximum output is 64 thousand tokens, including the reasoning tokens. And it's text in, text out; for voice, pair it with M-A-I Voice.",
+   "sha": "1b31c04bf5ba58e4"
+  },
+  {
+   "file": "en/think-glance-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "It uses the Chat Completions A-P-I, compatible with the OpenAI S-D-K, on the path slash M-A-I slash v1, and it supports function calling with function tools only. It's primarily English, plus twelve other languages; Indonesian has limited coverage, so test Indonesian prompts carefully. It costs 2 dollars per million input tokens, 8 dollars for output, and 20 cents for cached input.",
+   "sha": "71f629a0e39bc4db"
+  },
+  {
+   "file": "en/think-glance-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "It has been in public preview since 12 August 2026, with the Global Standard deployment type, no provisioned throughput, or P-T-U, yet, and it was trained without distillation.",
+   "sha": "1504c1c1ccb16a4c"
+  },
+  {
+   "file": "en/moe-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Mixture of Experts, in one picture: huge knowledge, small running cost, because only a few experts wake up for each word.",
+   "sha": "85064f7e97512e5d"
+  },
+  {
+   "file": "en/moe-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Inside the model are many sub-networks, called experts. A router sends each word, or token, to just a few of them. This picture is only an illustration; the real number of experts is different.",
+   "sha": "f1bbfbf7b5879f3e"
+  },
+  {
+   "file": "en/moe-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Why does it matter? You get the knowledge of about one trillion parameters, but only about 35 billion do the work for each token. So answers are cheaper and faster than from a dense model of the same size.",
+   "sha": "360f584edf3e05b8"
+  },
+  {
+   "file": "en/moe-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "That's M-A-I Thinking one: 35 billion active parameters out of about one trillion, a sparse Mixture-of-Experts, with a smaller inference footprint than much larger models.",
+   "sha": "78456651f4bfbcca"
+  },
+  {
+   "file": "en/built-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "How did Microsoft AI build it? It was trained from scratch on clean data, and then taught to reason through long reinforcement-learning runs, which they call climbs.",
+   "sha": "54aecff254633d23"
+  },
+  {
+   "file": "en/built-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Stage one, pre-training: 30 trillion tokens of licensed and publicly available human-generated data, such as the web, public GitHub code, books, papers, news and multilingual text. No synthetic data generated by language models was used at this stage.",
+   "sha": "7be1d313e590aebc"
+  },
+  {
+   "file": "en/built-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Stage two, mid-training: extra focus on STEM, maths and code, to build a foundation for reasoning, with the context extended to 256 thousand tokens.",
+   "sha": "b8a937dbbb943a33"
+  },
+  {
+   "file": "en/built-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Stage three, reinforcement learning: long climbs train three specialists, for STEM reasoning, for agentic coding and tool use, and for helpfulness and safety. Safety rewards live in the same loop.",
+   "sha": "b4e4bf5268b8c5e3"
+  },
+  {
+   "file": "en/built-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The result is M-A-I Thinking one: one reasoning model for maths, code and enterprise tasks, with compressed chains of thought to cut token cost.",
+   "sha": "f10e9642ba70b977"
+  },
+  {
+   "file": "en/built-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Microsoft AI calls the process a hill-climbing machine: every stage keeps improving with better data, rewards, environments and compute.",
+   "sha": "66ac5fa19ee83758"
+  },
+  {
+   "file": "en/built-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Three principles. Learned, not inherited: no distillation from third-party models. Clean, traceable data. And a self-sufficient stack, co-designed with Microsoft's own accelerators and reinforcement-learning framework.",
+   "sha": "ffdc0a881082fafa"
+  },
+  {
+   "file": "en/bench-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "How good is it? These are Microsoft-reported numbers: strong maths and coding for a medium-sized model.",
+   "sha": "60ed13db2a2e0f1d"
+  },
+  {
+   "file": "en/bench-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A-I-M-E 2025, competition maths: 97 percent. A-I-M-E 2026: 94.5 percent. LiveCodeBench version 6, coding problems: 87.7 percent. And S-W-E Bench Pro, real software-engineering tasks: 52.8 percent.",
+   "sha": "abded8b6b9afbd8f"
+  },
+  {
+   "file": "en/bench-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "In a blind side-by-side evaluation over 1,276 tasks, rated by professional raters from Surge, people preferred M-A-I Thinking one over Claude Sonnet four point six.",
+   "sha": "b90bda40ee2e0627"
+  },
+  {
+   "file": "en/bench-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Remember, these are vendor numbers, and competitor scores were taken from their model cards. Always evaluate on your own tasks; Foundry has built-in evaluation and observability.",
+   "sha": "38bad7a0b33803b5"
+  },
+  {
+   "file": "en/think-deploy-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Deploy and call M-A-I Thinking one: four steps, from an empty subscription to your first reasoned answer.",
+   "sha": "7f04b176f7f63bc5"
+  },
+  {
+   "file": "en/think-deploy-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step one: create a Foundry project in a supported region, with a valid payment method. To deploy, you need the Cognitive Services Contributor role.",
+   "sha": "48e47eab8a39a665"
+  },
+  {
+   "file": "en/think-deploy-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step two: deploy M-A-I Thinking one. In the portal, open the Model catalog, choose M-A-I Thinking one, then Deploy, with the Global Standard type. Or use the Azure C-L-I.",
+   "sha": "0f6fcc6c3a094a54"
+  },
+  {
+   "file": "en/think-deploy-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step three: check your quota. This is the classic first-day surprise: the default tier, Low, is zero tokens per minute, and zero requests per minute. The Medium tier is 100 thousand tokens per minute, and High is 250 thousand. Check before your demo.",
+   "sha": "c628f53c6496c020"
+  },
+  {
+   "file": "en/think-deploy-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Step four: call the endpoint at services dot A-I dot azure dot com, on the path slash M-A-I slash v1 slash chat slash completions, preferably with Microsoft Entra I-D, or with an A-P-I key. Set the model parameter to your deployment name, and use max completion tokens, not max tokens.",
+   "sha": "b576279ac6602488"
+  },
+  {
+   "file": "en/think-agent-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Now, agents. The model decides, your code acts, and an encrypted reasoning state keeps multi-turn agents coherent.",
+   "sha": "be22f91f2c6e481c"
+  },
+  {
+   "file": "en/think-agent-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "One, Ask: the app sends the messages, plus the function definitions, the tools.",
+   "sha": "6e086483f36cd39a"
+  },
+  {
+   "file": "en/think-agent-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Two, Decide: the model replies with tool calls, and its content is null. The model doesn't run anything itself.",
+   "sha": "1491487fa5a8ee35"
+  },
+  {
+   "file": "en/think-agent-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Three, Act: your code calls the Contoso A-P-I. Your app is the security boundary.",
+   "sha": "5e3fc02c7a727e06"
+  },
+  {
+   "file": "en/think-agent-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Four, Observe: the A-P-I result comes back to your app.",
+   "sha": "99658892061006f8"
+  },
+  {
+   "file": "en/think-agent-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Five, Continue: the app sends the tool result, plus the unchanged assistant message with its encrypted reasoning. Any change at all invalidates it.",
+   "sha": "cde11f9f77b86f39"
+  },
+  {
+   "file": "en/think-agent-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Six, Answer: the model streams the final answer, and the last chunk carries the usage, including cached tokens.",
+   "sha": "faadcdfb9d3af89e"
+  },
+  {
+   "file": "en/think-gotchas-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Nine gotchas that can save you a day, straight from the troubleshooting tables. Read them before your first demo.",
+   "sha": "f54c2be7db8d4404"
+  },
+  {
+   "file": "en/think-gotchas-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "One: use max completion tokens, not max tokens; the old name returns error 400. Two: input plus output must fit in 256 thousand tokens, and output is capped at 64 thousand, including reasoning. Three: function tools only. There's no built-in web search or code interpreter, so your app implements every tool, and its security.",
+   "sha": "8c34934b5af7c09d"
+  },
+  {
+   "file": "en/think-gotchas-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Four: text only, so pair it with M-A-I Transcribe and M-A-I Voice. Five: detect tool calls by checking message dot tool calls, because the finish reason is usually still stop. Six: for 429 and 500-series errors, retry with exponential backoff, or request a higher quota tier.",
+   "sha": "297e2a37ea11df09"
+  },
+  {
+   "file": "en/think-gotchas-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Seven: safety blocks. A blocked prompt returns H-T-T-P 400, and a blocked answer while streaming ends with an error event, then DONE. Eight: preview reality. No S-L-A yet, no P-T-U, and model versions can retire. Nine: keep a human in the loop. Don't use it for automated decisions with legal, financial, medical, employment or safety impact.",
+   "sha": "0acbffb336cc0e81"
+  },
+  {
+   "file": "en/ch4-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Chapter four: architecture. How all the pieces fit together on Azure, for real projects.",
+   "sha": "cd80c2dfd5f2a801"
+  },
+  {
+   "file": "en/ch4-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "We'll cover the Azure building blocks, a live voice agent, design choices and latency, a batch narration pipeline, and security, data and preview limits. The diagrams use the official Azure icons, and all company names are fictional: Contoso.",
+   "sha": "783f06417aace151"
+  },
+  {
+   "file": "en/blocks-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The Azure building blocks: two M-A-I services do the AI work, and standard Azure services make it secure, observable and reliable.",
+   "sha": "665cdfa03f94031f"
+  },
+  {
+   "file": "en/blocks-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Microsoft Foundry is the brain, where M-A-I Thinking one is deployed. Azure Speech, part of Foundry Tools, is the ears and the voice, for M-A-I Voice and M-A-I Transcribe. Azure Container Apps runs your orchestrator, the code that connects listen, think and speak. A-P-I Management is the AI gateway. And managed identity gives keyless access through Microsoft Entra I-D roles.",
+   "sha": "c34a606de8679522"
+  },
+  {
+   "file": "en/blocks-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Then there's Key Vault for the secrets you can't avoid, Communication Services for phone numbers and calls, a Storage account for documents, audio and transcripts, Application Insights to trace every hop, and Content Safety, because Foundry screens M-A-I Thinking one prompts and answers.",
+   "sha": "af4b1c4120314221"
+  },
+  {
+   "file": "en/arch-live-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Reference A: a live voice agent for Contoso. Ears, brain and voice, connected by your own orchestrator. Let's follow one turn of the conversation.",
+   "sha": "8a44f14df4d41258"
+  },
+  {
+   "file": "en/arch-live-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "One, Listen: the caller speaks, and the audio streams to the orchestrator, through a web or mobile app, or by phone through Communication Services.",
+   "sha": "58483a5f28fd60ae"
+  },
+  {
+   "file": "en/arch-live-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Two, Transcribe: M-A-I Transcribe two Streaming returns partial text in just over 100 milliseconds, and then the final text.",
+   "sha": "0a4ea008e6a16973"
+  },
+  {
+   "file": "en/arch-live-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Three, Think: the conversation and the tool list go through A-P-I Management to M-A-I Thinking one, with streaming.",
+   "sha": "80b497ce02234dcb"
+  },
+  {
+   "file": "en/arch-live-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Four, Decide: M-A-I Thinking one answers with a tool call, for example, check availability.",
+   "sha": "8afb19f1fdc0f2e9"
+  },
+  {
+   "file": "en/arch-live-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Five, Act: your orchestrator calls the Contoso Booking A-P-I, and gets the result.",
+   "sha": "4f5ff908d9d5616b"
+  },
+  {
+   "file": "en/arch-live-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Six, Answer: the result goes back to M-A-I Thinking one, which streams the final answer.",
+   "sha": "839285cae96c19ff"
+  },
+  {
+   "file": "en/arch-live-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Seven, Speak: each sentence goes to M-A-I Voice two point one Flash as S-S-M-L, and the audio streams back.",
+   "sha": "88c3de9e800424cf"
+  },
+  {
+   "file": "en/arch-live-8.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Eight, Reply: the caller hears the answer, and the loop starts again. Managed identity, Key Vault and App Insights support every hop.",
+   "sha": "fadf831cf8b37917"
+  },
+  {
+   "file": "en/arch-choices-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Design choices for a live voice agent: build the pipeline yourself, or let Voice Live manage the audio loop. Each has a trade-off.",
+   "sha": "91cc9fcf0df36277"
+  },
+  {
+   "file": "en/arch-choices-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Option one, a custom pipeline, like the diagram you just saw. M-A-I Thinking one is the brain, with your own tools and state, and full control of prompts, retries, logging and hand-off to a human. The cost is that you build turn detection, barge-in and audio streaming yourself, with more moving parts to operate.",
+   "sha": "0c5f670cdac6580a"
+  },
+  {
+   "file": "en/arch-choices-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Option two, the managed Voice Live: one WebSocket for speech-to-speech, with built-in noise suppression, echo cancellation, interruption and end-of-turn detection. Transcription uses M-A-I Transcribe two, and the voices include M-A-I Voice two point one Flash. But M-A-I Thinking one inside Voice Live isn't documented yet, so verify it in a proof of concept.",
+   "sha": "ececb4e717d9b27d"
+  },
+  {
+   "file": "en/arch-choices-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The latency budget of one turn, as an illustration: partial text in about 100 milliseconds, thinking time that varies with the question, and Flash at about 150 milliseconds end to end. The tips: start on partial transcripts, stream tokens, speak the first sentence early, keep spoken answers short, and measure the time to first audio in your proof of concept.",
+   "sha": "545d84b5ee3f5acd"
+  },
+  {
+   "file": "en/arch-batch-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Reference B: the Contoso Learning Studio. Lesson documents become narrated, captioned audio, with a human approval gate.",
+   "sha": "31d8b5c6095cf3cb"
+  },
+  {
+   "file": "en/arch-batch-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "One, Upload: a course author drops a lesson document into Blob storage.",
+   "sha": "bb6a131e3ba7ff48"
+  },
+  {
+   "file": "en/arch-batch-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Two, Trigger: a blob-created event from Event Grid starts the narration job.",
+   "sha": "9cc3ec748dd085e2"
+  },
+  {
+   "file": "en/arch-batch-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Three, Write: M-A-I Thinking one turns the document into a script in a spoken style, and into translations if needed.",
+   "sha": "5c148a3a1270be09"
+  },
+  {
+   "file": "en/arch-batch-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Four, Review: a person approves the script. This is the quality and compliance gate.",
+   "sha": "ad81a69f613b8f06"
+  },
+  {
+   "file": "en/arch-batch-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Five, Narrate: M-A-I Voice two point one reads the approved script. Long text is split into chunks, with one voice across 23 languages.",
+   "sha": "07345e18d6760667"
+  },
+  {
+   "file": "en/arch-batch-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Six, Store: the audio files land in Blob storage.",
+   "sha": "e3bfaa3b3493ea22"
+  },
+  {
+   "file": "en/arch-batch-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Seven, Caption: M-A-I Transcribe two creates captions with word-level timestamps, for accessibility.",
+   "sha": "cad756306f0225e4"
+  },
+  {
+   "file": "en/arch-batch-8.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Eight, Deliver: Front Door serves the audio and captions to the learning platform. This deck's narration was made in a similar, simpler way: a reviewed script, read by M-A-I Voice two point one, then served as audio files.",
+   "sha": "39d28caabcc14467"
+  },
+  {
+   "file": "en/secure-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The security, data and governance checklist: six areas to cover before a pilot. Most of it is standard Azure practice.",
+   "sha": "0323e539aab7277d"
+  },
+  {
+   "file": "en/secure-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Identity: Microsoft Entra I-D and managed identity, with no keys in code. Network: A-P-I Management as the AI gateway, and private endpoints where your policy requires them; validate each M-A-I feature in your proof of concept. Data: with Global Standard, data at rest stays in your geography, but inference may run in any region where the model is deployed. That matters for regulated customers in Indonesia, so check the sector rules before production.",
+   "sha": "d3a4d3bd329edb67"
+  },
+  {
+   "file": "en/secure-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Responsible AI: Foundry screens M-A-I Thinking one input and output, voice cloning only with approved voices, tell people when they hear a synthetic voice, and human review for high-impact decisions. Operations: trace every hop, retry with backoff, and set alerts. Cost control: budgets and alerts, token limits in A-P-I Management, and watch for the introductory prices ending on 31 December 2026.",
+   "sha": "564f6fdca1a83467"
+  },
+  {
+   "file": "en/status-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A production reality check, as of November 2026: all three M-A-I APIs are still in public preview. Plan a path, not a big-bang launch.",
+   "sha": "f796c114b350374a"
+  },
+  {
+   "file": "en/status-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking one: public preview since 12 August 2026, in Microsoft Foundry, with Global Standard. Watch out for: no S-L-A yet, no P-T-U, quota tiers, and text only.",
+   "sha": "867bff8ec139ef50"
+  },
+  {
+   "file": "en/status-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice two point one and two point one Flash: public preview, in Azure Speech, and in Voice Live for Flash. Voice cloning is gated, and speaking styles differ per voice.",
+   "sha": "10aba2c455e84641"
+  },
+  {
+   "file": "en/status-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Transcribe two and two Streaming: public preview, in Azure Speech and Voice Live. The introductory prices end on 31 December 2026.",
+   "sha": "a85d0a1736df97a7"
+  },
+  {
+   "file": "en/status-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Transcribe one has been deprecated since 20 August 2026; move to M-A-I Transcribe two.",
+   "sha": "418951a057c32ffa"
+  },
+  {
+   "file": "en/status-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice one and M-A-I Voice two are earlier versions. For new builds, start on two point one or two point one Flash.",
+   "sha": "f84d7e3653ecf74d"
+  },
+  {
+   "file": "en/status-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The path: a proof of concept now, to prove value, latency and cost with real data. Then a pilot, with human review, monitoring, budgets and limited users. And production, when availability, S-L-A and lifecycle meet your bar.",
+   "sha": "14c53239cc47dc9b"
+  },
+  {
+   "file": "en/ch5-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Chapter five: cost. Three meters, simple maths, and a calculator for your own numbers.",
+   "sha": "ec47021fc3520be5"
+  },
+  {
+   "file": "en/ch5-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "We'll cover the three billing meters, the official list prices, three Contoso examples, a live cost calculator, and eight cost levers. All numbers are computed from the official list prices.",
+   "sha": "6e5a25ea6ac2bfd5"
+  },
+  {
+   "file": "en/meters-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Three meters, one bill: Thinking bills tokens, Voice bills characters, and Transcribe bills audio hours.",
+   "sha": "019502559685fb82"
+  },
+  {
+   "file": "en/meters-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking one in Microsoft Foundry: input at 2 dollars, cached input at 20 cents, and output at 8 dollars, per million tokens, with Global Standard. Remember, output includes the hidden reasoning tokens.",
+   "sha": "68a9406c81453d59"
+  },
+  {
+   "file": "en/meters-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice in Azure Speech: 22 dollars for M-A-I Voice two point one, and 15 dollars for two point one Flash, per million billable characters. Letters, spaces, punctuation and S-S-M-L markup all count, except the speak and voice tags.",
+   "sha": "07d8388293dde185"
+  },
+  {
+   "file": "en/meters-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Transcribe in Azure Speech: 10 cents per audio hour for M-A-I Transcribe two, and 54 cents for two Streaming. These are introductory prices until 31 December 2026, billed per second of the audio you send.",
+   "sha": "b1ffa713a7bad09a"
+  },
+  {
+   "file": "en/meters-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "These are US dollar list prices, pay-as-you-go, checked on 29 November 2026. Your agreement, currency and region can change the price.",
+   "sha": "4d8941944759e490"
+  },
+  {
+   "file": "en/examples-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "What does it cost? Here are three Contoso examples, computed from list prices.",
+   "sha": "9fce9565efb40a53"
+  },
+  {
+   "file": "en/examples-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Example A, a text help desk: 20 thousand conversations of 4 turns each, with 3,000 input tokens per turn, half of them cached, and 900 output tokens, including reasoning. The total is 840 dollars a month, and output is the biggest part, because reasoning counts as output.",
+   "sha": "65f83fd2d2da1e14"
+  },
+  {
+   "file": "en/examples-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Example B, the Learning Studio: 120 lessons, with 10 minutes of narration each. M-A-I Thinking one costs 6 dollars 72, M-A-I Voice two point one 23 dollars 76, and M-A-I Transcribe two 2 dollars. The total is 32 dollars 48 a month, or about 27 cents per lesson.",
+   "sha": "857e1792eb9c400e"
+  },
+  {
+   "file": "en/examples-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Example C, a live voice agent: 15 thousand calls of 4 minutes each, with 6 turns per call. M-A-I Thinking one costs 459 dollars, M-A-I Voice two point one Flash 364 dollars 50, and streaming transcription 540 dollars. The total is 1,363 dollars 50 a month, or about 9 cents per call.",
+   "sha": "8746cbe36ceaf420"
+  },
+  {
+   "file": "en/examples-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "This is model usage only; hosting, such as Container Apps, A-P-I Management, telephony and monitoring, is billed separately. The assumptions are illustrative, about 900 characters per spoken minute, so measure real usage in your proof of concept.",
+   "sha": "1ac3ae7062b036b6"
+  },
+  {
+   "file": "en/calc-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Now it's your turn: the cost calculator. Pick a preset to reproduce the three examples, then change any number. The estimate updates instantly, in dollars or rupiah, at the Bank Indonesia JISDOR rate of 27 November 2026.",
+   "sha": "9fe56dc7f9cda1c0"
+  },
+  {
+   "file": "en/calc-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Everything runs in the browser, with the same list prices, and no data is sent anywhere. The best inputs come from a proof of concept: read the usage from M-A-I Thinking one responses, the Synthesized Characters metric for M-A-I Voice, and the audio hours for M-A-I Transcribe.",
+   "sha": "374a9cf5d8abb94c"
+  },
+  {
+   "file": "en/levers-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Eight cost levers. Most of the savings come from three choices: the voice model, prompt caching, and how much the model thinks.",
+   "sha": "99408c888097a3b6"
+  },
+  {
+   "file": "en/levers-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Pick Flash for live voice: it's 32 percent cheaper per character. Cache your prompt prefix, because cached input is 90 percent cheaper. Cap the thinking with max completion tokens, because reasoning is billed as output. And trim the history, because everything you resend counts as input.",
+   "sha": "2fa0090a543a814c"
+  },
+  {
+   "file": "en/levers-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Keep S-S-M-L lean, because style tags and indentation are billed too. Batch when you can: M-A-I Transcribe two batch is 5.4 times cheaper per hour than streaming. Set guardrails with budgets, alerts and token limits. And measure first, then budget from real numbers.",
+   "sha": "069453310bfb2d1d"
+  },
+  {
+   "file": "en/ch6-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Chapter six: demos. Now let's practise configuring every M-A-I model, step by step. The screens are simulated, but the steps and parameters follow Microsoft Learn.",
+   "sha": "08461fade2bf2ed8"
+  },
+  {
+   "file": "en/ch6-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "There are six demos: setting up a Foundry project with keyless access, then M-A-I Voice, M-A-I Transcribe, M-A-I Thinking, M-A-I Image, and finally M-A-I Code.",
+   "sha": "4e9fe03e38ebf85f"
+  },
+  {
+   "file": "en/demo-setup-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo one: setting up Microsoft Foundry. We'll create one project in the right region, then give an app keyless access. We start at A-I dot azure dot com.",
+   "sha": "475c9cc85b604ab8"
+  },
+  {
+   "file": "en/demo-setup-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select Create project, then give it a name, for example, contoso M-A-I demo.",
+   "sha": "83eda4e89a72b240"
+  },
+  {
+   "file": "en/demo-setup-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Open Advanced options, and look at the region. This matters. According to the region tables on Microsoft Learn, East US supports all four M-A-I families in Foundry: Thinking, Voice, Transcribe and Image. East US 2 doesn't have M-A-I Image, or fast transcription for M-A-I Transcribe. So we choose East US.",
+   "sha": "453845b115d1abdf"
+  },
+  {
+   "file": "en/demo-setup-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select Create. Foundry creates the resource and the project together.",
+   "sha": "0c082ae6dd6cbc07"
+  },
+  {
+   "file": "en/demo-setup-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Note the two endpoints. Models such as M-A-I Thinking one and M-A-I Image use the services dot A-I dot azure dot com endpoint. Speech, meaning M-A-I Voice and M-A-I Transcribe, uses the cognitive services dot azure dot com endpoint.",
+   "sha": "a6419aa115c06790"
+  },
+  {
+   "file": "en/demo-setup-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "For production, use keyless access. In the Azure portal, open the Foundry resource, choose Access control, then Add role assignment.",
+   "sha": "f43541c64d5638cc"
+  },
+  {
+   "file": "en/demo-setup-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Search for, and select, the Cognitive Services User role. It lets the app call the model and Speech APIs without keys. For Speech only, there's a narrower role: Cognitive Services Speech User.",
+   "sha": "f5508009ffeb54c0"
+  },
+  {
+   "file": "en/demo-setup-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "On the Members tab, pick your app's managed identity, then Review and assign. The role assignment is added.",
+   "sha": "8aca66b67b5a2e77"
+  },
+  {
+   "file": "en/demo-setup-8.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "The foundation is ready: one project in East US, two endpoints, and an app that can call M-A-I with no keys in the code.",
+   "sha": "366dd130d886adfd"
+  },
+  {
+   "file": "en/demo-voice-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo two: M-A-I Voice. We'll pick a voice, set a speaking style, and listen.",
+   "sha": "de595cce0da4aa6e"
+  },
+  {
+   "file": "en/demo-voice-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "In the project, open Speech, choose Text to speech, then Open in playground. These are exactly the steps from Microsoft Learn.",
+   "sha": "67e7889704e18b88"
+  },
+  {
+   "file": "en/demo-voice-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Open the voice list. M-A-I voices show the model name as a suffix. Pick Grant, the Indonesian voice, with M-A-I Voice two point one Flash.",
+   "sha": "3546edfc0481a59c"
+  },
+  {
+   "file": "en/demo-voice-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Type the text. Here, we use Indonesian: a sentence that means, Good morning! We've received your order, and it will arrive tomorrow.",
+   "sha": "3963a6ab0cd2a04f"
+  },
+  {
+   "file": "en/demo-voice-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Switch to the S-S-M-L tab to add a speaking style. The express-as element, with the customer call center style, makes the tone warm and clear, ideal for customer service.",
+   "sha": "5726f4507eec3283"
+  },
+  {
+   "file": "en/demo-voice-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select Play. What you hear is real M-A-I Voice output.",
+   "sha": "476667eae009fca7"
+  },
+  {
+   "file": "en/demo-voice-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select View code. The same voice name and S-S-M-L work in REST, and in every S-D-K. For production, use Microsoft Entra I-D, not keys.",
+   "sha": "20587a2a6a4db05e"
+  },
+  {
+   "file": "en/demo-voice-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Voice is configured: a voice is one string, the style is set in S-S-M-L, and you switch to M-A-I Voice two point one for the highest-quality narration.",
+   "sha": "ebaf9e74a6c18e7d"
+  },
+  {
+   "file": "en/demo-transcribe-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo three: M-A-I Transcribe two. One A-P-I call gives you a full transcript, with speakers and timestamps. We'll use the audio file from the previous demo.",
+   "sha": "0acacea800a0060b"
+  },
+  {
+   "file": "en/demo-transcribe-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Send a POST request to the Fast Transcription A-P-I on your Speech endpoint, with the audio file attached.",
+   "sha": "30ef803e02c1efb4"
+  },
+  {
+   "file": "en/demo-transcribe-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Here's the key part: in the definition, switch on enhanced mode, and set the model to M-A-I Transcribe two. Add diarization, word timestamps, the clean transcript style, and a phrase list for terms such as Contoso.",
+   "sha": "6ff2c1b4d75d1deb"
+  },
+  {
+   "file": "en/demo-transcribe-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Run it. The response holds the full text, plus a list of phrases.",
+   "sha": "11131410873b44cc"
+  },
+  {
+   "file": "en/demo-transcribe-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Every phrase has a speaker label, and every word has an offset and a duration. That's useful for captions, search and navigation. The Jason on screen is only an illustration.",
+   "sha": "2a4d276cdc0c10c5"
+  },
+  {
+   "file": "en/demo-transcribe-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "For live agents, use M-A-I transcribe two streaming as the input transcription model in Voice Live. Watch the region too: fast transcription with M-A-I Transcribe needs a listed region, such as East US or Southeast Asia.",
+   "sha": "04daa9abcf597dae"
+  },
+  {
+   "file": "en/demo-transcribe-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Use batch for files, and streaming for conversations. The introductory price is 10 cents per audio hour for batch, and 54 cents for streaming.",
+   "sha": "76e191d10da9adb0"
+  },
+  {
+   "file": "en/demo-thinking-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo four: M-A-I Thinking one. We'll deploy the model, check the quota, try it in the playground, and look at the code.",
+   "sha": "1a47b59ab6ea909c"
+  },
+  {
+   "file": "en/demo-thinking-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Open the Model catalog, and search for M-A-I Thinking one.",
+   "sha": "5b1bf37aa1103490"
+  },
+  {
+   "file": "en/demo-thinking-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Open its model card. The facts: a context of 256 thousand tokens, a maximum output of 64 thousand, text in and text out, and 2 dollars for input and 8 dollars for output, per million tokens. Then select Deploy.",
+   "sha": "75276bdb8d56d63d"
+  },
+  {
+   "file": "en/demo-thinking-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Name the deployment, for example, M-A-I thinking one. The deployment type is Global Standard, the only option for this model. Select Deploy, and the deployment succeeds.",
+   "sha": "0713720d265178ab"
+  },
+  {
+   "file": "en/demo-thinking-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Now, the step people often miss: quota. The default tier, Low, is zero tokens per minute, so every call will be throttled. Check your tier, and request a higher one before your demo.",
+   "sha": "6fb23f1270ac0a31"
+  },
+  {
+   "file": "en/demo-thinking-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Try it in the chat playground. We ask which Contoso plan is cheapest for 1,200 users. The model thinks first, then answers. The answer on screen is only an illustration.",
+   "sha": "d7f8b0f4c2177901"
+  },
+  {
+   "file": "en/demo-thinking-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select View code. Use the OpenAI S-D-K, with a base URL that ends in slash M-A-I slash v1, a Microsoft Entra I-D token, your deployment name as the model, and max completion tokens.",
+   "sha": "5bb3f8af35ebcbd3"
+  },
+  {
+   "file": "en/demo-thinking-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Thinking one is ready: deployed, quota checked, and the first answer received.",
+   "sha": "c1a8c47e8554a157"
+  },
+  {
+   "file": "en/demo-image-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo five: M-A-I Image. We'll deploy an image model, and then create an image from text.",
+   "sha": "23b0bdbcd6b424c1"
+  },
+  {
+   "file": "en/demo-image-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "In the Model catalog, search for M-A-I Image. The newest are M-A-I Image two point seven and two point seven Flash, still in preview. In this demo, we use M-A-I Image two point six.",
+   "sha": "b86e53a7c4dd6912"
+  },
+  {
+   "file": "en/demo-image-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Open the model card, and check the region. M-A-I Image is available in East US, West US, Sweden Central and West Europe, but not in East US 2. That's why our project is in East US.",
+   "sha": "b063b0d1b81020f5"
+  },
+  {
+   "file": "en/demo-image-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select Deploy, name the deployment, and use Global Standard. To deploy, you need the Cognitive Services Contributor role.",
+   "sha": "dbb441da2d43ad26"
+  },
+  {
+   "file": "en/demo-image-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Open the images playground, and write a prompt: a friendly delivery robot outside a Contoso store in Jakarta, at sunset.",
+   "sha": "b09b92b4e3537583"
+  },
+  {
+   "file": "en/demo-image-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select Generate. The image comes back as base64 P-N-G data. The picture on screen is only an illustration, not model output.",
+   "sha": "03fa1741070fe33d"
+  },
+  {
+   "file": "en/demo-image-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Select View code: send a POST to slash M-A-I slash v1 slash images slash generations, with the model, the prompt, the width and the height, using an Entra I-D token.",
+   "sha": "001fa2ec0394b2e0"
+  },
+  {
+   "file": "en/demo-image-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "M-A-I Image is ready. Besides creating images from text, M-A-I Image models can also edit images, through the edits A-P-I.",
+   "sha": "c181e9041bfe43d0"
+  },
+  {
+   "file": "en/demo-code-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Demo six: M-A-I Code. This one needs no Azure resources, because M-A-I Code lives inside GitHub Copilot.",
+   "sha": "46e5d52215f7771e"
+  },
+  {
+   "file": "en/demo-code-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "For Copilot Business and Enterprise, an admin must enable the M-A-I Code one Flash policy in the Copilot settings. Individual users can pick it straight away.",
+   "sha": "1b83a7957a03b845"
+  },
+  {
+   "file": "en/demo-code-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "In V-S Code, open Copilot Chat, then open the model picker.",
+   "sha": "b63bf31c34b77a5a"
+  },
+  {
+   "file": "en/demo-code-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Choose M-A-I Code one Flash. There's also a newer version, M-A-I Code one point one Flash.",
+   "sha": "7d38749a63ec1662"
+  },
+  {
+   "file": "en/demo-code-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ask for a change, for example: add input validation to the order form, plus a unit test. Copilot proposes the changes and the test. The conversation on screen is only an illustration.",
+   "sha": "6b60f885e54821a3"
+  },
+  {
+   "file": "en/demo-code-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Review the diff, then select Keep. Two files changed.",
+   "sha": "ec5f254458a73aa1"
+  },
+  {
+   "file": "en/demo-code-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Done. According to the official M-A-I Code repository, M-A-I Code one point one Flash costs a quarter of one Flash, and accepts image input.",
+   "sha": "84708d15a5c23bf7"
+  },
+  {
+   "file": "en/start-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Start today: a 60-minute starter path, from zero to your first working A-P-I call.",
+   "sha": "cb11b8d733c48379"
+  },
+  {
+   "file": "en/start-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Five minutes, Explore: try the M-A-I demos in the M-A-I Playground, at playground dot microsoft dot A-I.",
+   "sha": "921c29b72824e10e"
+  },
+  {
+   "file": "en/start-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ten minutes, Set up: create a Microsoft Foundry resource and project in your subscription.",
+   "sha": "1f2bbf14eb8d55ad"
+  },
+  {
+   "file": "en/start-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ten minutes, Listen: in the text-to-speech playground, try Grant, the Indonesian voice, with M-A-I Voice two point one Flash.",
+   "sha": "f28ea8d97cb5f3da"
+  },
+  {
+   "file": "en/start-5.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Fifteen minutes, Reason: deploy M-A-I Thinking one with Global Standard, check the quota, then chat in the playground.",
+   "sha": "b5e26a98ff1a8b6c"
+  },
+  {
+   "file": "en/start-6.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ten minutes, Code: run the Python sample with Microsoft Entra I-D.",
+   "sha": "fe3f8b8a7570ea0f"
+  },
+  {
+   "file": "en/start-7.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Ten minutes, Estimate: plug your numbers into the calculator, then write the success criteria for your proof of concept.",
+   "sha": "984afda8271602c6"
+  },
+  {
+   "file": "en/start-8.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "A good first proof of concept: one voice journey, for example checking an order status in Bahasa Indonesia, with success criteria for accuracy, time to first audio, and cost per call.",
+   "sha": "8cf6ddfbcb84460a"
+  },
+  {
+   "file": "en/recap-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Recap: four takeaways for each stage.",
+   "sha": "664649a481055590"
+  },
+  {
+   "file": "en/recap-1.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Understand. M-A-I is Microsoft AI, the team building Microsoft's own models. The family: ears, brain and voice, plus Image and Code. Built from scratch on clean, licensed data, with no distillation. Meet it in Copilot, try it in the playgrounds, and build with Foundry.",
+   "sha": "6173ec9c7f4f5246"
+  },
+  {
+   "file": "en/recap-2.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Use. M-A-I Voice two point one for quality, and two point one Flash for live agents, in 23 languages, including Indonesian. A voice is one string, and the style is set with S-S-M-L. M-A-I Thinking one has a context of 256 thousand tokens, with Chat Completions on the path slash M-A-I slash v1. Deploy Global Standard, check the quota, and call it with Entra I-D.",
+   "sha": "c01b6862718fe72d"
+  },
+  {
+   "file": "en/recap-3.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Build. A live agent is listen, think, act and speak, orchestrated by your code. Voice Live manages the audio, but M-A-I Thinking one inside it isn't documented yet. Preview means no S-L-A yet, no P-T-U, gated cloning, and data that may be processed globally. Cost is tokens, characters and audio hours: model it first, then measure.",
+   "sha": "38b310b7340e24bd"
+  },
+  {
+   "file": "en/recap-4.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Thank you, and let's build. Pick one voice journey, run the 60-minute starter path, then measure accuracy, latency and cost.",
+   "sha": "aab575540ba56e85"
+  },
+  {
+   "file": "en/sources-0.mp3",
+   "lang": "en-US",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "text": "Every number in this deck traces to the official Microsoft pages listed here. Anything not yet documented is labelled: verify in your proof of concept. This narration was created with M-A-I Voice two point one, using the voice Grant. Thank you for listening.",
+   "sha": "ef3beeab517a7fe0"
   },
   {
    "file": "samples/voice-what.mp3",
@@ -2221,12 +4083,22 @@
   }
  ],
  "stats": {
-  "clips": 277,
-  "narration_clips": 233,
-  "sample_clips": 44,
-  "billable_chars": 57464,
-  "narration_billable_chars": 53160,
-  "narration_text_chars": 39879,
-  "est_usd": 1.2486
+  "clips": 510,
+  "by_folder": {
+   "id": {
+    "clips": 233,
+    "billable_chars": 52973
+   },
+   "en": {
+    "clips": 233,
+    "billable_chars": 51982
+   },
+   "samples": {
+    "clips": 44,
+    "billable_chars": 4304
+   }
+  },
+  "billable_chars": 109259,
+  "est_usd": 2.3881
  }
 }
