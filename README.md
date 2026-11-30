@@ -36,7 +36,7 @@ One-time set-up:
 
 1. In **Azure Cloud Shell** (Bash), signed in to the tenant that owns your Foundry resource:
    `curl -fsSL https://raw.githubusercontent.com/ibranibeny/mai-explained/main/tools/setup-azure.sh | bash`
-   It creates a user-assigned managed identity, a federated credential for this repo's `main` branch and the **Cognitive Services Speech User** role on the Foundry resource only, then prints a JSON value.
+   It creates a user-assigned managed identity, federated credentials for this repo's `main` branch (both the name-based and the ID-based subject GitHub can send) and the **Cognitive Services Speech User** role on the Foundry resource only, then prints a JSON value.
 2. Save that value as the repository variable **`MAI_SPEECH`** (Settings → Secrets and variables → Actions → Variables).
 3. Run the **Narrate with MAI-Voice** workflow. Later edits to `narration/` re-run it automatically; unchanged clips are skipped.
 

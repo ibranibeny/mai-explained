@@ -65,6 +65,19 @@ else
     --audiences api://AzureADTokenExchange -o none
   echo "Federated credential: repo:${REPO}:ref:refs/heads/main"
 fi
+# GitHub can also send the subject with immutable IDs (owner@id/repo@id); trust that form too
+IDS=$(curl -fsSL "https://api.github.com/repos/${REPO}" 2>/dev/null | python3 -c 'import json,sys; d=json.load(sys.stdin); print("%s@%s/%s@%s" % (d["owner"]["login"], d["owner"]["id"], d["name"], d["id"]))' 2>/dev/null || true)
+if [ -n "$IDS" ]; then
+  if az identity federated-credential show --identity-name "$ID_NAME" -g "$RG" -n github-main-ids -o none 2>/dev/null; then
+    echo "Federated credential github-main-ids already exists"
+  else
+    az identity federated-credential create --identity-name "$ID_NAME" -g "$RG" -n github-main-ids \
+      --issuer https://token.actions.githubusercontent.com \
+      --subject "repo:${IDS}:ref:refs/heads/main" \
+      --audiences api://AzureADTokenExchange -o none
+    echo "Federated credential: repo:${IDS}:ref:refs/heads/main"
+  fi
+fi
 
 # 4) Data-plane role on the Foundry resource only (retries while the identity propagates)
 for i in 1 2 3 4 5 6 7 8 9 10; do
