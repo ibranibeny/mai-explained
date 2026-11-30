@@ -1,0 +1,3083 @@
+{
+ "voices": [
+  "en-US-Grant:MAI-Voice-2.1",
+  "en-US-Harper:MAI-Voice-2.1",
+  "en-US-Harper:MAI-Voice-2.1-Flash",
+  "id-ID-Grant:MAI-Voice-2.1",
+  "id-ID-Grant:MAI-Voice-2.1-Flash",
+  "id-ID-Harper:MAI-Voice-2.1",
+  "id-ID-Harper:MAI-Voice-2.1-Flash"
+ ],
+ "format": "audio-24khz-48kbitrate-mono-mp3",
+ "updated": "2026-11-30T01:26:19Z",
+ "auth": "REST on the Foundry custom domain + Entra token",
+ "totals": {
+  "clips": 510,
+  "billable_chars": 109259,
+  "list_price_usd": 2.3881,
+  "bytes": 36916416
+ },
+ "failed": {},
+ "clips": {
+  "en/arch-batch-0.mp3": {
+   "sha": "31d8b5c6095cf3cb",
+   "bytes": 52992,
+   "chars": 177,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-1.mp3": {
+   "sha": "bb6a131e3ba7ff48",
+   "bytes": 34560,
+   "chars": 128,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-2.mp3": {
+   "sha": "9cc3ec748dd085e2",
+   "bytes": 32976,
+   "chars": 133,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-3.mp3": {
+   "sha": "5c148a3a1270be09",
+   "bytes": 58464,
+   "chars": 174,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-4.mp3": {
+   "sha": "ad81a69f613b8f06",
+   "bytes": 41760,
+   "chars": 141,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-5.mp3": {
+   "sha": "07345e18d6760667",
+   "bytes": 71424,
+   "chars": 192,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-6.mp3": {
+   "sha": "e3bfaa3b3493ea22",
+   "bytes": 25920,
+   "chars": 106,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-7.mp3": {
+   "sha": "cad756306f0225e4",
+   "bytes": 48816,
+   "chars": 157,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-batch-8.mp3": {
+   "sha": "39d28caabcc14467",
+   "bytes": 90288,
+   "chars": 279,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-choices-0.mp3": {
+   "sha": "91cc9fcf0df36277",
+   "bytes": 53568,
+   "chars": 187,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-choices-1.mp3": {
+   "sha": "0c5f670cdac6580a",
+   "bytes": 127440,
+   "chars": 370,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-choices-2.mp3": {
+   "sha": "ececb4e717d9b27d",
+   "bytes": 142560,
+   "chars": 416,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-choices-3.mp3": {
+   "sha": "545d84b5ee3f5acd",
+   "bytes": 155520,
+   "chars": 417,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-0.mp3": {
+   "sha": "8a44f14df4d41258",
+   "bytes": 69120,
+   "chars": 203,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-1.mp3": {
+   "sha": "58483a5f28fd60ae",
+   "bytes": 63072,
+   "chars": 204,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-2.mp3": {
+   "sha": "0a4ea008e6a16973",
+   "bytes": 72864,
+   "chars": 181,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-3.mp3": {
+   "sha": "80b497ce02234dcb",
+   "bytes": 50976,
+   "chars": 172,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-4.mp3": {
+   "sha": "8afb19f1fdc0f2e9",
+   "bytes": 48384,
+   "chars": 148,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-5.mp3": {
+   "sha": "4f5ff908d9d5616b",
+   "bytes": 38592,
+   "chars": 139,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-6.mp3": {
+   "sha": "839285cae96c19ff",
+   "bytes": 39600,
+   "chars": 145,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-7.mp3": {
+   "sha": "88c3de9e800424cf",
+   "bytes": 59616,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/arch-live-8.mp3": {
+   "sha": "fadf831cf8b37917",
+   "bytes": 58032,
+   "chars": 190,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/bench-0.mp3": {
+   "sha": "60ed13db2a2e0f1d",
+   "bytes": 39456,
+   "chars": 160,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/bench-1.mp3": {
+   "sha": "abded8b6b9afbd8f",
+   "bytes": 140976,
+   "chars": 253,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/bench-2.mp3": {
+   "sha": "b90bda40ee2e0627",
+   "bytes": 72864,
+   "chars": 221,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/bench-3.mp3": {
+   "sha": "38bad7a0b33803b5",
+   "bytes": 66816,
+   "chars": 235,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/blocks-0.mp3": {
+   "sha": "665cdfa03f94031f",
+   "bytes": 59184,
+   "chars": 187,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/blocks-1.mp3": {
+   "sha": "c34a606de8679522",
+   "bytes": 160128,
+   "chars": 434,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/blocks-2.mp3": {
+   "sha": "af4b1c4120314221",
+   "bytes": 102384,
+   "chars": 345,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/built-0.mp3": {
+   "sha": "54aecff254633d23",
+   "bytes": 63360,
+   "chars": 222,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/built-1.mp3": {
+   "sha": "7be1d313e590aebc",
+   "bytes": 112464,
+   "chars": 308,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/built-2.mp3": {
+   "sha": "b8a937dbbb943a33",
+   "bytes": 67392,
+   "chars": 205,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/built-3.mp3": {
+   "sha": "b4e4bf5268b8c5e3",
+   "bytes": 87552,
+   "chars": 253,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/built-4.mp3": {
+   "sha": "f10e9642ba70b977",
+   "bytes": 59328,
+   "chars": 201,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/built-5.mp3": {
+   "sha": "66ac5fa19ee83758",
+   "bytes": 56736,
+   "chars": 193,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/built-6.mp3": {
+   "sha": "ffdc0a881082fafa",
+   "bytes": 92448,
+   "chars": 275,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/calc-0.mp3": {
+   "sha": "9fe56dc7f9cda1c0",
+   "bytes": 93888,
+   "chars": 277,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/calc-1.mp3": {
+   "sha": "374a9cf5d8abb94c",
+   "bytes": 113472,
+   "chars": 334,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch1-0.mp3": {
+   "sha": "983ff014f4354963",
+   "bytes": 50112,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch1-5.mp3": {
+   "sha": "06508755ea72ca42",
+   "bytes": 57744,
+   "chars": 200,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch2-0.mp3": {
+   "sha": "89d29753c75c147e",
+   "bytes": 59184,
+   "chars": 155,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch2-5.mp3": {
+   "sha": "d8a633be2653af75",
+   "bytes": 60624,
+   "chars": 204,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch3-0.mp3": {
+   "sha": "a57415df28f52cfe",
+   "bytes": 51552,
+   "chars": 151,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch3-5.mp3": {
+   "sha": "8cbc53f431ea8853",
+   "bytes": 51264,
+   "chars": 182,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch4-0.mp3": {
+   "sha": "cd80c2dfd5f2a801",
+   "bytes": 41184,
+   "chars": 145,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch4-5.mp3": {
+   "sha": "783f06417aace151",
+   "bytes": 91872,
+   "chars": 299,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch5-0.mp3": {
+   "sha": "ec47021fc3520be5",
+   "bytes": 40896,
+   "chars": 143,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch5-5.mp3": {
+   "sha": "6e5a25ea6ac2bfd5",
+   "bytes": 72432,
+   "chars": 247,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch6-0.mp3": {
+   "sha": "08461fade2bf2ed8",
+   "bytes": 74880,
+   "chars": 220,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ch6-6.mp3": {
+   "sha": "4e9fe03e38ebf85f",
+   "bytes": 84528,
+   "chars": 216,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/clone-0.mp3": {
+   "sha": "6c4f3733ebfdb631",
+   "bytes": 63936,
+   "chars": 212,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/clone-1.mp3": {
+   "sha": "b513375714a433ea",
+   "bytes": 45936,
+   "chars": 170,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/clone-2.mp3": {
+   "sha": "478156ba99c953d4",
+   "bytes": 49968,
+   "chars": 175,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/clone-3.mp3": {
+   "sha": "4f547c58e1c7db59",
+   "bytes": 60624,
+   "chars": 200,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/clone-4.mp3": {
+   "sha": "18eaee6c8f44d1b0",
+   "bytes": 58752,
+   "chars": 166,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/clone-5.mp3": {
+   "sha": "b1a9ff2f7b0aedb1",
+   "bytes": 93888,
+   "chars": 289,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/cover-0.mp3": {
+   "sha": "af5f4312e9692f20",
+   "bytes": 189216,
+   "chars": 496,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-code-0.mp3": {
+   "sha": "46e5d52215f7771e",
+   "bytes": 55008,
+   "chars": 161,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-code-1.mp3": {
+   "sha": "1b83a7957a03b845",
+   "bytes": 65952,
+   "chars": 215,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-code-2.mp3": {
+   "sha": "b63bf31c34b77a5a",
+   "bytes": 26496,
+   "chars": 116,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-code-3.mp3": {
+   "sha": "7d38749a63ec1662",
+   "bytes": 43344,
+   "chars": 147,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-code-4.mp3": {
+   "sha": "6b60f885e54821a3",
+   "bytes": 74016,
+   "chars": 240,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-code-5.mp3": {
+   "sha": "ec5f254458a73aa1",
+   "bytes": 30816,
+   "chars": 110,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-code-6.mp3": {
+   "sha": "84708d15a5c23bf7",
+   "bytes": 64512,
+   "chars": 197,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-0.mp3": {
+   "sha": "23b0bdbcd6b424c1",
+   "bytes": 45072,
+   "chars": 145,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-1.mp3": {
+   "sha": "b86e53a7c4dd6912",
+   "bytes": 82368,
+   "chars": 238,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-2.mp3": {
+   "sha": "b063b0d1b81020f5",
+   "bytes": 84672,
+   "chars": 237,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-3.mp3": {
+   "sha": "dbb441da2d43ad26",
+   "bytes": 45792,
+   "chars": 178,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-4.mp3": {
+   "sha": "b09b92b4e3537583",
+   "bytes": 51552,
+   "chars": 177,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-5.mp3": {
+   "sha": "03fa1741070fe33d",
+   "bytes": 62352,
+   "chars": 181,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-6.mp3": {
+   "sha": "001fa2ec0394b2e0",
+   "bytes": 68832,
+   "chars": 222,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-image-7.mp3": {
+   "sha": "c181e9041bfe43d0",
+   "bytes": 59904,
+   "chars": 179,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-0.mp3": {
+   "sha": "475c9cc85b604ab8",
+   "bytes": 68832,
+   "chars": 210,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-1.mp3": {
+   "sha": "83eda4e89a72b240",
+   "bytes": 36144,
+   "chars": 133,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-2.mp3": {
+   "sha": "453845b115d1abdf",
+   "bytes": 126720,
+   "chars": 362,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-3.mp3": {
+   "sha": "0c082ae6dd6cbc07",
+   "bytes": 32976,
+   "chars": 126,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-4.mp3": {
+   "sha": "a6419aa115c06790",
+   "bytes": 119232,
+   "chars": 289,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-5.mp3": {
+   "sha": "f43541c64d5638cc",
+   "bytes": 53712,
+   "chars": 189,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-6.mp3": {
+   "sha": "f5508009ffeb54c0",
+   "bytes": 87840,
+   "chars": 249,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-7.mp3": {
+   "sha": "8aca66b67b5a2e77",
+   "bytes": 43344,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-setup-8.mp3": {
+   "sha": "366dd130d886adfd",
+   "bytes": 51264,
+   "chars": 177,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-0.mp3": {
+   "sha": "1a47b59ab6ea909c",
+   "bytes": 48528,
+   "chars": 176,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-1.mp3": {
+   "sha": "5b1bf37aa1103490",
+   "bytes": 22320,
+   "chars": 115,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-2.mp3": {
+   "sha": "75276bdb8d56d63d",
+   "bytes": 113184,
+   "chars": 267,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-3.mp3": {
+   "sha": "0713720d265178ab",
+   "bytes": 67968,
+   "chars": 226,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-4.mp3": {
+   "sha": "6fb23f1270ac0a31",
+   "bytes": 72288,
+   "chars": 239,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-5.mp3": {
+   "sha": "d7f8b0f4c2177901",
+   "bytes": 73296,
+   "chars": 226,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-6.mp3": {
+   "sha": "5bb3f8af35ebcbd3",
+   "bytes": 88848,
+   "chars": 238,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-thinking-7.mp3": {
+   "sha": "c1a8c47e8554a157",
+   "bytes": 40896,
+   "chars": 141,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-transcribe-0.mp3": {
+   "sha": "0acacea800a0060b",
+   "bytes": 70992,
+   "chars": 213,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-transcribe-1.mp3": {
+   "sha": "30ef803e02c1efb4",
+   "bytes": 48384,
+   "chars": 163,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-transcribe-2.mp3": {
+   "sha": "6ff2c1b4d75d1deb",
+   "bytes": 109008,
+   "chars": 271,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-transcribe-3.mp3": {
+   "sha": "11131410873b44cc",
+   "bytes": 29088,
+   "chars": 122,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-transcribe-4.mp3": {
+   "sha": "2a4d276cdc0c10c5",
+   "bytes": 69984,
+   "chars": 231,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-transcribe-5.mp3": {
+   "sha": "04daa9abcf597dae",
+   "bytes": 90864,
+   "chars": 277,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-transcribe-6.mp3": {
+   "sha": "76e191d10da9adb0",
+   "bytes": 58176,
+   "chars": 199,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-0.mp3": {
+   "sha": "de595cce0da4aa6e",
+   "bytes": 44208,
+   "chars": 133,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-1.mp3": {
+   "sha": "67e7889704e18b88",
+   "bytes": 53712,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-2.mp3": {
+   "sha": "3546edfc0481a59c",
+   "bytes": 61200,
+   "chars": 195,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-3.mp3": {
+   "sha": "3963a6ab0cd2a04f",
+   "bytes": 56592,
+   "chars": 189,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-4.mp3": {
+   "sha": "5726f4507eec3283",
+   "bytes": 69984,
+   "chars": 227,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-5.mp3": {
+   "sha": "476667eae009fca7",
+   "bytes": 27504,
+   "chars": 111,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-6.mp3": {
+   "sha": "20587a2a6a4db05e",
+   "bytes": 71856,
+   "chars": 191,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/demo-voice-7.mp3": {
+   "sha": "ebaf9e74a6c18e7d",
+   "bytes": 67104,
+   "chars": 214,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/examples-0.mp3": {
+   "sha": "9fce9565efb40a53",
+   "bytes": 36000,
+   "chars": 135,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/examples-1.mp3": {
+   "sha": "65f83fd2d2da1e14",
+   "bytes": 120240,
+   "chars": 329,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/examples-2.mp3": {
+   "sha": "857e1792eb9c400e",
+   "bytes": 132624,
+   "chars": 318,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/examples-3.mp3": {
+   "sha": "8746cbe36ceaf420",
+   "bytes": 141984,
+   "chars": 340,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/examples-4.mp3": {
+   "sha": "1ac3ae7062b036b6",
+   "bytes": 99648,
+   "chars": 303,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/family-0.mp3": {
+   "sha": "f73c9e4e87cbfcba",
+   "bytes": 64224,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/family-1.mp3": {
+   "sha": "8e079378b42fb3bf",
+   "bytes": 86688,
+   "chars": 246,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/family-2.mp3": {
+   "sha": "8ac66ba4b5e9a477",
+   "bytes": 78480,
+   "chars": 233,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/family-3.mp3": {
+   "sha": "9e861d84b9e12d34",
+   "bytes": 92160,
+   "chars": 257,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/family-4.mp3": {
+   "sha": "a3c4c34fafb5e744",
+   "bytes": 72288,
+   "chars": 211,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/family-5.mp3": {
+   "sha": "6b65e41b9c168c7d",
+   "bytes": 56304,
+   "chars": 187,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/family-6.mp3": {
+   "sha": "27095c5737d26520",
+   "bytes": 73440,
+   "chars": 228,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/levers-0.mp3": {
+   "sha": "99408c888097a3b6",
+   "bytes": 49968,
+   "chars": 184,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/levers-1.mp3": {
+   "sha": "2fa0090a543a814c",
+   "bytes": 129888,
+   "chars": 345,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/levers-2.mp3": {
+   "sha": "069453310bfb2d1d",
+   "bytes": 133632,
+   "chars": 323,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/meters-0.mp3": {
+   "sha": "019502559685fb82",
+   "bytes": 42336,
+   "chars": 161,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/meters-1.mp3": {
+   "sha": "68a9406c81453d59",
+   "bytes": 103968,
+   "chars": 265,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/meters-2.mp3": {
+   "sha": "07d8388293dde185",
+   "bytes": 99216,
+   "chars": 292,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/meters-3.mp3": {
+   "sha": "b1ffa713a7bad09a",
+   "bytes": 94464,
+   "chars": 267,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/meters-4.mp3": {
+   "sha": "4d8941944759e490",
+   "bytes": 62496,
+   "chars": 191,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/model-0.mp3": {
+   "sha": "de8ac681e3e9a423",
+   "bytes": 64656,
+   "chars": 218,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/model-1.mp3": {
+   "sha": "aad1ec6d1c5841e1",
+   "bytes": 51408,
+   "chars": 168,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/model-2.mp3": {
+   "sha": "631b4be3e2b24e11",
+   "bytes": 60192,
+   "chars": 174,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/model-3.mp3": {
+   "sha": "a1fc538ba8469727",
+   "bytes": 81360,
+   "chars": 219,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/model-4.mp3": {
+   "sha": "5b445f88ea332f0e",
+   "bytes": 78912,
+   "chars": 249,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/moe-0.mp3": {
+   "sha": "85064f7e97512e5d",
+   "bytes": 49392,
+   "chars": 178,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/moe-1.mp3": {
+   "sha": "f1bbfbf7b5879f3e",
+   "bytes": 76896,
+   "chars": 250,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/moe-2.mp3": {
+   "sha": "360f584edf3e05b8",
+   "bytes": 80064,
+   "chars": 262,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/moe-3.mp3": {
+   "sha": "78456651f4bfbcca",
+   "bytes": 66960,
+   "chars": 228,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/path-0.mp3": {
+   "sha": "af8bca9fab9ef318",
+   "bytes": 50400,
+   "chars": 170,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/path-1.mp3": {
+   "sha": "1810a070c000def0",
+   "bytes": 60048,
+   "chars": 179,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/path-2.mp3": {
+   "sha": "0139606a4b33d0cb",
+   "bytes": 61056,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/path-3.mp3": {
+   "sha": "53f5f787b1057d80",
+   "bytes": 44064,
+   "chars": 159,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/path-4.mp3": {
+   "sha": "a0e63dfbbd998f97",
+   "bytes": 40752,
+   "chars": 170,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/reasoning-0.mp3": {
+   "sha": "700998239caa0367",
+   "bytes": 40032,
+   "chars": 161,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/reasoning-1.mp3": {
+   "sha": "d14e1115b6a02721",
+   "bytes": 57600,
+   "chars": 178,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/reasoning-2.mp3": {
+   "sha": "3f430b2838ae10da",
+   "bytes": 95040,
+   "chars": 262,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/reasoning-3.mp3": {
+   "sha": "e640f454b247fada",
+   "bytes": 35712,
+   "chars": 153,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/reasoning-4.mp3": {
+   "sha": "444e01aa7f098f61",
+   "bytes": 51552,
+   "chars": 194,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/reasoning-5.mp3": {
+   "sha": "ddba6b5dc498351f",
+   "bytes": 53568,
+   "chars": 187,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/recap-0.mp3": {
+   "sha": "664649a481055590",
+   "bytes": 19728,
+   "chars": 94,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/recap-1.mp3": {
+   "sha": "6173ec9c7f4f5246",
+   "bytes": 127872,
+   "chars": 326,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/recap-2.mp3": {
+   "sha": "c01b6862718fe72d",
+   "bytes": 181152,
+   "chars": 420,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/recap-3.mp3": {
+   "sha": "38b310b7340e24bd",
+   "bytes": 151776,
+   "chars": 389,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/recap-4.mp3": {
+   "sha": "aab575540ba56e85",
+   "bytes": 50832,
+   "chars": 181,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/secure-0.mp3": {
+   "sha": "0323e539aab7277d",
+   "bytes": 49248,
+   "chars": 175,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/secure-1.mp3": {
+   "sha": "d3a4d3bd329edb67",
+   "bytes": 185904,
+   "chars": 511,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/secure-2.mp3": {
+   "sha": "564f6fdca1a83467",
+   "bytes": 166320,
+   "chars": 455,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/sources-0.mp3": {
+   "sha": "ef3beeab517a7fe0",
+   "bytes": 114624,
+   "chars": 315,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ssml-0.mp3": {
+   "sha": "aee8654b50884e20",
+   "bytes": 54432,
+   "chars": 182,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ssml-1.mp3": {
+   "sha": "b31e3f930e323ed8",
+   "bytes": 94320,
+   "chars": 300,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/ssml-2.mp3": {
+   "sha": "36542110aa1ccce5",
+   "bytes": 143136,
+   "chars": 383,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-0.mp3": {
+   "sha": "cb11b8d733c48379",
+   "bytes": 38016,
+   "chars": 139,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-2.mp3": {
+   "sha": "921c29b72824e10e",
+   "bytes": 43632,
+   "chars": 161,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-3.mp3": {
+   "sha": "1f2bbf14eb8d55ad",
+   "bytes": 41760,
+   "chars": 147,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-4.mp3": {
+   "sha": "f28ea8d97cb5f3da",
+   "bytes": 57168,
+   "chars": 182,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-5.mp3": {
+   "sha": "b5e26a98ff1a8b6c",
+   "bytes": 51840,
+   "chars": 175,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-6.mp3": {
+   "sha": "fe3f8b8a7570ea0f",
+   "bytes": 32544,
+   "chars": 123,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-7.mp3": {
+   "sha": "984afda8271602c6",
+   "bytes": 46656,
+   "chars": 177,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/start-8.mp3": {
+   "sha": "8cf6ddfbcb84460a",
+   "bytes": 73008,
+   "chars": 240,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/status-0.mp3": {
+   "sha": "f796c114b350374a",
+   "bytes": 68256,
+   "chars": 191,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/status-1.mp3": {
+   "sha": "867bff8ec139ef50",
+   "bytes": 101664,
+   "chars": 224,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/status-2.mp3": {
+   "sha": "10aba2c455e84641",
+   "bytes": 80496,
+   "chars": 231,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/status-3.mp3": {
+   "sha": "a85d0a1736df97a7",
+   "bytes": 67536,
+   "chars": 193,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/status-4.mp3": {
+   "sha": "418951a057c32ffa",
+   "bytes": 50112,
+   "chars": 149,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/status-5.mp3": {
+   "sha": "f84d7e3653ecf74d",
+   "bytes": 49248,
+   "chars": 177,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/status-6.mp3": {
+   "sha": "14c53239cc47dc9b",
+   "bytes": 100944,
+   "chars": 281,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-agent-0.mp3": {
+   "sha": "be22f91f2c6e481c",
+   "bytes": 47808,
+   "chars": 171,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-agent-1.mp3": {
+   "sha": "6e086483f36cd39a",
+   "bytes": 35424,
+   "chars": 136,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-agent-2.mp3": {
+   "sha": "1491487fa5a8ee35",
+   "bytes": 52704,
+   "chars": 168,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-agent-3.mp3": {
+   "sha": "5e3fc02c7a727e06",
+   "bytes": 45792,
+   "chars": 138,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-agent-4.mp3": {
+   "sha": "99658892061006f8",
+   "bytes": 28800,
+   "chars": 112,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-agent-5.mp3": {
+   "sha": "cde11f9f77b86f39",
+   "bytes": 60192,
+   "chars": 204,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-agent-6.mp3": {
+   "sha": "faadcdfb9d3af89e",
+   "bytes": 53280,
+   "chars": 168,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-deploy-0.mp3": {
+   "sha": "7f04b176f7f63bc5",
+   "bytes": 42912,
+   "chars": 162,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-deploy-1.mp3": {
+   "sha": "48e47eab8a39a665",
+   "bytes": 57888,
+   "chars": 204,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-deploy-2.mp3": {
+   "sha": "0f6fcc6c3a094a54",
+   "bytes": 79200,
+   "chars": 227,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-deploy-3.mp3": {
+   "sha": "c628f53c6496c020",
+   "bytes": 111456,
+   "chars": 307,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-deploy-4.mp3": {
+   "sha": "b576279ac6602488",
+   "bytes": 129312,
+   "chars": 342,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-glance-0.mp3": {
+   "sha": "97be7e1a6efecdde",
+   "bytes": 47664,
+   "chars": 173,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-glance-1.mp3": {
+   "sha": "1b31c04bf5ba58e4",
+   "bytes": 142704,
+   "chars": 368,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-glance-2.mp3": {
+   "sha": "71f629a0e39bc4db",
+   "bytes": 164592,
+   "chars": 441,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-glance-3.mp3": {
+   "sha": "1504c1c1ccb16a4c",
+   "bytes": 73872,
+   "chars": 233,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-gotchas-0.mp3": {
+   "sha": "f54c2be7db8d4404",
+   "bytes": 37728,
+   "chars": 170,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-gotchas-1.mp3": {
+   "sha": "8c34934b5af7c09d",
+   "bytes": 159696,
+   "chars": 383,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-gotchas-2.mp3": {
+   "sha": "297e2a37ea11df09",
+   "bytes": 139680,
+   "chars": 332,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/think-gotchas-3.mp3": {
+   "sha": "0acbffb336cc0e81",
+   "bytes": 163872,
+   "chars": 399,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-0.mp3": {
+   "sha": "03e992359de3fff1",
+   "bytes": 47808,
+   "chars": 163,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-2.mp3": {
+   "sha": "8b9bf74bc8fe695b",
+   "bytes": 74160,
+   "chars": 194,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-3.mp3": {
+   "sha": "e8a6aa413ee865e2",
+   "bytes": 56448,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-4.mp3": {
+   "sha": "b3b9e18664b42d42",
+   "bytes": 87552,
+   "chars": 218,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-5.mp3": {
+   "sha": "1b3d66e790ef2948",
+   "bytes": 45936,
+   "chars": 135,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-6.mp3": {
+   "sha": "b477796e96c8beaf",
+   "bytes": 51552,
+   "chars": 154,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-7.mp3": {
+   "sha": "e0ae993c3dd6d335",
+   "bytes": 53280,
+   "chars": 162,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/timeline-8.mp3": {
+   "sha": "fc135ba68c3d4554",
+   "bytes": 97776,
+   "chars": 286,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-lineup-0.mp3": {
+   "sha": "c9a4e444f60b1591",
+   "bytes": 64224,
+   "chars": 213,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-lineup-1.mp3": {
+   "sha": "8ea95e6382cde1a2",
+   "bytes": 99216,
+   "chars": 261,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-lineup-2.mp3": {
+   "sha": "211ce171e54dba46",
+   "bytes": 83808,
+   "chars": 241,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-lineup-3.mp3": {
+   "sha": "c98000ca3a114de5",
+   "bytes": 93888,
+   "chars": 255,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-lineup-4.mp3": {
+   "sha": "c38194e86cb1a25f",
+   "bytes": 114336,
+   "chars": 301,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-lineup-5.mp3": {
+   "sha": "222633b7da835f1a",
+   "bytes": 104400,
+   "chars": 325,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-name-0.mp3": {
+   "sha": "ed896ac94bf152b6",
+   "bytes": 29232,
+   "chars": 133,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-name-1.mp3": {
+   "sha": "d524f8f928359e6b",
+   "bytes": 37152,
+   "chars": 135,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-name-2.mp3": {
+   "sha": "4b7f04580f11778d",
+   "bytes": 30816,
+   "chars": 129,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-name-3.mp3": {
+   "sha": "35cee49ed0608d51",
+   "bytes": 89280,
+   "chars": 234,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-name-4.mp3": {
+   "sha": "1b94e5b61e17d826",
+   "bytes": 121824,
+   "chars": 342,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-name-5.mp3": {
+   "sha": "7feb92da00e9cb78",
+   "bytes": 121536,
+   "chars": 355,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-try-0.mp3": {
+   "sha": "32a49a980f0579dd",
+   "bytes": 55584,
+   "chars": 192,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-try-1.mp3": {
+   "sha": "b38aaf38c8f3c968",
+   "bytes": 165744,
+   "chars": 417,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-try-2.mp3": {
+   "sha": "b70e40450dc2bbba",
+   "bytes": 97200,
+   "chars": 270,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-what-0.mp3": {
+   "sha": "63529440482964c8",
+   "bytes": 49392,
+   "chars": 172,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-what-1.mp3": {
+   "sha": "373832ebcd559884",
+   "bytes": 51264,
+   "chars": 190,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-what-2.mp3": {
+   "sha": "9d7b883e789b50b4",
+   "bytes": 66960,
+   "chars": 199,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/voice-what-3.mp3": {
+   "sha": "3824374f05c8aa59",
+   "bytes": 169632,
+   "chars": 383,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/where-0.mp3": {
+   "sha": "319e80c43aea5f5d",
+   "bytes": 39456,
+   "chars": 151,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/where-1.mp3": {
+   "sha": "5b069c351badd2ce",
+   "bytes": 80352,
+   "chars": 240,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/where-2.mp3": {
+   "sha": "7cf7e9d3fcf99b51",
+   "bytes": 85824,
+   "chars": 280,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/where-3.mp3": {
+   "sha": "032354e95cb0acc3",
+   "bytes": 100944,
+   "chars": 296,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/where-4.mp3": {
+   "sha": "61b64f88ec4d6bf5",
+   "bytes": 41472,
+   "chars": 159,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/who-0.mp3": {
+   "sha": "1c6353cd522a21f8",
+   "bytes": 59040,
+   "chars": 187,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/who-1.mp3": {
+   "sha": "82ac2a120e636c9a",
+   "bytes": 50688,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/who-2.mp3": {
+   "sha": "21405dcbca2146e8",
+   "bytes": 52128,
+   "chars": 168,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/who-3.mp3": {
+   "sha": "6a6daa49727209d0",
+   "bytes": 56160,
+   "chars": 203,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/who-4.mp3": {
+   "sha": "4ecccd07600987b4",
+   "bytes": 102240,
+   "chars": 303,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/who-5.mp3": {
+   "sha": "aa2fb51a21f1bddc",
+   "bytes": 49536,
+   "chars": 192,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/words-0.mp3": {
+   "sha": "90a3584af342ab74",
+   "bytes": 38736,
+   "chars": 162,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/words-1.mp3": {
+   "sha": "2a527ffb09a564b3",
+   "bytes": 187488,
+   "chars": 481,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/words-2.mp3": {
+   "sha": "085e99eac18d9a97",
+   "bytes": 172080,
+   "chars": 475,
+   "model": "MAI-Voice-2.1"
+  },
+  "en/words-3.mp3": {
+   "sha": "0d84281dd2198946",
+   "bytes": 81504,
+   "chars": 231,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-0.mp3": {
+   "sha": "b60bf8dedf3037b2",
+   "bytes": 57600,
+   "chars": 195,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-1.mp3": {
+   "sha": "7eb59a86eb23afb6",
+   "bytes": 32544,
+   "chars": 128,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-2.mp3": {
+   "sha": "c888eeb5a536dfdb",
+   "bytes": 36432,
+   "chars": 128,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-3.mp3": {
+   "sha": "66151535eb6f5071",
+   "bytes": 47808,
+   "chars": 163,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-4.mp3": {
+   "sha": "60f64fe694c57b6f",
+   "bytes": 38592,
+   "chars": 142,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-5.mp3": {
+   "sha": "b6cfcdc1559cf6ac",
+   "bytes": 67680,
+   "chars": 202,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-6.mp3": {
+   "sha": "436b66b360b8c780",
+   "bytes": 27792,
+   "chars": 106,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-7.mp3": {
+   "sha": "5ddb671497546765",
+   "bytes": 54144,
+   "chars": 157,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-batch-8.mp3": {
+   "sha": "5f97252c0bc3f5b8",
+   "bytes": 111024,
+   "chars": 310,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-choices-0.mp3": {
+   "sha": "0f060f8959db6f2f",
+   "bytes": 55440,
+   "chars": 200,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-choices-1.mp3": {
+   "sha": "2300ef546874948b",
+   "bytes": 143136,
+   "chars": 384,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-choices-2.mp3": {
+   "sha": "5cda521f205e40f8",
+   "bytes": 151200,
+   "chars": 417,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-choices-3.mp3": {
+   "sha": "915a8dfc381c50eb",
+   "bytes": 149472,
+   "chars": 398,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-0.mp3": {
+   "sha": "85358de7a46bc1a5",
+   "bytes": 76608,
+   "chars": 210,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-1.mp3": {
+   "sha": "ed55dcdeb51da78d",
+   "bytes": 62784,
+   "chars": 207,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-2.mp3": {
+   "sha": "55e7b0576a247308",
+   "bytes": 68688,
+   "chars": 188,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-3.mp3": {
+   "sha": "e7f2a87b4b48c27d",
+   "bytes": 54864,
+   "chars": 170,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-4.mp3": {
+   "sha": "17a22b89033d99aa",
+   "bytes": 41184,
+   "chars": 147,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-5.mp3": {
+   "sha": "ef256d8564dcc609",
+   "bytes": 36576,
+   "chars": 143,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-6.mp3": {
+   "sha": "b4c7eaabc68b7503",
+   "bytes": 45216,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-7.mp3": {
+   "sha": "d06a6f3922048679",
+   "bytes": 52416,
+   "chars": 178,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/arch-live-8.mp3": {
+   "sha": "f9f2ae2c32358c7c",
+   "bytes": 57600,
+   "chars": 195,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/bench-0.mp3": {
+   "sha": "2523e9c614e18832",
+   "bytes": 51552,
+   "chars": 173,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/bench-1.mp3": {
+   "sha": "d312c0fd5928564b",
+   "bytes": 147024,
+   "chars": 257,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/bench-2.mp3": {
+   "sha": "352e8acc4f3dc5a0",
+   "bytes": 72576,
+   "chars": 232,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/bench-3.mp3": {
+   "sha": "49e0f3af47d8cb5c",
+   "bytes": 78336,
+   "chars": 235,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/blocks-0.mp3": {
+   "sha": "4c074a1d45ee57fc",
+   "bytes": 59904,
+   "chars": 186,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/blocks-1.mp3": {
+   "sha": "3dbc7ea4f76c5ae3",
+   "bytes": 184032,
+   "chars": 458,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/blocks-2.mp3": {
+   "sha": "e6aab3340e40efb8",
+   "bytes": 124704,
+   "chars": 354,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/built-0.mp3": {
+   "sha": "ecd526db783571ef",
+   "bytes": 62496,
+   "chars": 220,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/built-1.mp3": {
+   "sha": "f5684712eeb36b8d",
+   "bytes": 111456,
+   "chars": 285,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/built-2.mp3": {
+   "sha": "2d49f267ae31dc86",
+   "bytes": 73296,
+   "chars": 208,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/built-3.mp3": {
+   "sha": "d960baf587093a85",
+   "bytes": 91008,
+   "chars": 262,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/built-4.mp3": {
+   "sha": "b389d85fc1bbba8a",
+   "bytes": 71424,
+   "chars": 220,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/built-5.mp3": {
+   "sha": "04a72133da360665",
+   "bytes": 57456,
+   "chars": 201,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/built-6.mp3": {
+   "sha": "f81b51ee4f504f3f",
+   "bytes": 115200,
+   "chars": 299,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/calc-0.mp3": {
+   "sha": "26277cbd720e5b23",
+   "bytes": 103824,
+   "chars": 279,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/calc-1.mp3": {
+   "sha": "706647417764f546",
+   "bytes": 113328,
+   "chars": 334,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch1-0.mp3": {
+   "sha": "6244f0f22b4e73a9",
+   "bytes": 52848,
+   "chars": 169,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch1-5.mp3": {
+   "sha": "ee2bba841421fc8c",
+   "bytes": 69408,
+   "chars": 215,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch2-0.mp3": {
+   "sha": "4c8d59d8d94dcc70",
+   "bytes": 57744,
+   "chars": 148,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch2-5.mp3": {
+   "sha": "39d641f0136fc762",
+   "bytes": 67968,
+   "chars": 214,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch3-0.mp3": {
+   "sha": "c0bf6a433daefcfd",
+   "bytes": 42624,
+   "chars": 148,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch3-5.mp3": {
+   "sha": "885e9ce628c97431",
+   "bytes": 57168,
+   "chars": 189,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch4-0.mp3": {
+   "sha": "666527ec91f33709",
+   "bytes": 40320,
+   "chars": 146,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch4-5.mp3": {
+   "sha": "faa1e7cea64c30d6",
+   "bytes": 105408,
+   "chars": 287,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch5-0.mp3": {
+   "sha": "c2f2c4954da1977d",
+   "bytes": 45792,
+   "chars": 147,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch5-5.mp3": {
+   "sha": "af08b9c91011cf5a",
+   "bytes": 73008,
+   "chars": 223,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch6-0.mp3": {
+   "sha": "56bcf81f2ac0d59e",
+   "bytes": 80352,
+   "chars": 237,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ch6-6.mp3": {
+   "sha": "0e822bba0cb67d25",
+   "bytes": 78912,
+   "chars": 209,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/clone-0.mp3": {
+   "sha": "5f3118521b511e15",
+   "bytes": 71712,
+   "chars": 237,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/clone-1.mp3": {
+   "sha": "f9b93899a193f1f5",
+   "bytes": 46512,
+   "chars": 165,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/clone-2.mp3": {
+   "sha": "b55715de8dcae083",
+   "bytes": 51840,
+   "chars": 174,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/clone-3.mp3": {
+   "sha": "9c8737fbc36348a8",
+   "bytes": 54144,
+   "chars": 199,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/clone-4.mp3": {
+   "sha": "7ad610cc9ae2a7f5",
+   "bytes": 68544,
+   "chars": 189,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/clone-5.mp3": {
+   "sha": "e44345abaa0e0dab",
+   "bytes": 94320,
+   "chars": 300,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/cover-0.mp3": {
+   "sha": "0f3c883e3bc50d4b",
+   "bytes": 242496,
+   "chars": 551,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-code-0.mp3": {
+   "sha": "4826b5b745801f0a",
+   "bytes": 49536,
+   "chars": 163,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-code-1.mp3": {
+   "sha": "f6d7d1bb164ce893",
+   "bytes": 63936,
+   "chars": 216,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-code-2.mp3": {
+   "sha": "e3f256f5fbf5d00a",
+   "bytes": 26496,
+   "chars": 112,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-code-3.mp3": {
+   "sha": "4d9eede27d7afdab",
+   "bytes": 48960,
+   "chars": 151,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-code-4.mp3": {
+   "sha": "520e636aa1e58fb4",
+   "bytes": 79488,
+   "chars": 224,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-code-5.mp3": {
+   "sha": "e1561ad64b5d4c21",
+   "bytes": 23328,
+   "chars": 108,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-code-6.mp3": {
+   "sha": "e0085f8f88090b82",
+   "bytes": 62352,
+   "chars": 197,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-0.mp3": {
+   "sha": "f6d45db1db45d4ac",
+   "bytes": 41184,
+   "chars": 137,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-1.mp3": {
+   "sha": "408e5255f51d5c05",
+   "bytes": 81936,
+   "chars": 233,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-2.mp3": {
+   "sha": "95ad8514e8ddf557",
+   "bytes": 86400,
+   "chars": 229,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-3.mp3": {
+   "sha": "a255e30a87158362",
+   "bytes": 54576,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-4.mp3": {
+   "sha": "31b63fc3ec551ba5",
+   "bytes": 54864,
+   "chars": 184,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-5.mp3": {
+   "sha": "b6280d3186ccaa1b",
+   "bytes": 66960,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-6.mp3": {
+   "sha": "4d238f3849208d09",
+   "bytes": 54288,
+   "chars": 179,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-image-7.mp3": {
+   "sha": "cdc12457f4c17f90",
+   "bytes": 53136,
+   "chars": 170,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-0.mp3": {
+   "sha": "d051637c8850b966",
+   "bytes": 82656,
+   "chars": 222,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-1.mp3": {
+   "sha": "eecf5ab7319e79f3",
+   "bytes": 31680,
+   "chars": 123,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-2.mp3": {
+   "sha": "712c57c66366f430",
+   "bytes": 159120,
+   "chars": 360,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-3.mp3": {
+   "sha": "ab873ca440a1fafc",
+   "bytes": 25632,
+   "chars": 118,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-4.mp3": {
+   "sha": "efeb96dea3b0008b",
+   "bytes": 120240,
+   "chars": 307,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-5.mp3": {
+   "sha": "c5f82ac9a7fc878e",
+   "bytes": 61632,
+   "chars": 187,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-6.mp3": {
+   "sha": "8906aa83b1460d31",
+   "bytes": 102672,
+   "chars": 267,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-7.mp3": {
+   "sha": "9064910365f43f3a",
+   "bytes": 53568,
+   "chars": 179,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-setup-8.mp3": {
+   "sha": "a139f8b5cc3269cb",
+   "bytes": 56592,
+   "chars": 176,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-0.mp3": {
+   "sha": "697156a2575127ef",
+   "bytes": 51840,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-1.mp3": {
+   "sha": "e4658cd4efd055b3",
+   "bytes": 22032,
+   "chars": 105,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-2.mp3": {
+   "sha": "cf69cc46f8cfc25d",
+   "bytes": 111744,
+   "chars": 247,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-3.mp3": {
+   "sha": "e8d94961b0e7a64c",
+   "bytes": 78480,
+   "chars": 222,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-4.mp3": {
+   "sha": "dbd2c4a1a4cbdb1a",
+   "bytes": 80208,
+   "chars": 240,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-5.mp3": {
+   "sha": "6489f0b42a987ffc",
+   "bytes": 71280,
+   "chars": 221,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-6.mp3": {
+   "sha": "6723b4a3aca88b5c",
+   "bytes": 75744,
+   "chars": 219,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-thinking-7.mp3": {
+   "sha": "95d04a4d88e5bdec",
+   "bytes": 44928,
+   "chars": 153,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-transcribe-0.mp3": {
+   "sha": "b7b155cfcd5729ef",
+   "bytes": 74880,
+   "chars": 223,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-transcribe-1.mp3": {
+   "sha": "e2841d8ae7695a22",
+   "bytes": 42336,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-transcribe-2.mp3": {
+   "sha": "7d7b7dc06c5e7e91",
+   "bytes": 110736,
+   "chars": 273,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-transcribe-3.mp3": {
+   "sha": "3dedaef53acc18c3",
+   "bytes": 34560,
+   "chars": 118,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-transcribe-4.mp3": {
+   "sha": "d19ae43b0c8d288f",
+   "bytes": 76176,
+   "chars": 223,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-transcribe-5.mp3": {
+   "sha": "98616a708be61762",
+   "bytes": 106848,
+   "chars": 301,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-transcribe-6.mp3": {
+   "sha": "b55418f91852cd67",
+   "bytes": 65088,
+   "chars": 194,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-0.mp3": {
+   "sha": "d2a4156b29aee60f",
+   "bytes": 44208,
+   "chars": 141,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-1.mp3": {
+   "sha": "a68e58a0e1aa184d",
+   "bytes": 47520,
+   "chars": 169,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-2.mp3": {
+   "sha": "a1c2b0d818b46249",
+   "bytes": 61344,
+   "chars": 191,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-3.mp3": {
+   "sha": "03fe117da818350c",
+   "bytes": 51264,
+   "chars": 174,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-4.mp3": {
+   "sha": "47a654aa4fdfc8ef",
+   "bytes": 81504,
+   "chars": 226,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-5.mp3": {
+   "sha": "5dbb4a3ca942f367",
+   "bytes": 33408,
+   "chars": 126,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-6.mp3": {
+   "sha": "6769e8125309a882",
+   "bytes": 73440,
+   "chars": 201,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/demo-voice-7.mp3": {
+   "sha": "367e0bb71e2e81d4",
+   "bytes": 76176,
+   "chars": 219,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/examples-0.mp3": {
+   "sha": "f453fa8ae0a7a4a4",
+   "bytes": 31824,
+   "chars": 124,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/examples-1.mp3": {
+   "sha": "0b01e51f53c173f3",
+   "bytes": 131904,
+   "chars": 341,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/examples-2.mp3": {
+   "sha": "f8060fec4b6a2c56",
+   "bytes": 148752,
+   "chars": 302,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/examples-3.mp3": {
+   "sha": "8896ceb1de8cbdd7",
+   "bytes": 155808,
+   "chars": 327,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/examples-4.mp3": {
+   "sha": "4aa47a828906ac69",
+   "bytes": 112608,
+   "chars": 283,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/family-0.mp3": {
+   "sha": "ac7338f100f0ac98",
+   "bytes": 65808,
+   "chars": 206,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/family-1.mp3": {
+   "sha": "04f3e9bf69891fcd",
+   "bytes": 89280,
+   "chars": 246,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/family-2.mp3": {
+   "sha": "7d64c426f9c61a77",
+   "bytes": 76608,
+   "chars": 227,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/family-3.mp3": {
+   "sha": "ed610c815628ac18",
+   "bytes": 115488,
+   "chars": 268,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/family-4.mp3": {
+   "sha": "d4de1db6f7b7beef",
+   "bytes": 66240,
+   "chars": 196,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/family-5.mp3": {
+   "sha": "84b18b23c8adc09d",
+   "bytes": 62784,
+   "chars": 189,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/family-6.mp3": {
+   "sha": "2078c840a003f531",
+   "bytes": 91440,
+   "chars": 245,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/levers-0.mp3": {
+   "sha": "2fc36dcf4cdae30d",
+   "bytes": 64944,
+   "chars": 200,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/levers-1.mp3": {
+   "sha": "33e6d576c6f905e8",
+   "bytes": 128592,
+   "chars": 359,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/levers-2.mp3": {
+   "sha": "3fd570f44f155c29",
+   "bytes": 132768,
+   "chars": 338,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/meters-0.mp3": {
+   "sha": "2281be870cd171bd",
+   "bytes": 44640,
+   "chars": 160,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/meters-1.mp3": {
+   "sha": "8419ea51775b68f2",
+   "bytes": 115488,
+   "chars": 255,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/meters-2.mp3": {
+   "sha": "3f073aa296db32f0",
+   "bytes": 121824,
+   "chars": 294,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/meters-3.mp3": {
+   "sha": "a6b6cd2b801fcfe5",
+   "bytes": 108864,
+   "chars": 263,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/meters-4.mp3": {
+   "sha": "3f2390102520a4d9",
+   "bytes": 71712,
+   "chars": 200,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/model-0.mp3": {
+   "sha": "7fa86034252ecd56",
+   "bytes": 72864,
+   "chars": 224,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/model-1.mp3": {
+   "sha": "5cf53334ea6e414c",
+   "bytes": 63216,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/model-2.mp3": {
+   "sha": "a711b897735a3882",
+   "bytes": 53280,
+   "chars": 168,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/model-3.mp3": {
+   "sha": "e3c732034b92437a",
+   "bytes": 79920,
+   "chars": 223,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/model-4.mp3": {
+   "sha": "235c263f6ef1635a",
+   "bytes": 92448,
+   "chars": 267,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/moe-0.mp3": {
+   "sha": "2e1b5243110a3e8a",
+   "bytes": 69408,
+   "chars": 204,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/moe-1.mp3": {
+   "sha": "99c6c803a8282f1c",
+   "bytes": 84240,
+   "chars": 251,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/moe-2.mp3": {
+   "sha": "007e2e37b61c9a59",
+   "bytes": 96480,
+   "chars": 282,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/moe-3.mp3": {
+   "sha": "3b449bf52f0da081",
+   "bytes": 81792,
+   "chars": 244,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/path-0.mp3": {
+   "sha": "da0c2a503fc826a5",
+   "bytes": 46656,
+   "chars": 174,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/path-1.mp3": {
+   "sha": "bbb13c3678565398",
+   "bytes": 59760,
+   "chars": 181,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/path-2.mp3": {
+   "sha": "ce0e3ade8407e2bd",
+   "bytes": 59328,
+   "chars": 188,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/path-3.mp3": {
+   "sha": "9811567ed220d4cd",
+   "bytes": 52128,
+   "chars": 177,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/path-4.mp3": {
+   "sha": "ebc8d83ab5f2a4de",
+   "bytes": 32544,
+   "chars": 145,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/reasoning-0.mp3": {
+   "sha": "8ab46f739c8ab82a",
+   "bytes": 50688,
+   "chars": 186,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/reasoning-1.mp3": {
+   "sha": "38dd9f567587d496",
+   "bytes": 63072,
+   "chars": 189,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/reasoning-2.mp3": {
+   "sha": "755bff358e012fcb",
+   "bytes": 102384,
+   "chars": 245,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/reasoning-3.mp3": {
+   "sha": "17b585e8a5b635b2",
+   "bytes": 42912,
+   "chars": 164,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/reasoning-4.mp3": {
+   "sha": "b01e5825f68d9903",
+   "bytes": 58320,
+   "chars": 205,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/reasoning-5.mp3": {
+   "sha": "eb5069db2727d8c0",
+   "bytes": 61488,
+   "chars": 205,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/recap-0.mp3": {
+   "sha": "200a8f466fb324b5",
+   "bytes": 19008,
+   "chars": 98,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/recap-1.mp3": {
+   "sha": "916ec330236cd1f4",
+   "bytes": 131904,
+   "chars": 347,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/recap-2.mp3": {
+   "sha": "cf9e8522891c4ddf",
+   "bytes": 174816,
+   "chars": 401,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/recap-3.mp3": {
+   "sha": "762de04acea5819d",
+   "bytes": 153504,
+   "chars": 408,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/recap-4.mp3": {
+   "sha": "197d043d514882e6",
+   "bytes": 69984,
+   "chars": 200,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/secure-0.mp3": {
+   "sha": "17e929dd63f85c5c",
+   "bytes": 59616,
+   "chars": 188,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/secure-1.mp3": {
+   "sha": "5634b097f176a238",
+   "bytes": 201600,
+   "chars": 512,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/secure-2.mp3": {
+   "sha": "9f1472b16011cc68",
+   "bytes": 186624,
+   "chars": 482,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/sources-0.mp3": {
+   "sha": "55bd1e3b5884526d",
+   "bytes": 123840,
+   "chars": 337,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ssml-0.mp3": {
+   "sha": "60b2495a2648e53e",
+   "bytes": 67968,
+   "chars": 193,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ssml-1.mp3": {
+   "sha": "3a0e46b9a866f558",
+   "bytes": 114768,
+   "chars": 302,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/ssml-2.mp3": {
+   "sha": "c9a39411124b9619",
+   "bytes": 150624,
+   "chars": 370,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-0.mp3": {
+   "sha": "e5822171c96da84d",
+   "bytes": 37008,
+   "chars": 145,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-2.mp3": {
+   "sha": "778c831a8e5d15f1",
+   "bytes": 45792,
+   "chars": 155,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-3.mp3": {
+   "sha": "77a6fbcc2bb10a42",
+   "bytes": 36864,
+   "chars": 145,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-4.mp3": {
+   "sha": "fae6334b3491dd77",
+   "bytes": 56160,
+   "chars": 184,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-5.mp3": {
+   "sha": "222cc602d79d6465",
+   "bytes": 48384,
+   "chars": 169,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-6.mp3": {
+   "sha": "3f2aa863698207d5",
+   "bytes": 28080,
+   "chars": 128,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-7.mp3": {
+   "sha": "78765e453d9b86af",
+   "bytes": 44496,
+   "chars": 150,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/start-8.mp3": {
+   "sha": "4a22c6816b4a6653",
+   "bytes": 79488,
+   "chars": 240,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/status-0.mp3": {
+   "sha": "f1edc9af875d1bd7",
+   "bytes": 66528,
+   "chars": 194,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/status-1.mp3": {
+   "sha": "c6ccbc9a65584071",
+   "bytes": 113616,
+   "chars": 237,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/status-2.mp3": {
+   "sha": "93f74603d8067247",
+   "bytes": 86688,
+   "chars": 238,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/status-3.mp3": {
+   "sha": "6175a4a58d892d97",
+   "bytes": 71712,
+   "chars": 191,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/status-4.mp3": {
+   "sha": "ba5469d087f74d41",
+   "bytes": 54864,
+   "chars": 153,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/status-5.mp3": {
+   "sha": "3ca79622db10e935",
+   "bytes": 63216,
+   "chars": 190,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/status-6.mp3": {
+   "sha": "22ffd08389e5d5bb",
+   "bytes": 133056,
+   "chars": 306,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-agent-0.mp3": {
+   "sha": "f63a702419fbc8a7",
+   "bytes": 61920,
+   "chars": 201,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-agent-1.mp3": {
+   "sha": "b30fddef4318b3e4",
+   "bytes": 39168,
+   "chars": 131,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-agent-2.mp3": {
+   "sha": "d10af90f704d2b59",
+   "bytes": 53136,
+   "chars": 166,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-agent-3.mp3": {
+   "sha": "7335d7404f93e2f1",
+   "bytes": 39888,
+   "chars": 146,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-agent-4.mp3": {
+   "sha": "c141347ad6734de3",
+   "bytes": 28512,
+   "chars": 115,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-agent-5.mp3": {
+   "sha": "bdaa147c76c62047",
+   "bytes": 79200,
+   "chars": 238,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-agent-6.mp3": {
+   "sha": "1ed05152e4b945db",
+   "bytes": 53568,
+   "chars": 174,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-deploy-0.mp3": {
+   "sha": "f86605795dd6bd9c",
+   "bytes": 49680,
+   "chars": 175,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-deploy-1.mp3": {
+   "sha": "c2bb08c89dfb3197",
+   "bytes": 65520,
+   "chars": 215,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-deploy-2.mp3": {
+   "sha": "dc60ef3372c5442e",
+   "bytes": 73728,
+   "chars": 222,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-deploy-3.mp3": {
+   "sha": "1e2781b016717478",
+   "bytes": 114912,
+   "chars": 288,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-deploy-4.mp3": {
+   "sha": "9cac884cb8a0723a",
+   "bytes": 125280,
+   "chars": 331,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-glance-0.mp3": {
+   "sha": "34fa2405805dc94e",
+   "bytes": 50400,
+   "chars": 177,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-glance-1.mp3": {
+   "sha": "5dc28992b6fd8ef1",
+   "bytes": 166608,
+   "chars": 372,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-glance-2.mp3": {
+   "sha": "edfd3d06f812e7cc",
+   "bytes": 170496,
+   "chars": 446,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-glance-3.mp3": {
+   "sha": "ac1da6866e83288d",
+   "bytes": 68400,
+   "chars": 221,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-gotchas-0.mp3": {
+   "sha": "94481aefd444eeca",
+   "bytes": 49824,
+   "chars": 179,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-gotchas-1.mp3": {
+   "sha": "4a4a04b4c9b0c51a",
+   "bytes": 178416,
+   "chars": 421,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-gotchas-2.mp3": {
+   "sha": "4d5f6c3f87bb9881",
+   "bytes": 140832,
+   "chars": 357,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/think-gotchas-3.mp3": {
+   "sha": "af240651ba1e5b6d",
+   "bytes": 179424,
+   "chars": 436,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-0.mp3": {
+   "sha": "9f176cbf0c30c3e1",
+   "bytes": 49968,
+   "chars": 176,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-2.mp3": {
+   "sha": "290d88672ba695e5",
+   "bytes": 74016,
+   "chars": 195,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-3.mp3": {
+   "sha": "a9b84cdbb0896d82",
+   "bytes": 52416,
+   "chars": 161,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-4.mp3": {
+   "sha": "39c2bc5f085ef4bb",
+   "bytes": 101376,
+   "chars": 222,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-5.mp3": {
+   "sha": "7779977a65895eea",
+   "bytes": 45360,
+   "chars": 136,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-6.mp3": {
+   "sha": "eae81e4dc5d60deb",
+   "bytes": 49392,
+   "chars": 157,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-7.mp3": {
+   "sha": "2c38440db33c24a5",
+   "bytes": 56016,
+   "chars": 170,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/timeline-8.mp3": {
+   "sha": "3c70f65bbfe7c612",
+   "bytes": 111024,
+   "chars": 292,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-lineup-0.mp3": {
+   "sha": "bf077cf86dc32163",
+   "bytes": 89280,
+   "chars": 221,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-lineup-1.mp3": {
+   "sha": "09be4b61090ae0cc",
+   "bytes": 117072,
+   "chars": 285,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-lineup-2.mp3": {
+   "sha": "15f1ea166badb46c",
+   "bytes": 92880,
+   "chars": 250,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-lineup-3.mp3": {
+   "sha": "15a7b3b3a3d9e327",
+   "bytes": 106416,
+   "chars": 245,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-lineup-4.mp3": {
+   "sha": "0c13d4d5ae84dcb0",
+   "bytes": 116208,
+   "chars": 304,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-lineup-5.mp3": {
+   "sha": "c6ba798cb2791393",
+   "bytes": 123264,
+   "chars": 327,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-name-0.mp3": {
+   "sha": "e5157b412820084d",
+   "bytes": 36576,
+   "chars": 145,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-name-1.mp3": {
+   "sha": "980ac1f964dac186",
+   "bytes": 41904,
+   "chars": 140,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-name-2.mp3": {
+   "sha": "fc22d28060a4ec4c",
+   "bytes": 32256,
+   "chars": 125,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-name-3.mp3": {
+   "sha": "61e22a04098885f1",
+   "bytes": 81360,
+   "chars": 239,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-name-4.mp3": {
+   "sha": "817606c3c93267fe",
+   "bytes": 138096,
+   "chars": 343,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-name-5.mp3": {
+   "sha": "c070295ee1c781a8",
+   "bytes": 116064,
+   "chars": 293,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-try-0.mp3": {
+   "sha": "da4f78ba5c4c4cae",
+   "bytes": 61056,
+   "chars": 183,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-try-1.mp3": {
+   "sha": "cf5c12db812414e2",
+   "bytes": 184032,
+   "chars": 416,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-try-2.mp3": {
+   "sha": "ab4544be9d0ed825",
+   "bytes": 101232,
+   "chars": 269,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-what-0.mp3": {
+   "sha": "af5a72c81b9d2e01",
+   "bytes": 57888,
+   "chars": 188,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-what-1.mp3": {
+   "sha": "921b6bf2f8502455",
+   "bytes": 57600,
+   "chars": 181,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-what-2.mp3": {
+   "sha": "8f76ec540f7a0e51",
+   "bytes": 65232,
+   "chars": 206,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/voice-what-3.mp3": {
+   "sha": "1b8592457d22ae5b",
+   "bytes": 177552,
+   "chars": 393,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/where-0.mp3": {
+   "sha": "38ffe5e02632db97",
+   "bytes": 38160,
+   "chars": 141,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/where-1.mp3": {
+   "sha": "3004456aae232f54",
+   "bytes": 114048,
+   "chars": 272,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/where-2.mp3": {
+   "sha": "40db076937aede16",
+   "bytes": 88704,
+   "chars": 269,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/where-3.mp3": {
+   "sha": "918a8864d95609a5",
+   "bytes": 114768,
+   "chars": 320,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/where-4.mp3": {
+   "sha": "7ab59464f9d5b18c",
+   "bytes": 44640,
+   "chars": 161,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/who-0.mp3": {
+   "sha": "53e6d434fd08e9a5",
+   "bytes": 64800,
+   "chars": 214,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/who-1.mp3": {
+   "sha": "c972e50897acf24d",
+   "bytes": 62640,
+   "chars": 210,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/who-2.mp3": {
+   "sha": "3292cc82803fc216",
+   "bytes": 54144,
+   "chars": 167,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/who-3.mp3": {
+   "sha": "61e69e74bcdacf5c",
+   "bytes": 70560,
+   "chars": 222,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/who-4.mp3": {
+   "sha": "5d721f40a2362218",
+   "bytes": 117648,
+   "chars": 316,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/who-5.mp3": {
+   "sha": "3e8f6d98b337b46b",
+   "bytes": 55296,
+   "chars": 195,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/words-0.mp3": {
+   "sha": "392f1d1520094636",
+   "bytes": 44640,
+   "chars": 161,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/words-1.mp3": {
+   "sha": "55aab850eecf8a97",
+   "bytes": 207936,
+   "chars": 510,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/words-2.mp3": {
+   "sha": "6f40afa6f84d4887",
+   "bytes": 195840,
+   "chars": 496,
+   "model": "MAI-Voice-2.1"
+  },
+  "id/words-3.mp3": {
+   "sha": "b744ec65c3905c67",
+   "bytes": 82656,
+   "chars": 251,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_agent.mp3": {
+   "sha": "0098769b25422123",
+   "bytes": 17568,
+   "chars": 96,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_customer_call_center.mp3": {
+   "sha": "018ef7f1b6e0c6d3",
+   "bytes": 16704,
+   "chars": 111,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_excited.mp3": {
+   "sha": "b6f4afdfd250bdd7",
+   "bytes": 20880,
+   "chars": 98,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_happy.mp3": {
+   "sha": "16d1906678c8dea8",
+   "bytes": 18864,
+   "chars": 96,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_hopeful.mp3": {
+   "sha": "a96ad41f84cce5df",
+   "bytes": 22032,
+   "chars": 98,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_narrator.mp3": {
+   "sha": "51608b7a62d0f591",
+   "bytes": 18000,
+   "chars": 99,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_neutral.mp3": {
+   "sha": "ad69237a82370c3d",
+   "bytes": 18720,
+   "chars": 98,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_none.mp3": {
+   "sha": "8154763a3921e04a",
+   "bytes": 18000,
+   "chars": 45,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_sad.mp3": {
+   "sha": "9e77dc0b8e548e91",
+   "bytes": 32256,
+   "chars": 94,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_shouting.mp3": {
+   "sha": "8db90e8f591fcc5f",
+   "bytes": 36288,
+   "chars": 99,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_softvoice.mp3": {
+   "sha": "f66c9aa09626782f",
+   "bytes": 18864,
+   "chars": 100,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_21_whispering.mp3": {
+   "sha": "f81b45ddee2bdb80",
+   "bytes": 22032,
+   "chars": 101,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_en-US-Harper_flash_agent.mp3": {
+   "sha": "ad2fb95e18a07585",
+   "bytes": 19584,
+   "chars": 96,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_customer_call_center.mp3": {
+   "sha": "d3dcbfb4dd8a4740",
+   "bytes": 20448,
+   "chars": 111,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_excited.mp3": {
+   "sha": "a2fdbbb31ceac14a",
+   "bytes": 17280,
+   "chars": 98,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_happy.mp3": {
+   "sha": "9bb8c96f7df9b03d",
+   "bytes": 18000,
+   "chars": 96,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_hopeful.mp3": {
+   "sha": "ede567664fb07525",
+   "bytes": 25056,
+   "chars": 98,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_narrator.mp3": {
+   "sha": "3d85d8864dd8d6bd",
+   "bytes": 20592,
+   "chars": 99,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_neutral.mp3": {
+   "sha": "d23fdfcd7332fc83",
+   "bytes": 18576,
+   "chars": 98,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_none.mp3": {
+   "sha": "1d5f12a3f330cbfe",
+   "bytes": 22032,
+   "chars": 45,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_sad.mp3": {
+   "sha": "2e24ca864b33821b",
+   "bytes": 29808,
+   "chars": 94,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_shouting.mp3": {
+   "sha": "46af0e41c8fe7336",
+   "bytes": 21744,
+   "chars": 99,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_softvoice.mp3": {
+   "sha": "a845ebd4b6eeb7df",
+   "bytes": 32544,
+   "chars": 100,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_en-US-Harper_flash_whispering.mp3": {
+   "sha": "05d4077ea475d9e6",
+   "bytes": 12960,
+   "chars": 101,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Grant_21_agent.mp3": {
+   "sha": "7e3004563d1eb41a",
+   "bytes": 22320,
+   "chars": 112,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Grant_21_audiobook.mp3": {
+   "sha": "3837ad6368b70056",
+   "bytes": 26496,
+   "chars": 116,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Grant_21_customer_call_center.mp3": {
+   "sha": "c255cfec8ff70600",
+   "bytes": 27072,
+   "chars": 127,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Grant_21_educational.mp3": {
+   "sha": "57c2d8ff8ed20fa3",
+   "bytes": 22608,
+   "chars": 118,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Grant_21_narrator.mp3": {
+   "sha": "40b98326e5d99c70",
+   "bytes": 23904,
+   "chars": 115,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Grant_21_neutral.mp3": {
+   "sha": "9ec72c31f045e5cc",
+   "bytes": 21312,
+   "chars": 114,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Grant_21_none.mp3": {
+   "sha": "46cb182f32ae8702",
+   "bytes": 23904,
+   "chars": 61,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Grant_flash_agent.mp3": {
+   "sha": "344f1df48471057a",
+   "bytes": 23328,
+   "chars": 112,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Grant_flash_audiobook.mp3": {
+   "sha": "f8f6643f3265a794",
+   "bytes": 28512,
+   "chars": 116,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Grant_flash_customer_call_center.mp3": {
+   "sha": "29fea03d5fd644fd",
+   "bytes": 22896,
+   "chars": 127,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Grant_flash_educational.mp3": {
+   "sha": "0ea3d91b5f82c464",
+   "bytes": 23040,
+   "chars": 118,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Grant_flash_narrator.mp3": {
+   "sha": "9092f5693f999e40",
+   "bytes": 22320,
+   "chars": 115,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Grant_flash_neutral.mp3": {
+   "sha": "b468eac6da69b11f",
+   "bytes": 23472,
+   "chars": 114,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Grant_flash_none.mp3": {
+   "sha": "a268b65e70274ae3",
+   "bytes": 25632,
+   "chars": 61,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Harper_21_neutral.mp3": {
+   "sha": "147b9cfdc10421d5",
+   "bytes": 25632,
+   "chars": 114,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Harper_21_none.mp3": {
+   "sha": "c168d1e6a16e568c",
+   "bytes": 24048,
+   "chars": 61,
+   "model": "MAI-Voice-2.1"
+  },
+  "samples/pg_id-ID-Harper_flash_neutral.mp3": {
+   "sha": "a28122948647fc44",
+   "bytes": 23040,
+   "chars": 114,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/pg_id-ID-Harper_flash_none.mp3": {
+   "sha": "d0c6b50b8c5d59eb",
+   "bytes": 26784,
+   "chars": 61,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/voice-try.mp3": {
+   "sha": "e2e93cde17991b45",
+   "bytes": 18576,
+   "chars": 27,
+   "model": "MAI-Voice-2.1-Flash"
+  },
+  "samples/voice-what.mp3": {
+   "sha": "d2d0520248f79659",
+   "bytes": 32256,
+   "chars": 131,
+   "model": "MAI-Voice-2.1-Flash"
+  }
+ }
+}
