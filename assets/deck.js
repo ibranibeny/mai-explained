@@ -146,6 +146,7 @@ addEventListener('keydown',function(e){
   else if(k==='f'||k==='F'){fullscreen();}
   else if(k==='p'||k==='P'){if(NARR) NARR.toggle();}
   else if(k==='c'||k==='C'){if(NARR) NARR.caps();}
+  else if(k==='l'||k==='L'){if(NARR) NARR.switchLang();}
   else if(k==='Escape'){close('overview');close('help');}
   else if(/^[0-9]$/.test(k)){jump+=k; clearTimeout(go._t); go._t=setTimeout(function(){jump='';},1500);}
   else if(k==='Enter'&&jump){go(+jump-1,0,1);jump='';}
@@ -348,7 +349,7 @@ var SIM=(function(){
           reset:function(s){if(s._sim){clearT(s._sim);s._sim.k=-1;}}};
 })();
 Object.keys(SIMD).forEach(function(id){HOOKS[id]=function(s,st){SIM.step(s,st);};});
-/* ---------- MAI-Voice narration (Bahasa Indonesia) ---------- */
+/* ---------- MAI-Voice narration (Bahasa Indonesia + English) ---------- */
 var NARR=(function(){
   var el=document.getElementById('narr-data'); if(!el) return null;
   var N=null, base='', waiting=[];
@@ -362,11 +363,14 @@ var NARR=(function(){
   }
   var cap=document.getElementById('cap'), ct=cap.querySelector('.captxt'), cl=cap.querySelector('.caplbl'), toastEl=document.getElementById('toast');
   var A=new Audio(), PRE=new Audio(), SA=new Audio(); A.preload='auto'; PRE.preload='auto'; SA.preload='auto';
-  var on=false, tok=0, timer=null, caps=true, warned=false, sbtn=null;
+  var on=false, tok=0, timer=null, caps=true, warned={}, sbtn=null;
+  var lang='id'; try{lang=localStorage.getItem('maiNarrLang')||'id';}catch(e){}
+  if(lang!=='id'&&lang!=='en') lang='id';
   function toast(t){toastEl.textContent=t;toastEl.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(function(){toastEl.classList.remove('show');},4200);}
-  function seg(i,k){var s=N.segs[slides[i].id];return s?s[String(k)]:null;}
+  function LG(){return N.langs[lang]||N.langs[N['default']];}
+  function seg(i,k){var s=LG().segs[slides[i].id];return s?s[String(k)]:null;}
   function nextPos(i,k){if(k<STEPS[i])return[i,k+1];if(i<slides.length-1)return[i+1,0];return null;}
-  function caption(t,label){ct.textContent=t||'';cl.textContent=label||(N?N.label:'');cap.classList.toggle('show',on&&caps&&!!t);}
+  function caption(t,label){ct.textContent=t||'';cl.textContent=label||(N?LG().label:'');cap.classList.toggle('show',on&&caps&&!!t);}
   function halt(){tok++;A.onended=null;A.onerror=null;A.pause();clearTimeout(timer);timer=null;}
   function later(ms,fn){var my=tok;timer=setTimeout(function(){if(my===tok)fn();},ms);}
   function advance(){if(!on)return;if(!nextPos(cur,step)){stop();toast('End of the narration');return;}next();}
@@ -377,7 +381,7 @@ var NARR=(function(){
     A.src=base+file; var p=A.play();
     if(p&&p.catch)p.catch(function(e){if(my!==tok)return;if(e&&e.name==='NotAllowedError'){stop();toast('Press P or the speaker button to start the narration');return;}fin(false);});
   }
-  function missing(){if(warned)return;warned=true;toast(N.missing);}
+  function missing(){if(warned[lang])return;warned[lang]=1;toast(N.missing);}
   function samplesThen(list){
     list=(list||[]).slice();
     (function nxt(){
@@ -400,7 +404,13 @@ var NARR=(function(){
       samplesThen(s.after);
     });
   }
-  function start(){if(on)return;load(function(){if(on)return;stopSample();on=true;document.body.classList.add('narrating');here();});}
+  function langName(l){return l==='en'?'English':'Bahasa Indonesia';}
+  function langUI(){document.body.setAttribute('data-narr-lang',lang);
+    var b=document.getElementById('blang'); if(b){b.textContent=lang.toUpperCase(); b.title='Narration language: '+langName(lang)+' (L to switch)';}
+    document.querySelectorAll('[data-narrate]').forEach(function(x){x.classList.toggle('cur',x.getAttribute('data-narrate')===lang);});}
+  function setLang(l,quiet){if(l!=='id'&&l!=='en')return; var changed=l!==lang; lang=l; try{localStorage.setItem('maiNarrLang',l);}catch(e){}
+    langUI(); if(!quiet&&changed) toast('Narration: '+langName(l)); if(on&&changed) here();}
+  function start(l){if(l)setLang(l,true); if(on)return; load(function(){if(on)return;stopSample();on=true;document.body.classList.add('narrating');here();});}
   function stop(){on=false;halt();document.body.classList.remove('narrating');cap.classList.remove('show');}
   function stopSample(){SA.pause();if(sbtn){sbtn.classList.remove('playing');sbtn=null;}}
   function sample(id,btn){
@@ -412,13 +422,16 @@ var NARR=(function(){
     SA.onended=function(){stopSample();}; SA.onerror=function(){stopSample();toast('This sample isn\u2019t published yet.');};
     SA.src=base+smp.a; var p=SA.play(); if(p&&p.catch)p.catch(function(){stopSample();});
   }
-  document.querySelectorAll('[data-narrate]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();start();});});
+  document.querySelectorAll('[data-narrate]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var l=b.getAttribute('data-narrate'); if(on&&l===lang){stop();return;} if(on){setLang(l);return;} start(l);});});
+  var bl=document.getElementById('blang'); if(bl) bl.addEventListener('click',function(e){e.stopPropagation();setLang(lang==='id'?'en':'id');});
+  langUI();
   document.querySelectorAll('[data-sample]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();sample(b.getAttribute('data-sample'),b);});});
   cap.querySelector('.capx').addEventListener('click',function(e){e.stopPropagation();stop();});
   return {toggle:function(){on?stop():start();},start:start,stop:stop,sample:sample,isOn:function(){return on;},
+    switchLang:function(){setLang(lang==='id'?'en':'id');},lang:function(){return lang;},
     onNav:function(){if(on)here();else stopSample();},
     caps:function(){caps=!caps;cap.classList.toggle('show',on&&caps&&!!ct.textContent);toast(caps?'Captions on':'Captions off');},
-    state:function(){return {on:on,cur:cur,step:step,src:A.currentSrc,paused:A.paused,caption:ct.textContent};}};
+    state:function(){return {on:on,lang:lang,cur:cur,step:step,src:A.currentSrc,paused:A.paused,caption:ct.textContent};}};
 })();
 /* ---------- start ---------- */
 function fromHash(){var m=location.hash.match(/^#\/(\d+)(?:\/(\d+))?/); if(m) go(+m[1]-1,+(m[2]||0),1); else go(0,0,1);}
